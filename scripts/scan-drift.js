@@ -110,6 +110,11 @@ function prefijoDelProyecto() {
   }
 }
 const prefijo = prefijoDelProyecto();
+// La misma forma que exige `syx-init`: una palabra en minúsculas.
+if (prefijo && !/^[a-z][a-z0-9]*$/.test(prefijo)) {
+  console.error(`\n   El prefijo «${prefijo}» no vale: una palabra en minúsculas, sin guiones (por ejemplo, --prefix shop).\n`);
+  process.exit(1);
+}
 
 // El tema de la app: --tema/--theme, o `syx.theme` en su package.json.
 function temaDelProyecto() {

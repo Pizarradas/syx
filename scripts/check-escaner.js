@@ -409,6 +409,13 @@ comprobar('hemi: syx-scan lee .js de una carpeta, pero no un .min.js', () => {
   if (JSON.stringify(j).includes('atom-de-un-bundle')) throw new Error('leyó un .min.js');
 });
 
+comprobar('hemi: un --prefix que no es una palabra se rechaza con su motivo', () => {
+  for (const malo of ['app(', 'mi-app', 'App']) {
+    const r = syxScan(hemi, 'shell.css', '--prefix', malo);
+    if (r.status !== 1 || !/no vale/.test(r.stderr)) throw new Error(`«${malo}» salió ${r.status}: ${r.stderr.trim().split('\n')[0]}`);
+  }
+});
+
 comprobar('hemi: el tema sale de --tema, o de syx.theme en el package.json de la app', () => {
   const sinPkg = JSON.parse(syxScan(hemi, 'shell.css', '--json').stdout);
   if (sinPkg.theme !== 'syx-sketch') throw new Error(`sin package.json comparó contra ${sinPkg.theme}`);
