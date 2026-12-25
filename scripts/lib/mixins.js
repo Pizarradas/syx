@@ -103,7 +103,7 @@ function leer(root) {
     const texto = fs.readFileSync(path.join(dir, f), 'utf8');
     const lineas = texto.split('\n');
 
-    for (const m of texto.matchAll(/@mixin\s+([a-zA-Z0-9_-]+)\s*(\(([^)]*(?:\([^)]*\)[^)]*)*)\))?\s*\{/g)) {
+    for (const m of texto.matchAll(/@mixin\s+([a-zA-Z0-9_-]+)\s*(\(((?:[^()]|\([^()]*\))*)\))?\s*\{/g)) {
       const linea = texto.slice(0, m.index).split('\n').length;
       const cuerpoTexto = cuerpo(texto, m.index);
       const doc = docDe(lineas, linea - 1).map(limpiar);

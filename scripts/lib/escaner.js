@@ -142,6 +142,9 @@ const SOLO_COLOCA = /^(display|gap|row-gap|column-gap|grid|grid-[a-z-]+|padding|
 /** `/* syx-reuse-file: <por qué> *\/` con un porqué no vacío. */
 const REUSE_FICHERO = /\/\*\s*syx-reuse-file\s*:\s*[^\s*](?:[^*]|\*(?!\/))*\*\//;
 
+/** Un literal dentro de una expresión regular: `escanear` también se llama sin pasar por `syx-scan`. */
+const literal = (s) => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
 /**
  * Para cada bloque del proyecto (`.hemi-wrap`), qué propiedades declaran sus
  * reglas, las de sus elementos y modificadores incluidas, y las anidadas
@@ -150,7 +153,7 @@ const REUSE_FICHERO = /\/\*\s*syx-reuse-file\s*:\s*[^\s*](?:[^*]|\*(?!\/))*\*\//
  */
 function propiedadesDeBloques(trozos, prefijo) {
   const mapa = new Map();
-  const familia = new RegExp(`\\.(${prefijo}-[a-z0-9]+(?:-[a-z0-9]+)*)(?:(?:__|--)[A-Za-z0-9_-]*)?(?![\\w-])`, 'g');
+  const familia = new RegExp(`\\.(${literal(prefijo)}-[a-z0-9]+(?:-[a-z0-9]+)*)(?:(?:__|--)[A-Za-z0-9_-]*)?(?![\\w-])`, 'g');
   for (const t of trozos) {
     const css = t.css.replace(/\/\*[\s\S]*?\*\//g, (m) => m.replace(/[^\n]/g, ' ')).replace(/\/\/[^\n]*/g, (m) => ' '.repeat(m.length));
     let i = 0;
@@ -667,7 +670,7 @@ function escanear({ files, syx, theme = 'syx-sketch', mode = 'light', prefijo = 
     // necesitando la suya aunque el fichero declare: es justo el caso en que
     // una pieza de SYX podía servir.
     if (prefijo) {
-      const re = new RegExp(`\\.(${prefijo}-[a-z0-9]+(?:-[a-z0-9]+)*)(?![\\w-])`, 'g');
+      const re = new RegExp(`\\.(${literal(prefijo)}-[a-z0-9]+(?:-[a-z0-9]+)*)(?![\\w-])`, 'g');
       const declaraFichero = REUSE_FICHERO.test(trozos.map((t) => t.css).join('\n'));
       for (const t of trozos) {
         const lineas = t.css.split('\n');
@@ -787,7 +790,7 @@ function escanear({ files, syx, theme = 'syx-sketch', mode = 'light', prefijo = 
       // CSS, pero el script cambia de tema construyendo `syx--theme-${nombre}`:
       // es un asidero, no una desviación, y llamarlo error una vez basta para
       // que nadie vuelva a leer el informe.
-      const guiones = esScript ? '' : [...bruto.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map((m) => m[1]).join('\n');
+      const guiones = esScript ? '' : [...bruto.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script\b[^>]*>/gi)].map((m) => m[1]).join('\n');
       const esGancho = (clase) => {
         if (esScript) return null;
         for (let n = clase.length; n >= 8; n--) {

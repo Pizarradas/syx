@@ -361,7 +361,7 @@ function copiaOk(o, dir) {
 }
 
 function notaMd(r) {
-  const filas = r.criterios.map((c) => `| ${c.id} ${c.nombre} | ${c.nota}/${c.max} | ${c.detalle.map((d) => d.replace(/\|/g, '\\|')).join('<br>') || '—'} |`);
+  const filas = r.criterios.map((c) => `| ${c.id} ${c.nombre} | ${c.nota}/${c.max} | ${c.detalle.map((d) => d.replace(/\\/g, '\\\\').replace(/\|/g, '\\|')).join('<br>') || '—'} |`);
   const partes = ['| Criterio | Nota | Detalle |', '|---|---|---|', ...filas, '', `Automático: **${r.auto}/${r.max}**`];
   if (r.juez && r.juez.via) {
     partes.push('', `Juez (${r.juez.via}, ${r.juez.modelo}): C3 ${r.juez.c3.nota}/2${r.juez.c3.fallos.length ? ` — ${r.juez.c3.fallos.join(' · ')}` : ''}`, '');
@@ -395,7 +395,7 @@ function resumen(resultados, o, cabecera) {
     const fallos = det.join(' · ') || '—';
     const juez = x.r && x.r.juez && x.r.juez.via ? `${x.r.juez.c3.nota}/2` : '—';
     const c5 = x.r && x.r.juez && x.r.juez.via ? x.r.juez.c5.map((q) => q.nota).join(' · ') : 'pendiente';
-    return `| ${x.tarea.id} | ${x.tarea.modo} | ${x.r ? `${x.r.auto}/${x.r.max}` : '—'} | ${juez} | ${c5} | ${veredicto(x)} | ${fallos.replace(/\|/g, '\\|').replace(/\n/g, ' ')} |`;
+    return `| ${x.tarea.id} | ${x.tarea.modo} | ${x.r ? `${x.r.auto}/${x.r.max}` : '—'} | ${juez} | ${c5} | ${veredicto(x)} | ${fallos.replace(/\\/g, '\\\\').replace(/\|/g, '\\|').replace(/\n/g, ' ')} |`;
   });
   const modos = [...new Set(resultados.map((x) => x.tarea.modo))];
   const porModo = modos.map((m) => {
