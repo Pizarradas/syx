@@ -549,9 +549,9 @@ Around forty guards (`npm run check` and the browser suites), and none of them u
 
 | Job | When | What |
 | --- | ---- | ---- |
-| **Contratos** | every push · Node 20.19, 22, 24 | `check-limpio` (the committed CSS is the compiled one), then the whole `npm run check` chain |
-| **Entrega** | pull requests | `check:consumible` (packs and installs for real), `check:quickstart` (the Quick Start above, built with Vite and opened in Chromium) and `check:propuesta` |
-| **Desviación** | every run, never fails | The drift report, written into the run summary |
+| **Contratos** (contracts) | every push · Node 20.19, 22, 24 | `check-limpio` (the committed CSS is the compiled one), then the whole `npm run check` chain |
+| **Entrega** (delivery) | pull requests | `check:consumible` (packs and installs for real), `check:quickstart` (the Quick Start above, built with Vite and opened in Chromium) and `check:propuesta` |
+| **Desviación** (drift) | every run, never fails | The drift report, written into the run summary |
 
 The heavy jobs are on PRs on purpose: paying a 10 MB pack on every `git push` is
 the surest way to get the whole thing switched off.
