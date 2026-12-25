@@ -43,9 +43,9 @@ console.log('\n── VÍA DE PROPUESTA ─────────────�
 
 // ─── Copia de trabajo aislada ────────────────────────────────────────────────
 try {
-  execFileSync('bash', ['-c',
-    `cp -r "${ROOT}/." "${tmp}/" 2>/dev/null; rm -rf "${tmp}/.git" "${tmp}/node_modules" "${tmp}/contracts/dtcg" "${tmp}/contracts/propuestas"`,
-  ]);
+  // Sin shell: una ruta con `$` o comillas no se interpreta.
+  const fuera = ['.git', 'node_modules', 'contracts/dtcg', 'contracts/propuestas'].map((d) => path.join(ROOT, d));
+  fs.cpSync(ROOT, tmp, { recursive: true, verbatimSymlinks: true, filter: (o) => !fuera.includes(o) });
   // node_modules por enlace: la copia necesita sass y no merece la pena
   // duplicar 39 MB para una prueba.
   fs.symlinkSync(path.join(ROOT, 'node_modules'), path.join(tmp, 'node_modules'), 'dir');

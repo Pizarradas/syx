@@ -25,8 +25,7 @@ const ROOT = path.join(__dirname, '..');
 
 function notas(version, changelog) {
   const lineas = changelog.split(/\r?\n/);
-  const cabecera = new RegExp(`^## \\[${version.replace(/\./g, '\\.')}\\]`);
-  const inicio = lineas.findIndex((l) => cabecera.test(l));
+  const inicio = lineas.findIndex((l) => l.startsWith(`## [${version}]`));
   if (inicio === -1) return null;
   let fin = lineas.findIndex((l, i) => i > inicio && /^## \[/.test(l));
   if (fin === -1) fin = lineas.length;
@@ -37,8 +36,7 @@ function notas(version, changelog) {
 function verificar(version, changelog) {
   const lineas = changelog.split(/\r?\n/);
   const problemas = [];
-  const v = version.replace(/\./g, '\\.');
-  const cab = lineas.find((l) => new RegExp(`^## \\[${v}\\]`).test(l));
+  const cab = lineas.find((l) => l.startsWith(`## [${version}]`));
   if (!cab) problemas.push(`no hay sección «## [${version}]»`);
   else if (!/\d{4}-\d{2}-\d{2}/.test(cab)) problemas.push(`la sección de ${version} no tiene fecha: «${cab.trim()}»`);
   const ini = lineas.findIndex((l) => /^## \[Unreleased\]/i.test(l));
