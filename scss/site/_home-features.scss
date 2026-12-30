@@ -14,6 +14,7 @@
   .org-home-features {
     padding-block: var(--component-section-padding-block);
     padding-inline: var(--component-section-padding-inline);
+    background-color: var(--component-section-bg);
     background-image: var(--component-section-bg-image);
 
     // &__header
@@ -57,9 +58,24 @@
       text-align: var(--component-section-align);
       margin-block-end: var(--semantic-space-layout-lg);
 
+      // Composición de la cabecera en pantalla ancha: apilada por defecto; un
+      // tema puede repartir epígrafe, titular y entradilla en columnas.
+      @include breakpoint(laptop) {
+        display: var(--component-section-header-display-wide);
+        grid-template-columns: var(--component-section-header-columns-wide);
+        column-gap: var(--component-section-header-gap-wide);
+
+        &::before { grid-column: 1 / -1; }
+      }
+
       .org-home-features__overline {
         display: block;
         margin-block-end: var(--semantic-space-component-sm);
+
+        @include breakpoint(laptop) {
+          grid-column: var(--component-section-overline-column-wide);
+          grid-row: var(--component-section-overline-row-wide);
+        }
       }
 
       .org-home-features__title {
@@ -72,6 +88,12 @@
         margin-inline: var(--component-section-header-margin-inline);
         margin-block-end: var(--semantic-space-component-md);
         max-width: var(--component-section-title-max-width);
+        text-transform: var(--component-section-title-transform);
+        text-wrap: var(--component-section-title-wrap);
+
+        @include breakpoint(laptop) {
+          grid-column: var(--component-section-title-column-wide);
+        }
       }
 
       .org-home-features__sub {
@@ -80,6 +102,11 @@
         max-width: 55ch;
         margin-inline: var(--component-section-header-margin-inline);
         line-height: var(--semantic-line-height-body);
+
+        @include breakpoint(laptop) {
+          grid-column: var(--component-section-sub-column-wide);
+          align-self: var(--component-section-sub-align-wide);
+        }
       }
     }
 
@@ -99,11 +126,37 @@
       // cuarta y las 6 tarjetas caían en 4+2, con dos huecos. El mínimo lleva
       // ahora un suelo dinámico —la parte que le tocaría a una de 3— así que
       // una cuarta nunca cabe, pero sí se baja a 2 y a 1 al estrecharse.
-      grid-template-columns: repeat(
-        auto-fill,
-        minmax(min(100%, max(18rem, (100% - 2 * var(--component-grid-gutter)) / 3)), 1fr)
-      );
-      gap: var(--component-grid-gutter);
+      grid-template-columns: var(--component-feature-grid-columns);
+
+      @include breakpoint(laptop) {
+        grid-template-columns: var(--component-feature-grid-columns-wide);
+
+        // La primera tarjeta puede abrir la rejilla más ancha que el resto, y
+        // la última cerrarla. Con siete tarjetas (o cualquier número impar) el
+        // hueco lo cubre solo la primera; con seis, las dos.
+        > :first-child {
+          grid-column: var(--component-feature-grid-lead-column-wide);
+        }
+
+        > :first-child:nth-last-child(odd) {
+          grid-column: var(--component-feature-grid-lead-odd-column-wide);
+        }
+
+        > :last-child:nth-child(even) {
+          grid-column: var(--component-feature-grid-close-column-wide);
+        }
+      }
+      gap: var(--component-feature-grid-gap);
+
+      // La tarjeta que abre puede llevar su propia superficie: se redeclaran
+      // sus tokens, así que la molécula no sabe nada de esto.
+      > :first-child {
+        --component-feature-card-bg: var(--component-feature-grid-lead-bg);
+        --component-feature-card-border-color: var(--component-feature-grid-lead-border-color);
+        --component-feature-card-title-color: var(--component-feature-grid-lead-title-color);
+        --component-feature-card-body-color: var(--component-feature-grid-lead-body-color);
+        --component-feature-card-title-font-size: var(--component-feature-grid-lead-title-font-size);
+      }
       // Sin tope propio. Había un `max-width: 72rem` (1152 px) escrito a mano
       // dentro de una columna de 1440: un tercer ancho, sin relación con
       // --layout-max-width, que dejaba 288 px muertos a la derecha de la
@@ -119,7 +172,7 @@
     // igual sin tocar nada.
     @container syx-card-grid (max-width: 30rem) {
       .mol-feature-card {
-        padding: var(--semantic-space-component-lg);
+        padding: var(--component-feature-card-padding-narrow);
         gap: var(--semantic-space-component-sm);
       }
     }

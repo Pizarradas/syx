@@ -138,6 +138,9 @@
 
       // &__body
       &__body {
+        // Llena la tarjeta: si un nombre ocupa dos líneas, las demás de la fila
+        // no enseñan el fondo por debajo.
+        flex-grow: 1;
         display: flex;
         align-items: center;
         justify-content: space-between;

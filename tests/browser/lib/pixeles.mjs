@@ -52,6 +52,13 @@ const dosFotogramas = (page) => page.evaluate(() => new Promise((ok) => requestA
 
 // ─── Contraste de un texto ───────────────────────────────────────────────────
 
+// Dos fotos seguidas de lo mismo pueden diferir en un nivel de 255 en un borde
+// suavizado: eso no es texto. Sin esta holgura, un solo píxel de la esquina de
+// una píldora (76,91,144 → 77,91,145) hacía medir la letra contra el borde y
+// daba 3,12:1 donde hay 6,01. Un texto que apenas se distinga del fondo no se
+// cuela: si nada supera el ruido, la medida es un error, y un error falla.
+const RUIDO = 2;
+
 /**
  * Contraste real del texto de un elemento (selector de axe) contra lo que
  * tiene detrás. Devuelve { ratio, requerido, fg, bg, pixeles } o { error }.
@@ -107,7 +114,7 @@ export async function contrasteDeTexto(page, selector, { requerido: req } = {}) 
   let peor = Infinity, bgPeor = null, pixeles = 0;
   for (let i = 0; i < con.data.length; i += 4) {
     const a = con.data, b = sin.data;
-    if (a[i] === b[i] && a[i + 1] === b[i + 1] && a[i + 2] === b[i + 2]) continue;
+    if (Math.abs(a[i] - b[i]) <= RUIDO && Math.abs(a[i + 1] - b[i + 1]) <= RUIDO && Math.abs(a[i + 2] - b[i + 2]) <= RUIDO) continue;
     pixeles++;
     const bg = [b[i], b[i + 1], b[i + 2]];
     const r = contraste(sobre(info.fg, bg), bg);

@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": "5.1.0",
-    "generated": "2026-11-09",
+    "generated": "2026-12-30",
     "generator": "scripts/build-component-registry.js",
     "description": "SYX Design System — inventario de componentes legible por máquina, generado desde el código y contrastado contra el CSS compilado.",
     "tokenPrefix": "--component-",
@@ -701,11 +701,14 @@
         "--component-pill-dark-bg",
         "--component-pill-dark-border-color",
         "--component-pill-dark-color",
+        "--component-pill-font-weight",
         "--component-pill-gap",
         "--component-pill-line-height",
         "--component-pill-neutral-bg",
         "--component-pill-neutral-border-color",
         "--component-pill-neutral-color",
+        "--component-pill-padding-block",
+        "--component-pill-padding-inline",
         "--component-pill-primary-bg",
         "--component-pill-primary-border-color",
         "--component-pill-primary-color",
@@ -869,7 +872,9 @@
       "name": "stat-counter",
       "layer": "atom",
       "file": "scss/atoms/_stat-counter.scss",
-      "tokenFiles": [],
+      "tokenFiles": [
+        "scss/abstracts/tokens/components/_labels.scss"
+      ],
       "classes": [
         "atom-stat"
       ],
@@ -883,7 +888,15 @@
       ],
       "states": [],
       "composedOf": [],
-      "tokens": [],
+      "tokens": [
+        "--component-stat-align",
+        "--component-stat-border-color",
+        "--component-stat-border-width",
+        "--component-stat-direction",
+        "--component-stat-number-font-size",
+        "--component-stat-padding",
+        "--component-stat-text-align"
+      ],
       "description": "[scope: system-reusable] One number plus the word that explains it, sized to be read across the page. Use it for a figure that supports an argument. It stops working the moment there are many: four is a row of evidence, twelve is a table.",
       "usage": "<div class=\"atom-stat\"><span class=\"atom-stat__number\">19</span><span class=\"atom-stat__label\">Atoms</span></div>",
       "a11y": "Static. The explaining word is visible text next to the number; if the number animates, the final value is in the DOM from the start. No JS."
@@ -1341,15 +1354,23 @@
       "composedOf": [],
       "tokens": [
         "--component-feature-card-bg",
+        "--component-feature-card-bg-image",
+        "--component-feature-card-body-color",
         "--component-feature-card-border-color",
         "--component-feature-card-border-color-hover",
         "--component-feature-card-border-radius",
         "--component-feature-card-border-style",
         "--component-feature-card-border-width",
+        "--component-feature-card-columns-wide",
         "--component-feature-card-hover-lift",
+        "--component-feature-card-padding",
         "--component-feature-card-row-span",
+        "--component-feature-card-row-span-wide",
         "--component-feature-card-shadow",
-        "--component-feature-card-shadow-hover"
+        "--component-feature-card-shadow-hover",
+        "--component-feature-card-title-color",
+        "--component-feature-card-title-font-size",
+        "--component-feature-card-title-transform"
       ],
       "description": "[scope: system-reusable] One capability, stated once, inside a set whose members carry equal weight. It composes atom-feature-icon, a title and a body, and every card in the grid looks the same on purpose — the design asserts that no item outranks another. Wrong choice when the content has editorial hierarchy, when one item must dominate the others, or when the card carries article metadata (author, date, read time): use a layout that ranks, not a grid that levels.",
       "usage": "<article class=\"mol-feature-card\"><span class=\"atom-feature-icon atom-feature-icon--token\" aria-hidden=\"true\"></span><h3 class=\"mol-feature-card__title\">Token system</h3><p class=\"mol-feature-card__body\">Four tiers, one direction.</p><a class=\"mol-feature-card__cta atom-link\" href=\"/tokens\">Learn more</a></article>",
@@ -1730,7 +1751,11 @@
         "--component-header-overlay-z-index",
         "--component-header-z-index",
         "--component-section-padding-inline",
-        "--component-sidenav-z-index"
+        "--component-sidenav-z-index",
+        "--component-site-header-border-color",
+        "--component-site-header-border-width",
+        "--component-site-header-nav-tracking",
+        "--component-site-header-nav-transform"
       ],
       "description": "[scope: domain-reusable] Mobile-first sticky header with a hamburger that opens a nav drawer over an overlay. The header, drawer and overlay are three sibling elements and all three must be present; the burger names the drawer with aria-controls. js/syx-site-nav.js (no dependencies) toggles [data-nav-open] on <body> and manages focus and inert. The __theme-select and __darkmode controls are documentation-site furniture — a product that ships no theme picker should drop them rather than hide them.",
       "usage": "<header class=\"org-site-header\"><a class=\"org-site-header__brand\" href=\"/\">SYX</a><nav class=\"org-site-header__nav\" aria-label=\"Main navigation\"><a href=\"/docs\">Docs</a><a href=\"/themes\">Themes</a></nav><div class=\"org-site-header__actions\"><button class=\"org-site-header__burger\" type=\"button\" aria-controls=\"site-nav-drawer\" aria-expanded=\"false\" aria-label=\"Open navigation\"><span class=\"org-site-header__burger-line\" aria-hidden=\"true\"></span><span class=\"org-site-header__burger-line\" aria-hidden=\"true\"></span><span class=\"org-site-header__burger-line\" aria-hidden=\"true\"></span></button></div></header><div class=\"org-site-nav-overlay\" aria-hidden=\"true\"></div><nav class=\"org-site-nav-drawer\" id=\"site-nav-drawer\" aria-label=\"Mobile navigation\"><a class=\"org-site-nav-drawer__link\" href=\"/docs\">Docs</a><a class=\"org-site-nav-drawer__link\" href=\"/themes\">Themes</a></nav>",

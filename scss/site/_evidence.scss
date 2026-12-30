@@ -58,7 +58,7 @@
       // Criterio añadido en una revisión posterior.
       &--new {
         border-style: dotted;
-        text-transform: uppercase;
+        text-transform: var(--semantic-text-transform-overline);
         letter-spacing: var(--semantic-letter-spacing-wide);
       }
     }

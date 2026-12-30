@@ -11,14 +11,12 @@
 // cada tema y no se podría validar una vez. Es la paleta categórica de
 // referencia, en su orden, validada con validate_palette.js contra el fondo
 // real de los siete temas:
-//   claro  (#ffffff, #ffedec, #f0f8f0)      CVD ΔE 9,1 · visión normal 19,6
-//   oscuro (#1b1b1b, #161b25, #03060d, #0f1b2d) CVD ΔE 8,4 · visión normal 19,3
-// En claro, aqua, amarillo y magenta quedan por debajo de 3:1 contra el
-// fondo: lo compensan el total escrito al final de cada barra, la leyenda y
+//   claro  (#ffffff, #fef5ed, #eef6ee, #faf7ec, #eef9fc) CVD ΔE 9,1 · visión normal 19,6
+//   oscuro (#111234, #1e0e33, #271712, #0d160f, #0d1729, #070e1d) CVD ΔE 8,4 · visión normal 19,3
+// En oscuro las cinco pasan de 4,3:1. En claro, aqua, amarillo y magenta
+// quedan por debajo de 3:1 contra el fondo, y el naranja lo roza (2,9:1) sobre
+// los fondos teñidos: lo compensan el total escrito al final de cada barra, la leyenda y
 // la tabla, que da cada cifra en texto.
-//
-// EL MODO lo decide el fondo, no data-theme: example-05 (Midnight) pinta su
-// modo claro sobre fondo oscuro, así que ahí el claro usa los pasos oscuros.
 //
 // R01 permite literales y primitivos en scss/site/tokens/ (contracts/rules.json).
 // ================================================
@@ -34,16 +32,12 @@
 
 @mixin site-tokens-chart($theme: null) {
   :root {
-    @if $theme == example-05 {
-      @include site-chart-oscuro;
-    } @else {
-      --component-token-chart-series-1: #2a78d6;
-      --component-token-chart-series-2: #eb6834;
-      --component-token-chart-series-3: #1baf7a;
-      --component-token-chart-series-4: #eda100;
-      --component-token-chart-series-5: #e87ba4;
-      --component-token-chart-muted: #898781;
-    }
+    --component-token-chart-series-1: #2a78d6;
+    --component-token-chart-series-2: #eb6834;
+    --component-token-chart-series-3: #1baf7a;
+    --component-token-chart-series-4: #eda100;
+    --component-token-chart-series-5: #e87ba4;
+    --component-token-chart-muted: #898781;
     // El sistema resaltado: la variante fuerte del primario, que cada tema
     // garantiza a 3:1 contra su fondo (WCAG 1.4.11) en claro y en oscuro.
     --component-token-chart-accent: var(--semantic-color-primary-strong);

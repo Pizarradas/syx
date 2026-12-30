@@ -1,50 +1,223 @@
 // ================================================
-// FOREST THEME (example-04) - COMPLETE THEME DEFINITION
+// EXAMPLE-04 · FOREST / EARTH
 // ================================================
-// Identity: Natural · Grounded · Organic
-// Primary: Forest Green oklch(0.627 0.17 149.214) · Accent: Earthy Brown oklch(0.473 0.125 46.201) · BG: Sage oklch(0.969 0.012 145.483)
-// Typography: DM Mono (monospace, technical)
+// Identidad: Página de manual · Terminal · Bosque y tierra
+// Tipografía: DM Mono
+// Modo base: oscuro
+//
+// Los siete temas pintan el MISMO HTML. Aquí está lo que el tema dice al
+// sistema (paleta, escala, radios, componentes); la composición de las páginas
+// de SYX —portada, rejillas, cierre— está en scss/site/tokens/_example-04.scss.
 // ================================================
 
 @use '../../abstracts/index' as *;
 @use 'tintas-respaldo' as *; // GENERADO: scripts/build-tintas-respaldo.js
 
+// MODO CLARO
+// ================================================
+@mixin example-04-claro {
+  color-scheme: light;
+  --semantic-brand-text-lightness: 0.44;
+
+  --semantic-color-bg-primary: var(--primitive-color-sage-50);
+  --semantic-color-bg-secondary: var(--primitive-color-sage-100);
+  --semantic-color-bg-tertiary: oklch(0.9 0.032 146);
+  --semantic-color-bg-inverse: var(--primitive-color-moss-950);
+  --semantic-color-text-primary: var(--primitive-color-moss-950);
+  --semantic-color-text-secondary: oklch(0.39 0.05 155);
+  --semantic-color-text-tertiary: oklch(0.47 0.05 155);
+  --semantic-color-text-inverse: var(--primitive-color-sage-50);
+  --semantic-color-text-disabled: var(--primitive-color-disabled);
+  --semantic-color-border-default: oklch(0.76 0.045 150);
+  --semantic-color-border-subtle: oklch(0.86 0.032 148);
+  --semantic-color-border-strong: var(--primitive-color-moss-950);
+  --semantic-color-border-control: oklch(0.56 0.05 152);
+  --semantic-color-border-focus: var(--semantic-color-primary-strong);
+
+  --semantic-color-primary: var(--primitive-color-forest-500);
+  --semantic-color-on-primary: var(--semantic-color-ink-light);
+  --semantic-color-state-hover-primary: var(--primitive-color-forest-600);
+  --semantic-color-on-state-hover-primary: var(--semantic-color-ink-light);
+  --semantic-color-secondary: var(--primitive-color-earth-500);
+  --semantic-color-on-secondary: var(--semantic-color-ink-light);
+  --semantic-color-state-hover-secondary: var(--primitive-color-earth-600);
+  --semantic-color-on-state-hover-secondary: var(--semantic-color-ink-light);
+  --semantic-color-tertiary: var(--primitive-color-moss-900);
+  --semantic-color-on-tertiary: var(--semantic-color-ink-light);
+  --semantic-color-state-hover-tertiary: var(--primitive-color-moss-950);
+  --semantic-color-on-state-hover-tertiary: var(--semantic-color-ink-light);
+  --semantic-color-quaternary: var(--primitive-color-forest-600);
+  --semantic-color-on-quaternary: var(--semantic-color-ink-light);
+  --semantic-color-state-hover-quaternary: var(--primitive-color-moss-900);
+  --semantic-color-on-state-hover-quaternary: var(--semantic-color-ink-light);
+  --semantic-color-quinary: var(--primitive-color-error-500);
+  --semantic-color-on-quinary: var(--semantic-color-ink-light);
+
+  --semantic-color-link-default: var(--semantic-color-primary-text);
+  --semantic-color-link-hover: var(--semantic-color-secondary-text);
+  --semantic-color-link-visited: var(--semantic-color-secondary-text);
+  --semantic-color-link-active: var(--semantic-color-primary-text);
+  --semantic-focus-ring-color: var(--semantic-color-primary-strong);
+  --semantic-color-state-active: var(--semantic-color-secondary);
+  --semantic-color-state-disabled: var(--primitive-color-disabled);
+  --semantic-color-placeholder: var(--semantic-color-text-tertiary);
+  --semantic-color-selection-bg: var(--semantic-color-primary);
+  --semantic-color-selection-text: var(--semantic-color-on-primary);
+  --semantic-color-state-success: var(--primitive-color-success-500);
+  --semantic-color-state-error: var(--primitive-color-error-500);
+  --semantic-color-state-warning: var(--primitive-color-warning-500);
+  --semantic-color-state-info: var(--semantic-color-secondary);
+
+  --semantic-color-code-inline-bg: var(--semantic-color-bg-tertiary);
+  --semantic-color-code-inline-fg: var(--semantic-color-text-primary);
+  --semantic-color-code-inline-border: transparent;
+  --semantic-color-bg-emphasis: oklch(0.215 0.03 155);
+  --semantic-color-on-emphasis: oklch(0.97 0.01 155);
+  --semantic-color-code-fg: oklch(0.94 0.015 155);
+  --semantic-color-code-comment: oklch(0.72 0.03 155);
+  --semantic-color-category-1-bg: transparent;
+  --semantic-color-category-1-fg: var(--semantic-color-primary-text);
+  --semantic-color-category-2-bg: transparent;
+  --semantic-color-category-2-fg: var(--semantic-color-secondary-text);
+  --semantic-color-category-3-bg: transparent;
+  --semantic-color-category-3-fg: var(--semantic-color-primary-text);
+  --semantic-color-category-4-bg: transparent;
+  --semantic-color-category-4-fg: var(--semantic-color-primary-text);
+  --semantic-color-category-5-bg: transparent;
+  --semantic-color-category-5-fg: var(--semantic-color-secondary-text);
+  --semantic-color-category-6-bg: transparent;
+  --semantic-color-category-6-fg: var(--semantic-color-primary-text);
+
+  --semantic-shadow-xs: 0 1px 2px oklch(0.25 0.05 155 / 0.08);
+  --semantic-shadow-sm: 0 2px 6px oklch(0.25 0.05 155 / 0.1);
+  --semantic-shadow-md: 0 6px 20px oklch(0.25 0.05 155 / 0.14);
+  --semantic-shadow-lg: 0 20px 48px oklch(0.25 0.05 155 / 0.18);
+  --semantic-shadow-card: none;
+}
+
+// MODO OSCURO
+// ================================================
+// Con la paleta del tema: el gris neutro de dark-mode-tokens() dejaba los seis
+// temas con el mismo oscuro.
+@mixin example-04-oscuro {
+  color-scheme: dark;
+  --semantic-brand-text-lightness: 0.82;
+
+  --semantic-color-bg-primary: oklch(0.19 0.021 150);
+  --semantic-color-bg-secondary: oklch(0.155 0.016 150);
+  --semantic-color-bg-tertiary: oklch(0.24 0.03 150);
+  --semantic-color-bg-inverse: var(--primitive-color-sage-50);
+  --semantic-color-text-primary: oklch(0.9 0.1 150);
+  --semantic-color-text-secondary: oklch(0.78 0.06 150);
+  --semantic-color-text-tertiary: oklch(0.7 0.055 150);
+  --semantic-color-text-inverse: oklch(0.19 0.021 150);
+  --semantic-color-text-disabled: var(--primitive-color-disabled);
+  --semantic-color-border-default: oklch(0.4 0.05 150);
+  --semantic-color-border-subtle: oklch(0.29 0.036 150);
+  --semantic-color-border-strong: oklch(0.78 0.06 150);
+  --semantic-color-border-control: oklch(0.58 0.06 150);
+  --semantic-color-border-focus: var(--semantic-color-primary-strong);
+
+  --semantic-color-primary: oklch(0.8 0.19 150);
+  --semantic-color-on-primary: var(--semantic-color-ink-dark);
+  --semantic-color-state-hover-primary: oklch(0.87 0.15 150);
+  --semantic-color-on-state-hover-primary: var(--semantic-color-ink-dark);
+  --semantic-color-secondary: oklch(0.77 0.12 68);
+  --semantic-color-on-secondary: var(--semantic-color-ink-dark);
+  --semantic-color-state-hover-secondary: oklch(0.84 0.1 72);
+  --semantic-color-on-state-hover-secondary: var(--semantic-color-ink-dark);
+  --semantic-color-tertiary: oklch(0.86 0.08 150);
+  --semantic-color-on-tertiary: var(--semantic-color-ink-dark);
+  --semantic-color-state-hover-tertiary: oklch(0.93 0.05 150);
+  --semantic-color-on-state-hover-tertiary: var(--semantic-color-ink-dark);
+  --semantic-color-quaternary: oklch(0.72 0.16 152);
+  --semantic-color-on-quaternary: var(--semantic-color-ink-dark);
+  --semantic-color-state-hover-quaternary: oklch(0.8 0.19 150);
+  --semantic-color-on-state-hover-quaternary: var(--semantic-color-ink-dark);
+  --semantic-color-quinary: oklch(0.72 0.16 27);
+  --semantic-color-on-quinary: var(--semantic-color-ink-dark);
+
+  --semantic-color-link-default: var(--semantic-color-primary-text);
+  --semantic-color-link-hover: var(--semantic-color-secondary-text);
+  --semantic-color-link-visited: var(--semantic-color-secondary-text);
+  --semantic-color-link-active: var(--semantic-color-primary-text);
+  --semantic-focus-ring-color: var(--semantic-color-primary-strong);
+  --semantic-color-state-active: var(--semantic-color-secondary);
+  --semantic-color-state-disabled: var(--primitive-color-disabled);
+  --semantic-color-placeholder: var(--semantic-color-text-tertiary);
+  --semantic-color-selection-bg: var(--semantic-color-primary);
+  --semantic-color-selection-text: var(--semantic-color-on-primary);
+  --semantic-color-state-success: oklch(0.8 0.19 150);
+  --semantic-color-state-error: oklch(0.72 0.16 27);
+  --semantic-color-state-warning: oklch(0.84 0.14 88);
+  --semantic-color-state-info: var(--semantic-color-secondary);
+
+  --semantic-color-code-inline-bg: var(--semantic-color-bg-tertiary);
+  --semantic-color-code-inline-fg: var(--semantic-color-text-primary);
+  --semantic-color-code-inline-border: transparent;
+  --semantic-color-bg-emphasis: oklch(0.115 0.02 150);
+  --semantic-color-on-emphasis: oklch(0.97 0.01 150);
+  --semantic-color-code-fg: oklch(0.94 0.015 150);
+  --semantic-color-code-comment: oklch(0.72 0.03 150);
+  --semantic-color-category-1-bg: transparent;
+  --semantic-color-category-1-fg: var(--semantic-color-primary-text);
+  --semantic-color-category-2-bg: transparent;
+  --semantic-color-category-2-fg: var(--semantic-color-secondary-text);
+  --semantic-color-category-3-bg: transparent;
+  --semantic-color-category-3-fg: var(--semantic-color-primary-text);
+  --semantic-color-category-4-bg: transparent;
+  --semantic-color-category-4-fg: var(--semantic-color-primary-text);
+  --semantic-color-category-5-bg: transparent;
+  --semantic-color-category-5-fg: var(--semantic-color-secondary-text);
+  --semantic-color-category-6-bg: transparent;
+  --semantic-color-category-6-fg: var(--semantic-color-primary-text);
+
+  --semantic-shadow-xs: 0 1px 2px oklch(0 0 0 / 0.35);
+  --semantic-shadow-sm: 0 2px 6px oklch(0 0 0 / 0.4);
+  --semantic-shadow-md: 0 6px 20px oklch(0 0 0 / 0.5);
+  --semantic-shadow-lg: 0 20px 48px oklch(0 0 0 / 0.6);
+  --semantic-shadow-card: none;
+}
+
 @mixin theme-example-04 {
   :root {
-    // Este tema es OSCURO en su modo base, así que la tinta de marca va
-    // hacia arriba y no hacia abajo: con el 0.45 por defecto salía un
-    // dorado apagado sobre fondo oscuro y no llegaba a 4,5:1.
-    --semantic-brand-text-lightness: 0.80;
-
-    // ================================================
     // SECCIÓN 1: PRIMITIVOS
     // ================================================
-
-    // Spacing — terminal-density micro grid
     --primitive-space-base: 0.18rem;
 
-    // Colors - Brand
-    --primitive-color-forest-500: oklch(0.60 0.182 151.711);
-    --primitive-color-forest-600: oklch(0.51 0.192 149.579);
-    --primitive-color-forest-50: oklch(0.97 0.013 144.936);
-    --primitive-color-sage-50: oklch(0.97 0.013 144.936);
-    --primitive-color-sage-100: oklch(0.93 0.02 144.706);
-    --primitive-color-earth-500: oklch(0.60 0.136 154.449);
-    --primitive-color-earth-600: oklch(0.51 0.182 151.711);
-    --primitive-color-moss-900: oklch(0.22 0.043 156.743);
-    --primitive-color-moss-950: oklch(0.22 0.018 155.826);
+    --primitive-color-forest-500: oklch(0.46 0.125 152);
+    --primitive-color-forest-600: oklch(0.38 0.105 152);
+    --primitive-color-sage-50: oklch(0.965 0.014 145);
+    --primitive-color-sage-100: oklch(0.935 0.022 145);
+    --primitive-color-earth-500: oklch(0.47 0.105 50);
+    --primitive-color-earth-600: oklch(0.39 0.09 48);
+    --primitive-color-moss-900: oklch(0.3 0.055 155);
+    --primitive-color-moss-950: oklch(0.215 0.032 155);
+    --primitive-color-success-500: oklch(0.46 0.125 152);
+    --primitive-color-error-500: oklch(0.5 0.17 27);
+    --primitive-color-warning-500: oklch(0.7 0.135 85);
+    --primitive-color-disabled: oklch(0.6 0.015 150);
 
-    // Colors - State
-    --primitive-color-success-500: oklch(0.60 0.137 150.069);
-    --primitive-color-error-500: oklch(0.60 0.181 22.839); // raised from oklch(0.60 0.215 27.325) — terminal red on black (~7.2:1, was 3.9:1)
-    --primitive-color-warning-500: oklch(0.60 0.153 91.605); // raised from oklch(0.60 0.157 58.318) — better visibility on dark terminal bg
-    --primitive-color-disabled: oklch(0.60 0.009 258.338);
-
-    // Typography — DM Mono (monospace, technical-organic)
     --primitive-font-family-dm-mono-regular: "DM Mono", "DM Mono Fallback", "Courier New", monospace;
     --primitive-font-family-dm-mono-medium: "DM Mono", "DM Mono Fallback", "Courier New", monospace;
 
-    // Icons
+    // Escala fluida del tema, de 375 a 1440 px.
+    --primitive-font-size-xs: clamp(0.74rem, 0.7259rem + 0.0601vw, 0.78rem);
+    --primitive-font-size-sm: clamp(0.82rem, 0.8006rem + 0.0826vw, 0.875rem);
+    --primitive-font-size-base: clamp(0.9rem, 0.8789rem + 0.0901vw, 0.96rem);
+    --primitive-font-size-md: clamp(1rem, 0.9718rem + 0.1202vw, 1.08rem);
+    --primitive-font-size-lg: clamp(1.08rem, 1.0377rem + 0.1803vw, 1.2rem);
+    --primitive-font-size-xl: clamp(1.2rem, 1.112rem + 0.3756vw, 1.45rem);
+    --primitive-font-size-2xl: clamp(1.4rem, 1.2592rem + 0.6009vw, 1.8rem);
+    --primitive-font-size-3xl: clamp(1.6rem, 1.3711rem + 0.9765vw, 2.25rem);
+    --primitive-font-size-4xl: clamp(1.85rem, 1.5155rem + 1.4272vw, 2.8rem);
+    --primitive-line-height-tight: 1.1;
+    --primitive-line-height-snug: 1.25;
+    --primitive-line-height-normal: 1.5;
+    --primitive-line-height-relaxed: 1.7;
+    --primitive-letter-spacing-tight: -0.03em;
+
+    // Iconos
     --primitive-icon-arrow-default: url('#{$icon-path},<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M14.8299 11.2897L10.5899 7.0497C10.3864 6.88158 10.012 6.75391 9.87994 6.75391C9.74793 6.75391 9.61723 6.78004 9.49537 6.83081C9.37351 6.88158 9.26291 6.95598 9.16994 7.0497C8.98369 7.23707 8.87915 7.49052 8.87915 7.7547C8.87915 8.01889 8.98369 8.27234 9.16994 8.4597L12.7099 11.9997L9.16994 15.5397C8.98369 15.7271 8.87915 15.9805 8.87915 16.2447C8.87915 16.5089 8.98369 16.7623 9.16994 16.9497C9.26338 17.0424 9.3742 17.1157 9.49604 17.1655C9.61787 17.2152 9.74834 17.2405 9.87994 17.2397C10.0115 17.2405 10.142 17.2152 10.2638 17.1655C10.3857 17.1157 10.4965 17.0424 10.5899 16.9497L14.8299 12.7097C14.9237 12.6167 14.9981 12.5061 15.0488 12.3843C15.0996 12.2624 15.1257 12.1317 15.1257 11.9997C15.1257 11.8677 15.0996 11.737 15.0488 11.6151C14.9981 11.4933 14.9237 11.3827 14.8299 11.2897Z" fill="black"/></svg>');
     --primitive-icon-arrow-double: url('#{$icon-path},<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8.46002 8.28978C8.27172 8.09617 8.01422 7.98529 7.74416 7.98154C7.47411 7.97779 7.21363 8.08147 7.02002 8.26978C6.82641 8.45808 6.71554 8.71558 6.71179 8.98564C6.70804 9.25569 6.81172 9.51617 7.00002 9.70978L9.34002 11.9998L7.00002 14.2898C6.90629 14.3827 6.8319 14.4933 6.78113 14.6152C6.73036 14.7371 6.70422 14.8678 6.70422 14.9998C6.70422 15.1318 6.73036 15.2625 6.78113 15.3844C6.8319 15.5062 6.90629 15.6168 7.00002 15.7098C7.09298 15.8035 7.20359 15.8779 7.32545 15.9287C7.4473 15.9794 7.57801 16.0056 7.71002 16.0056C7.84203 16.0056 7.97274 15.9794 8.0946 15.9287C8.21646 15.8779 8.32706 15.8035 8.42002 15.7098L11.42 12.7098C11.5138 12.6168 11.5881 12.5062 11.6389 12.3844C11.6897 12.2625 11.7158 12.1318 11.7158 11.9998C11.7158 11.8678 11.6897 11.7371 11.6389 11.6152C11.5881 11.4933 11.5138 11.3827 11.42 11.2898L8.46002 8.28978ZM16.96 11.2898L13.96 8.28978C13.7717 8.10147 13.5163 7.99569 13.25 7.99569C12.9837 7.99569 12.7283 8.10147 12.54 8.28978C12.3517 8.47808 12.2459 8.73348 12.2459 8.99978C12.2459 9.26608 12.3517 9.52147 12.54 9.70978L14.84 11.9998L12.54 14.2898C12.4463 14.3827 12.3719 14.4933 12.3211 14.6152C12.2704 14.7371 12.2442 14.8678 12.2442 14.9998C12.2442 15.1318 12.2704 15.2625 12.3211 15.3844C12.3719 15.5062 12.4463 15.6168 12.54 15.7098C12.633 15.8035 12.7436 15.8779 12.8654 15.9287C12.9873 15.9794 13.118 16.0056 13.25 16.0056C13.382 16.0056 13.5127 15.9794 13.6346 15.9287C13.7565 15.8779 13.8671 15.8035 13.96 15.7098L16.96 12.7098C17.0564 12.6195 17.134 12.511 17.1882 12.3906C17.2424 12.2701 17.2723 12.1401 17.276 12.0081C17.2797 11.8761 17.2572 11.7446 17.2099 11.6213C17.1625 11.498 17.0912 11.3854 17 11.2898H16.96Z" fill="black"/></svg>');
     --primitive-icon-content-bars: url('#{$icon-path},<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 8H21C21.2652 8 21.5196 7.89464 21.7071 7.70711C21.8946 7.51957 22 7.26522 22 7C22 6.73478 21.8946 6.48043 21.7071 6.29289C21.5196 6.10536 21.2652 6 21 6H3C2.73478 6 2.48043 6.10536 2.29289 6.29289C2.10536 6.48043 2 6.73478 2 7C2 7.26522 2.10536 7.51957 2.29289 7.70711C2.48043 7.89464 2.73478 8 3 8ZM21 16H3C2.73478 16 2.48043 16.1054 2.29289 16.2929C2.10536 16.4804 2 16.7348 2 17C2 17.2652 2.10536 17.5196 2.29289 17.7071C2.48043 17.8946 2.73478 18 3 18H21C21.2652 18 21.5196 17.8946 21.7071 17.7071C21.8946 17.5196 22 17.2652 22 17C22 16.7348 21.8946 16.4804 21.7071 16.2929C21.5196 16.1054 21.2652 16 21 16ZM21 11H3C2.73478 11 2.48043 11.1054 2.29289 11.2929C2.10536 11.4804 2 11.7348 2 12C2 12.2652 2.10536 12.5196 2.29289 12.7071C2.48043 12.8946 2.73478 13 3 13H21C21.2652 13 21.5196 12.8946 21.7071 12.7071C21.8946 12.5196 22 12.2652 22 12C22 11.7348 21.8946 11.4804 21.7071 11.2929C21.5196 11.1054 21.2652 11 21 11Z" fill="black"/></svg>');
@@ -53,15 +226,7 @@
     --primitive-icon-ui-exclamation: url('#{$icon-path},<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 16C11.8022 16 11.6089 16.0587 11.4444 16.1686C11.28 16.2784 11.1518 16.4346 11.0761 16.6173C11.0004 16.8001 10.9806 17.0011 11.0192 17.1951C11.0578 17.3891 11.153 17.5673 11.2929 17.7071C11.4327 17.847 11.6109 17.9422 11.8049 17.9808C11.9989 18.0194 12.2 17.9996 12.3827 17.9239C12.5654 17.8482 12.7216 17.72 12.8315 17.5556C12.9414 17.3911 13 17.1978 13 17C13 16.7348 12.8946 16.4805 12.7071 16.2929C12.5196 16.1054 12.2652 16 12 16ZM12 8C11.7348 8 11.4804 8.10536 11.2929 8.29289C11.1054 8.48043 11 8.73478 11 9V13C11 13.2652 11.1054 13.5196 11.2929 13.7071C11.4804 13.8946 11.7348 14 12 14C12.2652 14 12.5196 13.8946 12.7071 13.7071C12.8946 13.5196 13 13.2652 13 13V9C13 8.73478 12.8946 8.48043 12.7071 8.29289C12.5196 8.10536 12.2652 8 12 8Z" fill="black"/></svg>');
     --primitive-icon-ui-home: url('#{$icon-path},<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M20.0001 7.99952L14.0001 2.73952C13.4501 2.24756 12.738 1.97559 12.0001 1.97559C11.2622 1.97559 10.5501 2.24756 10.0001 2.73952L4.00009 7.99952C3.68246 8.28359 3.42899 8.63207 3.25657 9.02176C3.08414 9.41145 2.99671 9.8334 3.00009 10.2595V18.9995C3.00009 19.7952 3.31617 20.5582 3.87877 21.1208C4.44138 21.6834 5.20445 21.9995 6.00009 21.9995H18.0001C18.7957 21.9995 19.5588 21.6834 20.1214 21.1208C20.684 20.5582 21.0001 19.7952 21.0001 18.9995V10.2495Z" fill="black"/></svg>');
     --primitive-icon-ui-tick: url('#{$icon-path},<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M18.7099 7.20986C18.617 7.11613 18.5064 7.04174 18.3845 6.99097C18.2627 6.9402 18.132 6.91406 17.9999 6.91406C17.8679 6.91406 17.7372 6.9402 17.6154 6.99097C17.4935 7.04174 17.3829 7.11613 17.29 7.20986L9.83995 14.6699L6.70995 11.5299C6.61343 11.4366 6.49949 11.3633 6.37463 11.3141C6.24978 11.2649 6.11645 11.2408 5.98227 11.2431C5.84809 11.2454 5.71568 11.2741 5.5926 11.3276C5.46953 11.3811 5.35819 11.4583 5.26495 11.5549C5.17171 11.6514 5.0984 11.7653 5.04919 11.8902C4.99999 12.015 4.97586 12.1484 4.97818 12.2825C4.9805 12.4167 5.00923 12.5491 5.06272 12.6722C5.11622 12.7953 5.19343 12.9066 5.28995 12.9999L9.12995 16.8399C9.22291 16.9336 9.33351 17.008 9.45537 17.0588C9.57723 17.1095 9.70794 17.1357 9.83995 17.1357C9.97196 17.1357 10.1027 17.1095 10.2245 17.0588C10.3464 17.008 10.457 16.9336 10.55 16.8399L18.7099 8.67986C18.8115 8.58622 18.8925 8.47257 18.9479 8.34607C19.0033 8.21957 19.0319 8.08296 19.0319 7.94486C19.0319 7.80676 19.0033 7.67015 18.9479 7.54365C18.8925 7.41715 18.8115 7.3035 18.7099 7.20986Z" fill="black"/></svg>');
-
-    // Filters
     --primitive-filter-forest: brightness(0) saturate(100%) invert(35%) sepia(72%) saturate(800%) hue-rotate(100deg) brightness(90%) contrast(105%);
-
-    // ================================================
-    // SECCIÓN 2: VARIABLES DEL TEMA
-    // ================================================
-
-    // Icons
     --icon-arrow-default: var(--primitive-icon-arrow-default);
     --icon-arrow-double: var(--primitive-icon-arrow-double);
     --icon-content-bars: var(--primitive-icon-content-bars);
@@ -71,92 +236,75 @@
     --icon-user-interface-home: var(--primitive-icon-ui-home);
     --icon-user-interface-tick: var(--primitive-icon-ui-tick);
 
-    // Colors - Semantic
-    --semantic-color-primary: var(--primitive-color-forest-500);
-    --semantic-color-secondary: var(--primitive-color-earth-500);
-    --semantic-color-tertiary: var(--primitive-color-moss-900);
-    --semantic-color-quaternary: var(--primitive-color-forest-600);
-    --semantic-color-quinary: var(--primitive-color-earth-600);
-
-    // Tinta sobre relleno (on-*): la que da ≥ 4,5:1 sobre cada relleno de
-    // marca, elegida por check:contraste. El relleno no cambia; cambia lo que
-    // va encima. Los que no aparecen se quedan en el texto inverso.
-    --semantic-color-on-primary: var(--semantic-color-ink-dark);
-    --semantic-color-on-secondary: var(--semantic-color-ink-dark);
-    --semantic-color-on-tertiary: var(--semantic-color-ink-light);
-    --semantic-color-on-quaternary: var(--semantic-color-ink-light);
-    --semantic-color-on-quinary: var(--semantic-color-ink-light);
-    --semantic-color-on-state-hover-primary: var(--semantic-color-ink-light);
-    --semantic-color-on-state-hover-secondary: var(--semantic-color-ink-light);
-    --semantic-color-on-state-hover-tertiary: var(--semantic-color-ink-light);
-    --semantic-color-on-state-hover-quaternary: var(--semantic-color-ink-light);
-    --semantic-color-placeholder: var(--semantic-color-primary-text); // texto: tinta, no relleno
-    --semantic-color-link-default: var(--semantic-color-primary-text); // el verde, como tinta: forest-500 daba 3,28:1
-
-    // Colors - State
-    --semantic-color-state-disabled: var(--primitive-color-disabled);
-    --semantic-focus-ring-color: var(--semantic-color-primary-strong); // 1.4.11: forest-500 daba 2,92:1 en claro
-    --semantic-color-state-hover-primary: var(--primitive-color-forest-600);
-    --semantic-color-state-hover-secondary: var(--primitive-color-earth-600);
-    --semantic-color-state-hover-tertiary: var(--primitive-color-forest-600);
-    --semantic-color-state-hover-quaternary: var(--primitive-color-forest-600);
-    --semantic-color-state-success: var(--primitive-color-success-500);
-    --semantic-color-state-error: var(--primitive-color-error-500);
-    --semantic-color-state-warning: var(--primitive-color-warning-500);
-    --semantic-color-selection-text: var(--semantic-color-on-primary);
-    --semantic-color-selection-bg: var(--primitive-color-forest-500);
+    // SECCIÓN 2: ROLES
+    // ================================================
+    --semantic-filter-primary: var(--primitive-filter-forest);
     --reset-selection-color: var(--semantic-color-selection-text);
     --reset-selection-bg: var(--semantic-color-selection-bg);
 
-    // Filters
-    --semantic-filter-primary: var(--primitive-filter-forest);
-
-    --semantic-color-text-primary: oklch(0.8 0.182 151.711); // 12:1 on bg-primary ✅ WCAG AAA — bright green
-    --semantic-color-text-secondary: oklch(0.871 0.136 154.449); // 8.0:1 on bg-primary ✅ WCAG AAA — light green
-    --semantic-color-text-tertiary: oklch(0.84 0.149 155.498); // 5.2:1 on bg-tertiary ✅ WCAG AA — mid green
-    --semantic-color-bg-primary: oklch(0.161 0.013 144.936); // page bg — terminal black
-    --semantic-color-bg-secondary: oklch(0.181 0.018 144.8); // sections — slightly lighter
-    --semantic-color-bg-tertiary: oklch(0.206 0.022 144.721); // cards, inputs
-    --semantic-color-border-default: oklch(0.278 0.045 144.26); // visible borders — dark green
-    --semantic-color-border-subtle: oklch(0.228 0.028 144.571); // subtle dividers
-    --semantic-color-border-strong: oklch(0.8 0.182 151.711); // green accent borders
-    --semantic-color-text-inverse: oklch(0.161 0.013 144.936); // text on light bg
+    // Ninguna negrita engordada: el texto resaltado va en el peso 500 real.
+    --reset-font-synthesis: style;
 
     --semantic-font-family-primary: var(--primitive-font-family-dm-mono-regular);
     --semantic-font-family-primary-bold: var(--primitive-font-family-dm-mono-medium);
-    // DM Mono no trae negrita: su «bold» es el Medium.
-    --semantic-font-weight-primary-bold: var(--primitive-font-weight-medium);
     --semantic-font-family-heading: var(--primitive-font-family-dm-mono-medium);
+    --semantic-font-family-heading-md: var(--primitive-font-family-dm-mono-medium);
+    --semantic-font-family-mono: var(--primitive-font-family-dm-mono-regular);
+    // Solo pesos que la familia trae: pedir uno mayor hace que el navegador
+    // engorde la letra a la fuerza.
+    --semantic-font-weight-primary-bold: var(--primitive-font-weight-medium);
+    --semantic-font-weight-bold: var(--primitive-font-weight-medium);
+    --semantic-font-weight-black: var(--primitive-font-weight-medium);
+    --semantic-font-weight-heading: var(--primitive-font-weight-medium);
+    --semantic-font-weight-heading-md: var(--primitive-font-weight-medium);
 
-    // Reset — DM Mono, technical grid style
-    // 400: el cuerpo siempre se pintó con DM Mono Regular. Pedía 500, pero la
-    // familia «--regular» solo tenía ese fichero; ahora que DM Mono es una
-    // familia con dos pesos, 500 lo pasaría todo a Medium.
-    --reset-html-font: normal normal 400 81.25%/1.8 var(--primitive-font-family-dm-mono-regular);
-    --reset-body-font-size: calc(3.5 * var(--primitive-space-base));
-    --reset-body-line-height: calc(6 * var(--primitive-space-base));
-    --reset-h-font-family: var(--primitive-font-family-dm-mono-medium);
-    --reset-h1-size: calc(14 * var(--primitive-space-base));
-    --reset-h1-line-height: calc(15 * var(--primitive-space-base));
-    --reset-h1-letter-spacing: 0.04em;
-    --reset-h2-size: calc(10 * var(--primitive-space-base));
-    --reset-h2-line-height: calc(11 * var(--primitive-space-base));
-    --reset-h2-letter-spacing: 0.03em;
-    --reset-h3-size: calc(7 * var(--primitive-space-base));
-    --reset-h3-line-height: calc(8 * var(--primitive-space-base));
-    --reset-h3-letter-spacing: 0.02em;
-    --reset-h4-size: calc(5.5 * var(--primitive-space-base));
-    --reset-h4-line-height: calc(6 * var(--primitive-space-base));
-    --reset-h4-letter-spacing: 0.01em;
-    --reset-h5-size: calc(4.5 * var(--primitive-space-base));
-    --reset-h5-line-height: calc(5 * var(--primitive-space-base));
-    --reset-h5-letter-spacing: 0.01em;
-    --reset-h6-size: calc(3.5 * var(--primitive-space-base));
-    --reset-h6-line-height: calc(4 * var(--primitive-space-base));
-    --reset-h6-letter-spacing: 0.01em;
+    --semantic-border-radius-none: 0;
+    --semantic-border-radius-sm: 0;
+    --semantic-border-radius-default: 0;
+    --semantic-border-radius-lg: 0;
+    --semantic-border-radius-xl: 0;
+    --semantic-border-radius-2xl: 0;
+    --semantic-border-radius-full: 0;
+    --semantic-border-radius-circle: 50%;
 
-    // Layout
-    --layout-max-width: calc(360 * var(--primitive-space-base));
+    --semantic-space-layout-sm: clamp(1rem, 0.85rem + 0.6vw, 1.375rem);
+    --semantic-space-layout-md: clamp(1.25rem, 0.95rem + 1.3vw, 2rem);
+    --semantic-space-layout-lg: clamp(1.75rem, 1.2rem + 2vw, 3rem);
+    --semantic-space-layout-xl: clamp(3.25rem, 2.2rem + 4.5vw, 5.5rem);
+    --semantic-space-layout-xxl: clamp(4rem, 2.5rem + 6vw, 7rem);
+
+    --semantic-shadow-focus: 0 0 0 0.1875rem color-mix(in srgb, var(--semantic-focus-ring-color) 40%, transparent);
+    --theme-focus-ring-width: 2px;
+    --theme-radius: var(--semantic-border-radius-lg);
+
+    // SECCIÓN 3: TITULARES Y CUERPO
+    // ================================================
+    --reset-html-font: normal normal 400 100%/1.5 var(--semantic-font-family-primary);
+    --reset-body-font-size: var(--semantic-font-size-body);
+    --reset-body-line-height: var(--primitive-line-height-relaxed);
+    --reset-h-font-family: var(--semantic-font-family-heading);
+    --reset-h1-size: var(--semantic-font-size-h1);
+    --reset-h1-line-height: var(--primitive-line-height-tight);
+    --reset-h1-letter-spacing: -0.04em;
+    --reset-h2-size: var(--semantic-font-size-h2);
+    --reset-h2-line-height: var(--primitive-line-height-snug);
+    --reset-h2-letter-spacing: -0.03em;
+    --reset-h3-size: var(--semantic-font-size-h3);
+    --reset-h3-line-height: var(--primitive-line-height-snug);
+    --reset-h3-letter-spacing: -0.03em;
+    --reset-h4-size: var(--semantic-font-size-h4);
+    --reset-h4-line-height: var(--primitive-line-height-snug);
+    --reset-h4-letter-spacing: -0.01em;
+    --reset-h5-size: var(--semantic-font-size-h5);
+    --reset-h5-line-height: var(--primitive-line-height-snug);
+    --reset-h5-letter-spacing: -0.01em;
+    --reset-h6-size: var(--semantic-font-size-h6);
+    --reset-h6-line-height: var(--primitive-line-height-snug);
+    --reset-h6-letter-spacing: -0.01em;
+
+    // SECCIÓN 4: PÁGINA
+    // ================================================
+    --layout-max-width: 84rem;
     --layout-pad-1: calc(2 * var(--primitive-space-base));
     --layout-gap-1: calc(var(--primitive-space-base));
     --layout-pad-2: calc(3 * var(--primitive-space-base));
@@ -167,12 +315,39 @@
     --layout-gap-4: calc(5 * var(--primitive-space-base));
     --layout-pad-5: calc(6 * var(--primitive-space-base));
     --layout-gap-5: calc(6 * var(--primitive-space-base));
+    // La columna de contenido, la misma en cabecera, secciones y pie.
+    --component-section-padding-inline: max(clamp(1.25rem, 3.5vw, 4rem), calc((100% - var(--layout-max-width)) / 2));
 
-    // Theme — zero radius, terminal precision
-    --theme-focus-ring-width: 2px;
-    --theme-radius: 0;
-
-    // List
+    // SECCIÓN 5: COMPONENTES
+    // ================================================
+    --component-button-border-width: 1px;
+    --component-button-primary-filled-border: var(--semantic-color-primary);
+    --component-button-border-radius: var(--semantic-border-radius-default);
+    // Cada cifra es una línea de tabla: etiqueta a un lado, valor al otro.
+    --component-stat-direction: row-reverse;
+    --component-stat-align: baseline;
+    --component-stat-padding: 0.75rem 0;
+    --component-stat-border-width: 0 0 1px;
+    --component-stat-number-font-size: var(--semantic-font-size-h5);
+    // Y cada característica, una entrada: icono, nombre y descripción en fila.
+    --component-feature-card-bg: transparent;
+    --component-feature-card-border-style: dashed;
+    --component-feature-card-border-width: 1px 0 0;
+    --component-feature-card-border-color: var(--semantic-color-border-default);
+    --component-feature-card-border-color-hover: var(--semantic-color-primary-strong);
+    --component-feature-card-shadow-hover: none;
+    --component-feature-card-hover-lift: 0px;
+    --component-feature-card-padding: 1.125rem 0;
+    --component-feature-card-row-span-wide: 1;
+    --component-feature-card-columns-wide: 1.5rem 16.5rem minmax(0, 1fr);
+    --component-feature-card-title-font-size: var(--semantic-font-size-h6);
+    --component-feature-icon-size: 1.5rem;
+    --component-feature-icon-border-radius: 0;
+    --component-pill-padding-block: 0.375rem;
+    --component-pill-padding-inline: 0.5rem;
+    --component-pill-font-weight: var(--semantic-font-weight-regular);
+    --component-table-state-hover-bg: var(--semantic-color-bg-secondary);
+    --component-table-state-hover-color: var(--semantic-color-text-primary);
     --component-list-ordered-gap: calc(8 * var(--semantic-space-stack-xs));
     --component-list-ordered-item-margin-top: var(--semantic-space-stack-sm);
     --component-list-ordered-counter-size: var(--semantic-space-stack-xl);
@@ -183,83 +358,31 @@
     --component-list-icon-size: var(--semantic-space-stack-lg);
     --component-list-lvl2-margin-left: var(--semantic-space-stack-xl);
     --component-list-lvl3-margin-left: var(--semantic-space-stack-xl);
-  }
 
-  // ================================================
-  // DARK MODE
-  // ================================================
+    @include dark-mode-tokens();
+    @include example-04-oscuro;
+  }
 
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
       @include dark-mode-tokens();
-      --semantic-color-link-default: var(--semantic-color-secondary-text); // la tierra, como tinta: earth-500 daba 3,42:1
-      --semantic-color-link-hover: var(--primitive-color-forest-50);
-      --semantic-color-link-visited: var(--primitive-color-forest-500);
-      --semantic-color-link-active: var(--primitive-color-earth-600);
-      --semantic-focus-ring-color: var(--primitive-color-earth-500);
-      --semantic-color-state-active: var(--primitive-color-forest-50);
-      --semantic-color-selection-bg: var(--primitive-color-forest-600);
-      --semantic-color-selection-text: var(--semantic-color-on-quaternary); // el relleno de la selección aquí es el cuaternario
+      @include example-04-oscuro;
     }
   }
 
   :root[data-theme="dark"] {
-    // El modo oscuro manual no reasignaba NADA de superficie: este bloque
-    // retocaba botones y enlaces pero nunca llamaba a dark-mode-tokens(), que
-    // es quien cambia fondos, textos y bordes. Resultado: con el sistema
-    // operativo en claro, pulsar el botón de oscuro no hacía nada visible —
-    // la página seguía clara con un par de acentos cambiados. Solo se veía el
-    // modo oscuro si el sistema ya estaba en oscuro, o sea justo cuando el
-    // botón no hacía falta.
     @include dark-mode-tokens();
-    --semantic-color-border-focus: var(--semantic-color-primary-strong);
-    --semantic-color-link-default: var(--semantic-color-secondary-text); // la tierra, como tinta: earth-500 daba 3,42:1
-    --semantic-color-link-hover: var(--primitive-color-forest-50);
-    --semantic-color-link-visited: var(--primitive-color-forest-500);
-    --semantic-color-link-active: var(--primitive-color-earth-600);
-    --semantic-focus-ring-color: var(--primitive-color-earth-500);
-    --semantic-color-state-active: var(--primitive-color-forest-50);
-    --semantic-color-selection-bg: var(--primitive-color-forest-600);
-    --semantic-color-selection-text: var(--semantic-color-on-quaternary); // el relleno de la selección aquí es el cuaternario
+    @include example-04-oscuro;
   }
 
   :root[data-theme="light"] {
-
-    color-scheme: light;
-    // Al forzar claro sí hay fondo claro: la tinta vuelve abajo.
-    --semantic-brand-text-lightness: 0.45;
-    --semantic-color-bg-primary: var(--primitive-color-sage-50);
-    --semantic-color-bg-secondary: var(--primitive-color-sage-100);
-    --semantic-color-bg-tertiary: var(--primitive-color-forest-50);
-    --semantic-color-bg-inverse: var(--primitive-color-moss-950);
-    --semantic-color-text-primary: var(--primitive-color-moss-950);
-    --semantic-color-text-secondary: oklch(0.427 0.07 153.988);
-    --semantic-color-text-tertiary: oklch(0.51 0.073 154.056);
-    --semantic-color-text-inverse: oklch(1 0 0);
-    --semantic-color-text-disabled: var(--primitive-color-disabled);
-    --semantic-color-border-default: oklch(0.824 0.048 154.835);
-    --semantic-color-border-subtle: oklch(0.913 0.042 154.042);
-    --semantic-color-border-strong: oklch(0.731 0.085 154.2);
-    --semantic-shadow-xs: var(--primitive-shadow-xs);
-    --semantic-shadow-sm: var(--primitive-shadow-sm);
-    --semantic-shadow-md: var(--primitive-shadow-md);
-    --semantic-shadow-lg: var(--primitive-shadow-lg);
-    --semantic-shadow-card: 0 1px 3px oklch(0.627 0.17 149.214 / 0.06), 0 4px 12px oklch(0.627 0.17 149.214 / 0.04);
-
-    @supports (color: oklch(0 0 0)) {
-      --semantic-shadow-xs: var(--primitive-shadow-xs);
-      --semantic-shadow-sm: var(--primitive-shadow-sm);
-      --semantic-shadow-md: var(--primitive-shadow-md);
-      --semantic-shadow-lg: var(--primitive-shadow-lg);
-    }
+    @include example-04-claro;
   }
-  // Navegadores del browserslist sin color relativo: las tintas como literal.
-  // Va al final para ganar, a igual especificidad, a lo declarado arriba.
+
   @include tintas-respaldo;
 }
 
-// FONTS — single source of truth: setup and every bundle-*.scss
-// call this mixin instead of repeating the @font-face list.
+// FUENTES
 // ================================================
 @mixin theme-example-04-fonts {
   @include syx-font("DM Mono", 400 500);

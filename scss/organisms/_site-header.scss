@@ -37,7 +37,7 @@
     padding: 0 var(--component-section-padding-inline);
     // stylelint-disable-next-line declaration-block-no-duplicate-properties -- respaldo sólido para navegadores sin color-mix(); la línea de abajo lo sustituye
     background-color: var(--semantic-color-bg-primary);
-    border-block-end: var(--semantic-border-width-thin) solid var(--semantic-color-border-subtle);
+    border-block-end: var(--component-site-header-border-width) solid var(--component-site-header-border-color);
     width: 100%;
     // Glassmorphism polish
     backdrop-filter: blur(0.75rem) saturate(150%);
@@ -103,7 +103,8 @@
         font-weight: var(--semantic-font-weight-medium);
         color: var(--semantic-color-text-secondary);
         text-decoration: none;
-        letter-spacing: 0.01em;
+        letter-spacing: var(--component-site-header-nav-tracking);
+        text-transform: var(--component-site-header-nav-transform);
         white-space: nowrap;
         @include transition(color 0.2s ease);
         padding: 0.25rem 0;
@@ -329,7 +330,7 @@
         display: block;
         font-size: var(--semantic-font-size-overline);
         font-weight: var(--semantic-font-weight-bold);
-        text-transform: uppercase;
+        text-transform: var(--semantic-text-transform-overline);
         letter-spacing: 0.08em;
         color: var(--semantic-color-text-secondary);
         margin-block-end: 0.5rem;

@@ -1,0 +1,42 @@
+// SITE: SUPERFICIE DE MARCA
+// ================================================
+// Portada, CTA y pie pueden ir sobre el color de la marca, y ahí el texto, los
+// botones y el foco de la página dejan de contrastar. Un --component-* declarado
+// en :root ya llega resuelto a la sección, así que cambiar solo el rol semántico
+// no lo movería: hay que redeclarar los dos.
+//
+// Los valores vienen de --component-brand-surface-*. Por defecto son los de la
+// página (site/tokens/_defaults.scss), de modo que nada cambia hasta que un tema
+// los redefine. La regla es la misma en los siete: el CSS con capa no puede
+// depender del tema (build:dist lo comprueba).
+// ================================================
+
+@mixin site-brand-surface {
+  --semantic-color-text-primary: var(--component-brand-surface-text-primary);
+  --semantic-color-text-secondary: var(--component-brand-surface-text-secondary);
+  --semantic-color-primary-text: var(--component-brand-surface-primary-text);
+  --semantic-focus-ring-color: var(--component-brand-surface-focus-ring-color);
+  --semantic-shadow-focus: var(--component-brand-surface-shadow-focus);
+  --component-section-divider-color: var(--component-brand-surface-section-divider-color);
+  --component-button-primary-filled-bg: var(--component-brand-surface-button-primary-filled-bg);
+  --component-button-primary-filled-border: var(--component-brand-surface-button-primary-filled-border);
+  --component-button-primary-filled-color: var(--component-brand-surface-button-primary-filled-color);
+  --component-button-primary-filled-bg-hover: var(--component-brand-surface-button-primary-filled-bg-hover);
+  --component-button-primary-filled-border-hover: var(--component-brand-surface-button-primary-filled-border-hover);
+  --component-button-primary-filled-color-hover: var(--component-brand-surface-button-primary-filled-color-hover);
+  --component-button-secondary-color: var(--component-brand-surface-button-secondary-color);
+  --component-button-secondary-border: var(--component-brand-surface-button-secondary-border);
+  --component-button-secondary-color-hover: var(--component-brand-surface-button-secondary-color-hover);
+  --component-button-secondary-border-hover: var(--component-brand-surface-button-secondary-border-hover);
+  --component-button-secondary-bg-hover: var(--component-brand-surface-button-secondary-bg-hover);
+  --component-button-shadow-focus: var(--component-brand-surface-button-shadow-focus);
+  --component-pill-primary-bg: var(--component-brand-surface-pill-primary-bg);
+  --component-pill-primary-color: var(--component-brand-surface-pill-primary-color);
+  --component-pill-primary-border-color: var(--component-brand-surface-pill-primary-border-color);
+  --component-pill-neutral-bg: var(--component-brand-surface-pill-neutral-bg);
+  --component-pill-neutral-color: var(--component-brand-surface-pill-neutral-color);
+  --component-pill-neutral-border-color: var(--component-brand-surface-pill-neutral-border-color);
+  --component-code-inline-bg: var(--component-brand-surface-code-inline-bg);
+  --component-code-inline-color: var(--component-brand-surface-code-inline-color);
+  --component-code-inline-border-color: var(--component-brand-surface-code-inline-border-color);
+}

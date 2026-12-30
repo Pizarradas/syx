@@ -97,7 +97,7 @@ comprobar('resolveColor sigue el tema y el modo', () => {
 });
 
 comprobar('resolveColor reduce color-mix() y var(), y acepta la forma objeto', () => {
-  const d = syx.resolveColor({ token: 'var(--semantic-color-category-1-bg)', theme: 'example-03', mode: 'dark', detailed: true });
+  const d = syx.resolveColor({ token: 'var(--semantic-color-tone-primary-subtle-bg)', theme: 'example-03', mode: 'dark', detailed: true });
   if (!/^color-mix\(/.test(d.value)) throw new Error(`el caso ya no es un color-mix: ${d.value} — elegir otro token`);
   if (!/^#[0-9a-f]{6}$/.test(d.hex)) throw new Error(`hex mal formado: ${d.hex}`);
   if (d.clipped !== null) throw new Error('el recorte de una mezcla no se sigue: clipped debería ser null');

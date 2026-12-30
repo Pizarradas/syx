@@ -33,13 +33,23 @@
     @supports (grid-template-rows: subgrid) {
       grid-row: span var(--component-feature-card-row-span);
       grid-template-rows: subgrid;
+
+      // Con una sola fila y columnas propias, la tarjeta se tumba: icono,
+      // titular y texto uno al lado del otro.
+      @include breakpoint(laptop) {
+        grid-row: span var(--component-feature-card-row-span-wide);
+        grid-template-columns: var(--component-feature-card-columns-wide);
+      }
     }
-    padding: var(--semantic-space-layout-md);
-    background-color: var(--component-feature-card-bg);
-    border:
-      var(--component-feature-card-border-width)
-      var(--component-feature-card-border-style)
-      var(--component-feature-card-border-color);
+    padding: var(--component-feature-card-padding);
+    // El dibujo de fondo admite varias capas con su posición y su tamaño (unos
+    // corchetes en las esquinas, por ejemplo); el color va debajo de todas.
+    background: var(--component-feature-card-bg-image) var(--component-feature-card-bg);
+    // Por propiedades y no con el atajo `border`: así el grosor admite un valor
+    // por lado (`2px 0 0` deja la tarjeta con un solo filete arriba).
+    border-style: var(--component-feature-card-border-style);
+    border-width: var(--component-feature-card-border-width);
+    border-color: var(--component-feature-card-border-color);
     border-radius: var(--component-feature-card-border-radius);
     box-shadow: var(--component-feature-card-shadow);
     @include transition(
@@ -60,10 +70,11 @@
     // &__title
     &__title {
       font-family: var(--semantic-font-family-heading);
-      font-size: var(--semantic-font-size-h5);
+      font-size: var(--component-feature-card-title-font-size);
       line-height: var(--semantic-line-height-heading);
       font-weight: var(--semantic-font-weight-bold);
-      color: var(--semantic-color-text-primary);
+      text-transform: var(--component-feature-card-title-transform);
+      color: var(--component-feature-card-title-color);
       margin: 0;
     }
 
@@ -72,7 +83,7 @@
       font-family: var(--semantic-font-family-primary);
       font-size: var(--semantic-font-size-body-small);
       line-height: var(--semantic-line-height-body);
-      color: var(--semantic-color-text-secondary);
+      color: var(--component-feature-card-body-color);
       margin: 0;
     }
 

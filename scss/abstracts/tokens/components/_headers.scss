@@ -73,4 +73,9 @@
   // (Vivía en _sections.scss con los tokens de la home; esos se fueron a la
   // capa del sitio, scss/site/tokens/, y este se queda porque es del sistema.)
   --component-section-padding-inline: var(--semantic-space-layout-md);
+  // org-site-header: el filete de abajo y la voz del menú.
+  --component-site-header-border-width: var(--semantic-border-width-thin);
+  --component-site-header-border-color: var(--semantic-color-border-subtle);
+  --component-site-header-nav-tracking: 0.01em;
+  --component-site-header-nav-transform: none;
 }

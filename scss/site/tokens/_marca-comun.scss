@@ -1,0 +1,127 @@
+// SITE TOKENS: LO QUE COMPARTEN LOS SEIS TEMAS DE EJEMPLO
+// ================================================
+// Tres mixins que evitan repetir la misma traducción seis veces:
+//
+//   site-rampa-marca       la pila de capas, el diagrama de tokens y la escala
+//                          de puntuación, pintados con los colores del tema. Los
+//                          valores por defecto usan la rampa genérica (verde,
+//                          morado, azul, amarillo): dentro de un tema coral o
+//                          verde parecían de otra marca.
+//   site-epigrafe-texto    el epígrafe de sección sin caja, como etiqueta.
+//   site-superficie-marca  lo que va encima de una portada, un cierre o un pie
+//                          pintados con el color de la marca.
+//
+// Todo sale de roles semánticos, así que sigue solo al modo claro y al oscuro.
+// ================================================
+
+@mixin site-rampa-marca {
+  // Pila de @layer: de más a menos marca, de utilities a reset.
+  --component-layer-utilities-accent: var(--semantic-color-primary);
+  --component-layer-organisms-accent: color-mix(in oklab, var(--semantic-color-primary) 84%, var(--semantic-color-bg-primary));
+  --component-layer-molecules-accent: color-mix(in oklab, var(--semantic-color-primary) 70%, var(--semantic-color-bg-primary));
+  --component-layer-atoms-accent: color-mix(in oklab, var(--semantic-color-primary) 56%, var(--semantic-color-bg-primary));
+  --component-layer-tokens-accent: color-mix(in oklab, var(--semantic-color-primary) 42%, var(--semantic-color-bg-primary));
+  --component-layer-base-accent: color-mix(in oklab, var(--semantic-color-primary) 30%, var(--semantic-color-bg-primary));
+  --component-layer-reset-accent: color-mix(in oklab, var(--semantic-color-primary) 20%, var(--semantic-color-bg-primary));
+  --component-layer-utilities-color: var(--semantic-color-primary-text);
+  --component-layer-organisms-color: var(--semantic-color-text-primary);
+  --component-layer-molecules-color: var(--semantic-color-text-primary);
+  --component-layer-atoms-color: var(--semantic-color-text-primary);
+  --component-layer-tokens-color: var(--semantic-color-text-secondary);
+  --component-layer-base-color: var(--semantic-color-text-secondary);
+  --component-layer-reset-color: var(--semantic-color-text-secondary);
+
+  // Diagrama de tokens: del gris de la tinta al color de la marca.
+  --component-token-primitive-accent: var(--semantic-color-text-tertiary);
+  --component-token-theme-accent: var(--semantic-color-secondary-text);
+  --component-token-semantic-accent: var(--semantic-color-text-primary);
+  --component-token-component-accent: var(--semantic-color-primary-text);
+  --component-token-step-color: var(--semantic-color-bg-primary);
+  --component-token-theme-step-color: var(--semantic-color-bg-primary);
+  --component-token-component-step-color: var(--semantic-color-bg-primary);
+  --component-token-primitive-badge-color: var(--semantic-color-text-secondary);
+  --component-token-theme-badge-color: var(--semantic-color-secondary-text);
+  --component-token-semantic-badge-color: var(--semantic-color-text-primary);
+  --component-token-component-badge-color: var(--semantic-color-primary-text);
+  --component-token-primitive-badge-bg: transparent;
+  --component-token-theme-badge-bg: transparent;
+  --component-token-semantic-badge-bg: transparent;
+  --component-token-component-badge-bg: transparent;
+  --component-token-connector-label-opacity: 1;
+
+  // Puntuación (why-syx): secuencial de un solo tono.
+  --component-score-1-bg: transparent;
+  --component-score-2-bg: color-mix(in oklab, var(--semantic-color-primary) 12%, var(--semantic-color-bg-primary));
+  --component-score-3-bg: color-mix(in oklab, var(--semantic-color-primary) 26%, var(--semantic-color-bg-primary));
+  --component-score-4-bg: color-mix(in oklab, var(--semantic-color-primary) 42%, var(--semantic-color-bg-primary));
+  --component-score-5-bg: var(--semantic-color-primary);
+  --component-score-4-color: var(--semantic-color-text-primary);
+  --component-score-5-color: var(--semantic-color-on-primary);
+  --component-score-2-border: transparent;
+  --component-score-3-border: transparent;
+  --component-score-4-border: transparent;
+  --component-score-5-border: transparent;
+}
+
+@mixin site-epigrafe-texto($color: var(--semantic-color-text-secondary)) {
+  --component-section-overline-bg: transparent;
+  --component-section-overline-border-width: 0;
+  --component-section-overline-padding: 0;
+  --component-section-overline-color: #{$color};
+}
+
+// $tinta      texto principal          $tinta-2   texto secundario
+// $filete     líneas y bordes          $acento    relleno del botón y foco
+// $sobre      tinta sobre el acento    $acento-2  relleno del botón al pasar
+// $velo       fondo de píldoras y código
+@mixin site-superficie-marca($tinta, $tinta-2, $filete, $acento, $sobre, $acento-2, $velo) {
+  --component-brand-surface-text-primary: #{$tinta};
+  --component-brand-surface-text-secondary: #{$tinta-2};
+  --component-brand-surface-primary-text: #{$acento};
+  --component-brand-surface-focus-ring-color: #{$acento};
+  --component-brand-surface-shadow-focus: 0 0 0 0.1875rem #{$acento};
+  --component-brand-surface-button-shadow-focus: 0 0 0 0.1875rem #{$acento};
+  --component-brand-surface-section-divider-color: #{$filete};
+  --component-brand-surface-button-primary-filled-bg: #{$acento};
+  --component-brand-surface-button-primary-filled-border: #{$acento};
+  --component-brand-surface-button-primary-filled-color: #{$sobre};
+  --component-brand-surface-button-primary-filled-bg-hover: #{$acento-2};
+  --component-brand-surface-button-primary-filled-border-hover: #{$acento-2};
+  --component-brand-surface-button-primary-filled-color-hover: #{$sobre};
+  --component-brand-surface-button-secondary-color: #{$tinta};
+  --component-brand-surface-button-secondary-border: #{$tinta};
+  --component-brand-surface-button-secondary-color-hover: #{$tinta};
+  --component-brand-surface-button-secondary-border-hover: #{$acento};
+  --component-brand-surface-button-secondary-bg-hover: #{$velo};
+  --component-brand-surface-pill-primary-bg: transparent;
+  --component-brand-surface-pill-primary-color: #{$tinta};
+  --component-brand-surface-pill-primary-border-color: #{$filete};
+  --component-brand-surface-pill-neutral-bg: transparent;
+  --component-brand-surface-pill-neutral-color: #{$tinta-2};
+  --component-brand-surface-pill-neutral-border-color: #{$filete};
+  --component-brand-surface-code-inline-bg: #{$velo};
+  --component-brand-surface-code-inline-color: #{$tinta};
+  --component-brand-surface-code-inline-border-color: transparent;
+  --component-hero-scroll-hint-opacity: 1;
+  --component-hero-stats-border-color: #{$filete};
+}
+
+// Cierre oscuro en los dos modos, con su propio botón.
+@mixin site-cierre-oscuro($bg, $tinta, $tinta-2, $acento, $sobre) {
+  --component-cta-bg: linear-gradient(#{$bg} 0 0);
+  --component-cta-color: #{$tinta};
+  --component-cta-overline-color: #{$acento};
+  --component-cta-sub-color: #{$tinta-2};
+  --component-cta-decor-bg: transparent;
+  --component-cta-button-bg: #{$acento};
+  --component-cta-button-border: #{$acento};
+  --component-cta-button-color: #{$sobre};
+  --component-cta-button-bg-hover: #{$tinta};
+  --component-cta-button-border-hover: #{$tinta};
+  --component-cta-button-color-hover: #{$sobre};
+  --component-cta-focus-ring-color: #{$acento};
+  --component-cta-code-bg: transparent;
+  --component-cta-code-color: #{$tinta};
+  --component-cta-code-border-color: color-mix(in oklab, #{$tinta} 45%, #{$bg});
+  --component-cta-code-border-radius: 0;
+}

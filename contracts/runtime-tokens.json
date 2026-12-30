@@ -2,9 +2,9 @@
   "_meta": {
     "source": "css/styles-theme-example-01.css",
     "stats": {
-      "total": 1465,
-      "official": 1403,
-      "legacy": 62
+      "total": 1622,
+      "official": 1559,
+      "legacy": 63
     }
   },
   "tokens": {
@@ -1516,35 +1516,50 @@
     "--semantic-color-primary": {
       "value": "var(--primitive-color-purple-500)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-secondary": {
       "value": "var(--primitive-color-pink-500)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-tertiary": {
       "value": "var(--primitive-color-blue-500)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-quaternary": {
       "value": "var(--primitive-color-green-500)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-quinary": {
       "value": "var(--primitive-color-yellow-500)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1554,7 +1569,10 @@
         ":root",
         ":root:not([data-theme=light])",
         ":root[data-theme=light]",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "semantic"
     },
@@ -1673,7 +1691,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1696,7 +1715,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1705,7 +1725,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1714,7 +1735,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1723,7 +1745,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1732,7 +1755,11 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "semantic"
     },
@@ -1741,7 +1768,11 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "semantic"
     },
@@ -1750,7 +1781,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1759,7 +1791,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1768,7 +1801,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1789,35 +1823,50 @@
     "--semantic-color-on-primary": {
       "value": "var(--semantic-color-text-inverse)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-on-secondary": {
       "value": "var(--semantic-color-text-inverse)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-on-tertiary": {
       "value": "var(--semantic-color-text-inverse)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-on-quaternary": {
       "value": "var(--semantic-color-text-inverse)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-on-quinary": {
       "value": "var(--semantic-color-text-inverse)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1826,7 +1875,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1835,7 +1885,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1844,7 +1895,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1853,7 +1905,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1876,7 +1929,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1885,7 +1939,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1894,7 +1949,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1902,14 +1958,19 @@
       "value": "var(--semantic-color-primary-strong)",
       "usedInSelectors": [
         ":root",
-        ":root[data-theme=dark]"
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-border-control": {
       "value": "var(--primitive-color-gray-500)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1918,7 +1979,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1927,7 +1989,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1936,7 +1999,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1945,7 +2009,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1954,7 +2019,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1963,7 +2029,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1972,7 +2039,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1981,7 +2049,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -1990,7 +2059,11 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "semantic"
     },
@@ -1999,7 +2072,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -2008,35 +2082,48 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-state-success": {
       "value": "var(--primitive-color-success-500)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-state-error": {
       "value": "var(--primitive-color-error-500)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-state-warning": {
       "value": "var(--primitive-color-warning-500)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-state-info": {
       "value": "var(--primitive-color-blue-500)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -2108,7 +2195,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -2117,7 +2205,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -2126,7 +2215,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -2245,98 +2335,140 @@
     "--semantic-color-category-1-bg": {
       "value": "var(--semantic-color-tone-primary-subtle-bg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-category-1-fg": {
       "value": "var(--semantic-color-tone-primary-subtle-fg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-category-2-bg": {
       "value": "var(--semantic-color-tone-secondary-subtle-bg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-category-2-fg": {
       "value": "var(--semantic-color-tone-secondary-subtle-fg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-category-3-bg": {
       "value": "var(--semantic-color-tone-success-subtle-bg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-category-3-fg": {
       "value": "var(--semantic-color-tone-success-subtle-fg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-category-4-bg": {
       "value": "var(--semantic-color-tone-primary-subtle-bg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-category-4-fg": {
       "value": "var(--semantic-color-tone-primary-subtle-fg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-category-5-bg": {
       "value": "var(--semantic-color-tone-warning-subtle-bg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-category-5-fg": {
       "value": "var(--semantic-color-tone-warning-subtle-fg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-category-6-bg": {
       "value": "var(--semantic-color-tone-error-subtle-bg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-category-6-fg": {
       "value": "var(--semantic-color-tone-error-subtle-fg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-bg-emphasis": {
       "value": "var(--primitive-color-gray-900)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-on-emphasis": {
       "value": "var(--primitive-color-white)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -2350,14 +2482,20 @@
     "--semantic-color-code-fg": {
       "value": "var(--primitive-color-gray-100)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-code-comment": {
       "value": "var(--primitive-color-gray-400)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -2411,7 +2549,10 @@
     "--semantic-color-code-inline-bg": {
       "value": "var(--semantic-color-bg-tertiary)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -2420,15 +2561,18 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=light]",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
     "--semantic-color-code-inline-border": {
       "value": "var(--semantic-color-border-subtle)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -2672,6 +2816,13 @@
     },
     "--semantic-letter-spacing-wider": {
       "value": "var(--primitive-letter-spacing-wider)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "semantic"
+    },
+    "--semantic-text-transform-overline": {
+      "value": "uppercase",
       "usedInSelectors": [
         ":root"
       ],
@@ -2969,7 +3120,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -2978,7 +3130,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -2987,7 +3140,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -2996,7 +3150,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -3012,7 +3167,10 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "semantic"
     },
@@ -3028,7 +3186,8 @@
       "usedInSelectors": [
         ":root",
         ":root:not([data-theme=light])",
-        ":root[data-theme=dark]"
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "semantic"
     },
@@ -3271,49 +3430,70 @@
     "--component-button-primary-filled-color": {
       "value": "var(--semantic-color-on-primary)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
     "--component-button-primary-filled-bg": {
       "value": "var(--semantic-color-primary)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
     "--component-button-primary-filled-border": {
       "value": "var(--semantic-color-primary-text)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
     "--component-button-primary-filled-color-hover": {
       "value": "var(--semantic-color-on-state-hover-primary)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
     "--component-button-primary-filled-bg-hover": {
       "value": "var(--semantic-color-state-hover-primary)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
     "--component-button-primary-filled-border-hover": {
       "value": "var(--semantic-color-state-hover-primary)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
     "--component-button-secondary-color": {
       "value": "var(--semantic-color-secondary-text)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
@@ -3327,28 +3507,40 @@
     "--component-button-secondary-border": {
       "value": "var(--semantic-color-secondary-text)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
     "--component-button-secondary-color-hover": {
       "value": "var(--semantic-color-secondary-text)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
     "--component-button-secondary-bg-hover": {
       "value": "color-mix(in srgb, var(--semantic-color-secondary) 10%, transparent)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
     "--component-button-secondary-border-hover": {
       "value": "var(--semantic-color-state-hover-secondary)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
@@ -3628,7 +3820,10 @@
     "--component-button-shadow-focus": {
       "value": "var(--semantic-shadow-focus)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
@@ -5179,6 +5374,55 @@
       ],
       "category": "component"
     },
+    "--component-stat-direction": {
+      "value": "column",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-stat-align": {
+      "value": "center",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-stat-padding": {
+      "value": "0",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-stat-border-width": {
+      "value": "0",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-stat-border-color": {
+      "value": "var(--semantic-color-border-default)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-stat-number-font-size": {
+      "value": "clamp(2.5rem, 6vw, 4rem)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-stat-text-align": {
+      "value": "center",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
     "--component-label-padding-sm": {
       "value": "var(--semantic-space-component-xs)",
       "usedInSelectors": [
@@ -5424,6 +5668,34 @@
       ],
       "category": "component"
     },
+    "--component-site-header-border-width": {
+      "value": "var(--semantic-border-width-thin)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-site-header-border-color": {
+      "value": "var(--semantic-color-border-subtle)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-site-header-nav-tracking": {
+      "value": "0.01em",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-site-header-nav-transform": {
+      "value": "none",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
     "--component-icon-size-sm": {
       "value": "1rem",
       "usedInSelectors": [
@@ -5545,7 +5817,8 @@
     "--component-feature-card-bg": {
       "value": "var(--semantic-color-bg-primary)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-features__grid > :first-child"
       ],
       "category": "component"
     },
@@ -5566,7 +5839,8 @@
     "--component-feature-card-border-color": {
       "value": "var(--semantic-color-border-subtle)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-features__grid > :first-child"
       ],
       "category": "component"
     },
@@ -5609,6 +5883,65 @@
       "value": "3",
       "usedInSelectors": [
         ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-card-row-span-wide": {
+      "value": "3",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-card-columns-wide": {
+      "value": "none",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-card-padding": {
+      "value": "var(--semantic-space-layout-md)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-card-bg-image": {
+      "value": "none",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-card-title-font-size": {
+      "value": "var(--semantic-font-size-h5)",
+      "usedInSelectors": [
+        ":root",
+        ".org-home-features__grid > :first-child"
+      ],
+      "category": "component"
+    },
+    "--component-feature-card-title-transform": {
+      "value": "none",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-card-title-color": {
+      "value": "var(--semantic-color-text-primary)",
+      "usedInSelectors": [
+        ":root",
+        ".org-home-features__grid > :first-child"
+      ],
+      "category": "component"
+    },
+    "--component-feature-card-body-color": {
+      "value": "var(--semantic-color-text-secondary)",
+      "usedInSelectors": [
+        ":root",
+        ".org-home-features__grid > :first-child"
       ],
       "category": "component"
     },
@@ -5752,24 +6085,54 @@
       ],
       "category": "component"
     },
+    "--component-pill-font-weight": {
+      "value": "var(--semantic-font-weight-bold)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-pill-padding-block": {
+      "value": "calc(var(--semantic-space-component-xs) * 2)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-pill-padding-inline": {
+      "value": "calc(var(--semantic-space-component-xs) * 6)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
     "--component-pill-primary-bg": {
       "value": "var(--semantic-color-tone-primary-subtle-bg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
     "--component-pill-primary-color": {
       "value": "var(--semantic-color-tone-primary-subtle-fg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
     "--component-pill-primary-border-color": {
       "value": "var(--semantic-color-tone-primary-subtle-border)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
@@ -5860,21 +6223,30 @@
     "--component-pill-neutral-bg": {
       "value": "var(--semantic-color-bg-tertiary)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
     "--component-pill-neutral-color": {
       "value": "var(--semantic-color-text-secondary)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
     "--component-pill-neutral-border-color": {
       "value": "var(--semantic-color-border-subtle)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
@@ -6119,14 +6491,20 @@
     "--component-code-inline-bg": {
       "value": "var(--semantic-color-code-inline-bg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
     "--component-code-inline-color": {
       "value": "var(--semantic-color-code-inline-fg)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
@@ -6147,7 +6525,10 @@
     "--component-code-inline-border-color": {
       "value": "var(--semantic-color-code-inline-border)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
@@ -7663,6 +8044,13 @@
       ],
       "category": "reset"
     },
+    "--reset-font-synthesis": {
+      "value": "weight style",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "reset"
+    },
     "--reset-body-color": {
       "value": "var(--semantic-color-text-primary)",
       "usedInSelectors": [
@@ -7993,21 +8381,21 @@
       "category": "icon"
     },
     "--primitive-color-cyan-500": {
-      "value": "oklch(0.60 0.165 70.08)",
+      "value": "oklch(0.8 0.165 75)",
       "usedInSelectors": [
         ":root"
       ],
       "category": "primitive"
     },
     "--primitive-color-orange-500": {
-      "value": "oklch(0.60 0.177 277.366)",
+      "value": "oklch(0.32 0.16 277)",
       "usedInSelectors": [
         ":root"
       ],
       "category": "primitive"
     },
     "--primitive-color-disabled": {
-      "value": "oklch(0.60 0.012 247.971)",
+      "value": "oklch(0.6 0.012 277)",
       "usedInSelectors": [
         ":root"
       ],
@@ -8611,7 +8999,10 @@
     "--component-section-divider-color": {
       "value": "var(--semantic-color-border-subtle)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ".org-home-cta",
+        ".org-home-footer",
+        ".org-home-hero"
       ],
       "category": "component"
     },
@@ -8624,6 +9015,13 @@
     },
     "--component-section-bg-image": {
       "value": "none",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-section-alt-bg": {
+      "value": "var(--semantic-color-bg-secondary)",
       "usedInSelectors": [
         ":root"
       ],
@@ -8680,6 +9078,181 @@
     },
     "--component-section-rule-spacing": {
       "value": "0",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-section-header-display-wide": {
+      "value": "block",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-section-header-columns-wide": {
+      "value": "none",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-section-header-gap-wide": {
+      "value": "var(--semantic-space-layout-lg)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-section-overline-column-wide": {
+      "value": "1 / -1",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-section-overline-row-wide": {
+      "value": "auto",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-section-title-column-wide": {
+      "value": "auto",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-section-sub-column-wide": {
+      "value": "auto",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-section-sub-align-wide": {
+      "value": "auto",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-section-title-transform": {
+      "value": "none",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-card-padding-narrow": {
+      "value": "var(--semantic-space-component-lg)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-section-title-wrap": {
+      "value": "wrap",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-grid-columns": {
+      "value": "repeat( auto-fill, minmax(min(100%, max(18rem, (100% - 2 * var(--component-grid-gutter)) / 3)), 1fr) )",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-grid-columns-wide": {
+      "value": "var(--component-feature-grid-columns)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-grid-gap": {
+      "value": "var(--component-grid-gutter)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-grid-lead-column-wide": {
+      "value": "auto",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-grid-lead-odd-column-wide": {
+      "value": "var(--component-feature-grid-lead-column-wide)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-grid-close-column-wide": {
+      "value": "auto",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-grid-lead-bg": {
+      "value": "var(--component-feature-card-bg)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-grid-lead-border-color": {
+      "value": "var(--component-feature-card-border-color)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-grid-lead-title-color": {
+      "value": "var(--component-feature-card-title-color)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-grid-lead-body-color": {
+      "value": "var(--component-feature-card-body-color)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-feature-grid-lead-title-font-size": {
+      "value": "var(--component-feature-card-title-font-size)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-theme-grid-columns": {
+      "value": "repeat( auto-fill, minmax( min(100%, max(var(--component-theme-grid-min), (100% - 3 * var(--component-grid-gutter)) / 4)), 1fr ) )",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-theme-grid-columns-wide": {
+      "value": "var(--component-theme-grid-columns)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-theme-grid-lead-column-wide": {
+      "value": "auto",
       "usedInSelectors": [
         ":root"
       ],
@@ -8769,6 +9342,219 @@
       ],
       "category": "component"
     },
+    "--component-brand-surface-text-primary": {
+      "value": "var(--semantic-color-text-primary)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-text-secondary": {
+      "value": "var(--semantic-color-text-secondary)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-primary-text": {
+      "value": "var(--semantic-color-primary-text)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-focus-ring-color": {
+      "value": "var(--semantic-focus-ring-color)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-shadow-focus": {
+      "value": "var(--semantic-shadow-focus)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-section-divider-color": {
+      "value": "var(--component-section-divider-color)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-button-primary-filled-bg": {
+      "value": "var(--component-button-primary-filled-bg)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-button-primary-filled-border": {
+      "value": "var(--component-button-primary-filled-border)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-button-primary-filled-color": {
+      "value": "var(--component-button-primary-filled-color)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-button-primary-filled-bg-hover": {
+      "value": "var(--component-button-primary-filled-bg-hover)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-button-primary-filled-border-hover": {
+      "value": "var(--component-button-primary-filled-border-hover)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-button-primary-filled-color-hover": {
+      "value": "var(--component-button-primary-filled-color-hover)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-button-secondary-color": {
+      "value": "var(--component-button-secondary-color)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-button-secondary-border": {
+      "value": "var(--component-button-secondary-border)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-button-secondary-color-hover": {
+      "value": "var(--component-button-secondary-color-hover)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-button-secondary-border-hover": {
+      "value": "var(--component-button-secondary-border-hover)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-button-secondary-bg-hover": {
+      "value": "var(--component-button-secondary-bg-hover)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-button-shadow-focus": {
+      "value": "var(--component-button-shadow-focus)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-pill-primary-bg": {
+      "value": "var(--component-pill-primary-bg)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-pill-primary-color": {
+      "value": "var(--component-pill-primary-color)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-pill-primary-border-color": {
+      "value": "var(--component-pill-primary-border-color)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-pill-neutral-bg": {
+      "value": "var(--component-pill-neutral-bg)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-pill-neutral-color": {
+      "value": "var(--component-pill-neutral-color)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-pill-neutral-border-color": {
+      "value": "var(--component-pill-neutral-border-color)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-code-inline-bg": {
+      "value": "var(--component-code-inline-bg)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-code-inline-color": {
+      "value": "var(--component-code-inline-color)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-brand-surface-code-inline-border-color": {
+      "value": "var(--component-code-inline-border-color)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-bg": {
+      "value": "transparent",
+      "usedInSelectors": [
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
+      ],
+      "category": "component"
+    },
+    "--component-hero-margin": {
+      "value": "0",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-radius": {
+      "value": "0",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
     "--component-hero-text-align": {
       "value": "center",
       "usedInSelectors": [
@@ -8804,8 +9590,22 @@
       ],
       "category": "component"
     },
+    "--component-hero-padding-block-end": {
+      "value": "var(--component-section-padding-block)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
     "--component-hero-scroll-hint-align": {
       "value": "center",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-scroll-hint-opacity": {
+      "value": "0.7",
       "usedInSelectors": [
         ":root"
       ],
@@ -8820,6 +9620,251 @@
     },
     "--component-token-layer-badge-width": {
       "value": "10rem",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-connector-label-opacity": {
+      "value": "0.7",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-title-font-size": {
+      "value": "clamp(1.5rem, 4vw, 2.25rem)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-title-weight": {
+      "value": "800",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-title-tracking": {
+      "value": "-0.02em",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-title-leading": {
+      "value": "var(--semantic-line-height-heading)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-code-padding": {
+      "value": "var(--semantic-space-layout-md)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-code-gap": {
+      "value": "var(--semantic-space-layout-sm)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-code-radius": {
+      "value": "var(--component-code-border-radius)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-layer-title-font-size": {
+      "value": "clamp(1.75rem, 4vw, 2.75rem)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-layer-title-tracking": {
+      "value": "-0.025em",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-layer-title-leading": {
+      "value": "var(--semantic-line-height-heading)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-diagram-direction-wide": {
+      "value": "column",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-layer-display-wide": {
+      "value": "grid",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-layer-flex-wide": {
+      "value": "none",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-layer-indent": {
+      "value": "0rem",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-layer-padding": {
+      "value": "1.5rem",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-layer-title-font-size": {
+      "value": "1.125rem",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-layer-title-weight": {
+      "value": "700",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-label-weight-strong": {
+      "value": "800",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-label-weight": {
+      "value": "700",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-label-weight-soft": {
+      "value": "600",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-layer-stripe-bottom": {
+      "value": "0",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-badge-align": {
+      "value": "center",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-badge-padding-narrow": {
+      "value": "0.25rem 0.75rem",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-badge-items": {
+      "value": "center",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-badge-padding": {
+      "value": "0.5rem 0.875rem",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-step-margin-wide": {
+      "value": "0",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-connector-align": {
+      "value": "center",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-connector-padding": {
+      "value": "0.25rem 0",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-connector-line-display-wide": {
+      "value": "block",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-connector-arrow-transform-wide": {
+      "value": "none",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-token-rule-margin": {
+      "value": "2rem auto 0",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-layer-columns-wide": {
+      "value": "1fr 1fr",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-layer-visual-order-wide": {
+      "value": "0",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-layer-item-indent": {
+      "value": "0rem",
       "usedInSelectors": [
         ":root"
       ],
@@ -8897,6 +9942,97 @@
     },
     "--component-hero-figure-display-wide": {
       "value": "none",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-headline-column-wide": {
+      "value": "1",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-sub-column-wide": {
+      "value": "1",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-sub-row-wide": {
+      "value": "auto",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-stats-display": {
+      "value": "flex",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-stats-columns": {
+      "value": "none",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-stats-display-wide": {
+      "value": "flex",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-stats-columns-wide": {
+      "value": "none",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-stats-column-wide": {
+      "value": "1",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-stats-row-wide": {
+      "value": "auto",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-stats-align-wide": {
+      "value": "auto",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-stack-display-wide": {
+      "value": "var(--component-hero-figure-display-wide)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-figure-live-display-wide": {
+      "value": "none",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-hero-figure-position": {
+      "value": "center",
       "usedInSelectors": [
         ":root"
       ],
@@ -9098,6 +10234,13 @@
       ],
       "category": "component"
     },
+    "--component-hero-headline-gap": {
+      "value": "var(--semantic-space-component-md)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
     "--component-hero-headline-max-width": {
       "value": "18ch",
       "usedInSelectors": [
@@ -9185,33 +10328,213 @@
     "--component-cta-bg": {
       "value": "linear-gradient( 135deg, var(--semantic-color-primary) 0%, var(--semantic-color-secondary) 100% )",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "component"
     },
     "--component-cta-color": {
       "value": "var(--semantic-color-on-primary)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "component"
     },
     "--component-cta-overline-color": {
       "value": "color-mix(in srgb, var(--semantic-color-on-primary) 75%, transparent)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "component"
     },
     "--component-cta-sub-color": {
       "value": "color-mix(in srgb, var(--semantic-color-on-primary) 80%, transparent)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "component"
     },
     "--component-cta-headline-font-size": {
       "value": "clamp(1.75rem, 4vw, 3rem)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-cta-headline-max-width": {
+      "value": "28ch",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-cta-button-bg": {
+      "value": "var(--component-brand-surface-button-primary-filled-bg)",
+      "usedInSelectors": [
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
+      ],
+      "category": "component"
+    },
+    "--component-cta-button-color": {
+      "value": "var(--component-brand-surface-button-primary-filled-color)",
+      "usedInSelectors": [
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
+      ],
+      "category": "component"
+    },
+    "--component-cta-button-border": {
+      "value": "var(--component-brand-surface-button-primary-filled-border)",
+      "usedInSelectors": [
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
+      ],
+      "category": "component"
+    },
+    "--component-cta-button-bg-hover": {
+      "value": "var(--component-brand-surface-button-primary-filled-bg-hover)",
+      "usedInSelectors": [
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
+      ],
+      "category": "component"
+    },
+    "--component-cta-button-color-hover": {
+      "value": "var(--component-brand-surface-button-primary-filled-color-hover)",
+      "usedInSelectors": [
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
+      ],
+      "category": "component"
+    },
+    "--component-cta-button-border-hover": {
+      "value": "var(--component-brand-surface-button-primary-filled-border-hover)",
+      "usedInSelectors": [
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
+      ],
+      "category": "component"
+    },
+    "--component-cta-focus-ring-color": {
+      "value": "var(--component-brand-surface-focus-ring-color)",
+      "usedInSelectors": [
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
+      ],
+      "category": "component"
+    },
+    "--component-cta-headline-weight": {
+      "value": "var(--semantic-font-weight-black)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-cta-headline-tracking": {
+      "value": "-0.025em",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-cta-headline-leading": {
+      "value": "var(--semantic-line-height-heading)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-cta-text-align": {
+      "value": "center",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-cta-justify": {
+      "value": "center",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-cta-content-inline": {
+      "value": "auto",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-cta-margin": {
+      "value": "0",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-cta-radius": {
+      "value": "0",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-cta-display-wide": {
+      "value": "block",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-cta-columns-wide": {
+      "value": "none",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-cta-aside-column-wide": {
+      "value": "auto",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-cta-actions-row-wide": {
+      "value": "auto",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-cta-code-row-wide": {
+      "value": "auto",
       "usedInSelectors": [
         ":root"
       ],
@@ -9269,7 +10592,10 @@
     "--component-cta-code-border-color": {
       "value": "color-mix(in srgb, var(--semantic-color-on-primary) 20%, transparent)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "component"
     },
@@ -9283,7 +10609,10 @@
     "--component-cta-code-color": {
       "value": "var(--semantic-color-on-primary)",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "component"
     },
@@ -9478,6 +10807,34 @@
     },
     "--component-footer-border-color": {
       "value": "var(--semantic-color-border-subtle)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-footer-credit-border-width": {
+      "value": "var(--component-section-divider-width)",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-footer-credit-align": {
+      "value": "center",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-footer-direction-wide": {
+      "value": "row",
+      "usedInSelectors": [
+        ":root"
+      ],
+      "category": "component"
+    },
+    "--component-footer-align-wide": {
+      "value": "center",
       "usedInSelectors": [
         ":root"
       ],
@@ -10016,7 +11373,7 @@
       "category": "component"
     },
     "--component-theme-card-dot-border-color": {
-      "value": "var(--semantic-color-border-subtle)",
+      "value": "color-mix(in oklab, var(--semantic-color-text-primary) 45%, transparent)",
       "usedInSelectors": [
         ":root"
       ],
@@ -10030,84 +11387,84 @@
       "category": "component"
     },
     "--component-theme-card-swatch-01-from": {
-      "value": "oklch(0.60 0.23 276.966)",
+      "value": "oklch(0.44 0.245 277)",
       "usedInSelectors": [
         ":root"
       ],
       "category": "component"
     },
     "--component-theme-card-swatch-01-to": {
-      "value": "oklch(0.60 0.165 70.08)",
+      "value": "oklch(0.80 0.165 75)",
       "usedInSelectors": [
         ":root"
       ],
       "category": "component"
     },
     "--component-theme-card-swatch-02-from": {
-      "value": "oklch(0.60 0.247 293.009)",
+      "value": "oklch(0.52 0.25 293)",
       "usedInSelectors": [
         ":root"
       ],
       "category": "component"
     },
     "--component-theme-card-swatch-02-to": {
-      "value": "oklch(0.60 0.241 6.902)",
+      "value": "oklch(0.55 0.235 4)",
       "usedInSelectors": [
         ":root"
       ],
       "category": "component"
     },
     "--component-theme-card-swatch-03-from": {
-      "value": "oklch(0.60 0.181 22.839)",
+      "value": "oklch(0.555 0.19 25)",
       "usedInSelectors": [
         ":root"
       ],
       "category": "component"
     },
     "--component-theme-card-swatch-03-to": {
-      "value": "oklch(0.60 0.171 70.604)",
+      "value": "oklch(0.93 0.035 60)",
       "usedInSelectors": [
         ":root"
       ],
       "category": "component"
     },
     "--component-theme-card-swatch-04-from": {
-      "value": "oklch(0.60 0.182 151.711)",
+      "value": "oklch(0.46 0.125 152)",
       "usedInSelectors": [
         ":root"
       ],
       "category": "component"
     },
     "--component-theme-card-swatch-04-to": {
-      "value": "oklch(0.60 0.136 154.449)",
+      "value": "oklch(0.47 0.105 50)",
       "usedInSelectors": [
         ":root"
       ],
       "category": "component"
     },
     "--component-theme-card-swatch-05-from": {
-      "value": "oklch(0.60 0.074 256.04)",
+      "value": "oklch(0.165 0.032 262)",
       "usedInSelectors": [
         ":root"
       ],
       "category": "component"
     },
     "--component-theme-card-swatch-05-to": {
-      "value": "oklch(0.60 0.139 91.059)",
+      "value": "oklch(0.80 0.13 88)",
       "usedInSelectors": [
         ":root"
       ],
       "category": "component"
     },
     "--component-theme-card-swatch-06-from": {
-      "value": "oklch(0.75 0.15 190)",
+      "value": "oklch(0.84 0.145 195)",
       "usedInSelectors": [
         ":root"
       ],
       "category": "component"
     },
     "--component-theme-card-swatch-06-to": {
-      "value": "oklch(0.65 0.25 300)",
+      "value": "oklch(0.50 0.24 300)",
       "usedInSelectors": [
         ":root"
       ],
@@ -10198,14 +11555,14 @@
       "category": "component"
     },
     "--component-theme-card-swatch-sketch-bg": {
-      "value": "oklch(1 0 0)",
+      "value": "oklch(0.498 0.282 266.24)",
       "usedInSelectors": [
         ":root"
       ],
       "category": "component"
     },
     "--component-theme-card-swatch-sketch-image": {
-      "value": "repeating-linear-gradient(to right, oklch(0.498 0.282 266.24 / 0.16) 0 1px, transparent 1px 12px), repeating-linear-gradient(to bottom, oklch(0.498 0.282 266.24 / 0.16) 0 1px, transparent 1px 12px)",
+      "value": "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Csvg x='100%25' overflow='visible'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' opacity='.24'%3E%3Cpath stroke-width='1' d='M0 112h0M-16 112h0M-32 112h0M-40 104h0M-64 96h0M-72 88h0M-80 80h0M-88 72h0M-96 64h0M-104 40h0M-112 0h0M-112 16h0M-112 32h0'/%3E%3Cpath stroke-width='2' d='M-8 104h0M-24 104h0M-32 96h0M-48 96h0M-56 88h0M-64 80h0M-72 72h0M-80 64h0M-88 56h0M-96 32h0M-96 48h0M-104 8h0M-104 24h0'/%3E%3Cpath stroke-width='3' d='M0 96h0M-16 96h0M-24 88h0M-40 88h0M-48 80h0M-56 72h0M-64 64h0M-72 56h0M-80 48h0M-88 24h0M-88 40h0M-96 0h0M-96 16h0'/%3E%3Cpath stroke-width='4' d='M0 80h0M-8 88h0M-16 80h0M-32 80h0M-40 72h0M-48 64h0M-56 56h0M-64 48h0M-72 40h0M-80 0h0M-80 16h0M-80 32h0M-88 8h0'/%3E%3Cpath stroke-width='5' d='M-8 72h0M-24 72h0M-32 64h0M-40 56h0M-56 40h0M-64 32h0M-72 8h0M-72 24h0'/%3E%3Cpath stroke-width='6' d='M0 64h0M-16 64h0M-24 56h0M-32 48h0M-48 32h0M-48 48h0M-56 24h0M-64 0h0M-64 16h0'/%3E%3Cpath stroke-width='7' d='M0 48h0M-8 56h0M-16 48h0M-24 40h0M-32 32h0M-40 24h0M-40 40h0M-48 0h0M-48 16h0M-56 8h0'/%3E%3Cpath stroke-width='8' d='M-8 40h0M-16 32h0M-24 24h0M-32 16h0M-40 8h0'/%3E%3Cpath stroke-width='9' d='M0 32h0M-8 24h0M-16 16h0M-24 8h0M-32 0h0'/%3E%3Cpath stroke-width='10' d='M0 16h0M-8 8h0M-16 0h0'/%3E%3Cpath stroke-width='11' d='M0 0h0'/%3E%3C/g%3E%3C/svg%3E%3C/svg%3E\")",
       "usedInSelectors": [
         ":root"
       ],
@@ -10219,7 +11576,7 @@
       "category": "component"
     },
     "--component-theme-card-dot-sketch-b": {
-      "value": "oklch(0.753 0.129 173)",
+      "value": "oklch(0.1854 0.0647 269.5)",
       "usedInSelectors": [
         ":root"
       ],
@@ -10484,6 +11841,22 @@
         ".mol-token-chart__seg--accent"
       ],
       "category": "component"
+    },
+    "--_layer-step": {
+      "value": "6",
+      "usedInSelectors": [
+        ".org-home-layers__stack-item--utilities",
+        ".org-home-layers__stack-item--organisms",
+        ".org-home-layers__stack-item--molecules",
+        ".org-home-layers__stack-item--atoms",
+        ".org-home-layers__stack-item--tokens",
+        ".org-home-layers__stack-item--base",
+        ".org-home-layers__stack-item--reset",
+        ".org-home-tokens__layer--theme",
+        ".org-home-tokens__layer--semantic",
+        ".org-home-tokens__layer--component"
+      ],
+      "category": "legacy"
     },
     "--_layer-hue": {
       "value": "var(--component-token-primitive-accent)",

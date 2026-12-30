@@ -108,7 +108,7 @@ module.exports = [
     seEscapaba: true,
     comando: ['node', 'scripts/check-consumidores.js'],
     espera: /--btn-primary-filled-text/,
-    mutar: (t) => t.reemplazar('scss/themes/example-06/_theme.scss', '        --semantic-color-primary: var(--primitive-color-cyan-500);\n', '        --semantic-color-primary: var(--primitive-color-cyan-500);\n        --btn-primary-filled-text: var(--semantic-color-text-primary);\n'),
+    mutar: (t) => t.reemplazar('scss/themes/example-06/_theme.scss', '  --semantic-color-primary: var(--primitive-color-cyan-500);\n', '  --semantic-color-primary: var(--primitive-color-cyan-500);\n  --btn-primary-filled-text: var(--semantic-color-text-primary);\n'),
   },
   {
     id: 'plantilla-sin-oscuro',

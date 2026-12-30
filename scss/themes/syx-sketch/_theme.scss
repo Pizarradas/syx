@@ -3,29 +3,36 @@
 // ================================================
 // Part of SYX Design System
 //
-// Dirección visual: papel de dibujo técnico. Superficie clara,
-// trazo negro fino, sombra sólida sin difuminado, radios casi
-// nulos y cero degradados decorativos. El color aparece poco y
-// cuando aparece, manda.
+// Dirección visual: la marca de José Luis Pizarro (brandbook 1.0, diciembre
+// de 2026). Papel blanco, tinta casi negra, filetes finos y un solo azul.
+// El azul abre y cierra la página; entre medias es acento, uno por sección.
+// Sin sombra dura, sin cuadrícula y sin color que no diga algo.
 //
-// Paleta: la del portfolio de José Luis Pizarro.
-//   #1E3AFF  azul eléctrico   → primario (CTA, links, foco)
-//   #3BC9A7  menta            → secundario (estado, acento)
-//   #0F1B2D  navy             → superficie inversa / gris 900
-//   #414A5E  pizarra          → texto secundario / gris 700
-//   #1C1F26  tinta            → texto y trazo
-//   #E8EEFF  azul muy claro   → superficie terciaria
-//   #F5F7FA  blanco roto      → superficie secundaria
+// Paleta (brandbook, lámina 19). Un azul, dos tintas y grises fríos:
+//   #1E3AFF  azul de marca    → primario; superficie en portada y cierre
+//   #7187FF  azul 400         → el primario sobre navy (modo oscuro)
+//   #080F1A  tinta            → texto
+//   #080F2F  navy             → superficie invertida / gris 900
+//   #374151  tinta 700        → texto secundario
+//   #4B5563  gris 600         → texto secundario tenue
+//   #6B7280  gris 500         → texto terciario y borde de control
+//   #CBD2DD  gris 300         → filete marcado
+//   #DCE1EA  gris 200         → filete
+//   #EEF1F6  gris 100         → superficie terciaria
+//   #F7F8FB  gris 50          → superficie secundaria
+//   #2EE6FF  cian             → solo acento, nunca superficie
 //
-// Contraste verificado (WCAG 2.1):
-//   tinta / blanco ......... 16.50:1  AAA
-//   pizarra / blanco ........ 8.89:1  AAA
-//   gris-600 / blanco ....... 5.51:1  AA
-//   azul-500 / blanco ....... 6.77:1  AA   (y a la inversa)
-//   azul-600 / blanco ....... 8.65:1  AAA
-//   tinta / menta ........... 7.94:1  AAA
-//   menta / blanco .......... 2.08:1  ✗  → la menta NUNCA es texto
-//                                          sobre claro; solo relleno.
+// Contraste (WCAG 2.1, lámina 21):
+//   tinta / blanco .......... 19,20:1  AAA
+//   tinta 700 / blanco ...... 10,31:1  AAA
+//   gris 500 / blanco ........ 4,83:1  AA   (4,55 sobre gris 50)
+//   gris 500 / gris 100 ...... 4,27:1  ✗  → no se usa ahí
+//   azul de marca / blanco ... 6,76:1  AA   (y a la inversa)
+//   azul 400 / navy .......... 5,90:1  AA
+//   azul de marca / navy ..... 2,77:1  ✗  → en oscuro el primario es azul 400
+//
+// El verde, el ámbar y el rojo no son de la marca: son estados, y solo salen
+// para decir que algo pasa, avisa o falla.
 // ================================================
 
 @use '../../abstracts/index' as *;
@@ -34,73 +41,73 @@
 // ================================================
 // MODO CLARO — tokens
 // ================================================
-// Simétrico a syx-sketch-dark-tokens. Existe porque el bloque de claro
-// forzado revertía 17 de los 166 tokens que cambia el oscuro: si el
-// sistema estaba en oscuro y el usuario pulsaba el toggle a claro, la
-// página quedaba a medias —fondo blanco con tarjetas, píldoras, botones
-// y telón del hero todavía en valores de oscuro—.
-//
-// Ahora hay UNA sola fuente para los valores claros y se aplica en dos
-// sitios: en :root (estado por defecto) y en :root[data-theme="light"]
-// (elección explícita del usuario). Los dos modos no pueden desincronizarse
-// porque cualquier token que añada el oscuro tiene que tener su pareja aquí.
+// Simétrico a syx-sketch-dark-tokens, y por eso existe: hay UNA sola fuente
+// para los valores claros y se aplica en dos sitios, en :root (estado por
+// defecto) y en :root[data-theme="light"] (elección explícita). Cualquier
+// token que añada el oscuro tiene que tener su pareja aquí (check:themes).
 @mixin syx-sketch-light-tokens {
   color-scheme: light;
-  --semantic-color-bg-inverse: var(--primitive-color-gray-900);  // navy
-  --semantic-color-text-primary: var(--primitive-color-ink);      // 16.5:1
-  --semantic-color-text-secondary: var(--primitive-color-gray-700); // 8.9:1
-  --semantic-color-text-tertiary: var(--primitive-color-gray-600);  // 5.5:1
+
+  // SUPERFICIES — papel, y dos grises fríos para alternar.
+  --semantic-color-bg-primary: oklch(1 0 0);
+  --semantic-color-bg-secondary: var(--primitive-color-gray-50);
+  --semantic-color-bg-tertiary: var(--primitive-color-gray-100);
+  --semantic-color-bg-inverse: var(--primitive-color-gray-900); // navy
+  --semantic-color-bg-emphasis: var(--primitive-color-gray-900);
+  --semantic-color-on-emphasis: oklch(1 0 0);
+
+  // TEXTO
+  --semantic-color-text-primary: var(--primitive-color-ink);        // 19,20:1
+  --semantic-color-text-secondary: var(--primitive-color-gray-700); // 10,31:1
+  --semantic-color-text-tertiary: var(--primitive-color-gray-500);  // 4,83:1
   --semantic-color-text-inverse: oklch(1 0 0);
-  --semantic-shadow-none: none;
-  --semantic-shadow-xs: var(--semantic-shadow-hard-sm);
-  --semantic-shadow-sm: var(--semantic-shadow-hard-sm);
-  --semantic-shadow-md: var(--semantic-shadow-hard);
-  --semantic-shadow-lg: var(--semantic-shadow-hard-lg);
-  --semantic-shadow-xl: var(--semantic-shadow-hard-lg);
-  --semantic-shadow-card: none;
-  --semantic-color-primary: var(--primitive-color-blue-500);
-  --semantic-color-secondary: var(--primitive-color-green-400);
-  --semantic-color-tertiary: var(--primitive-color-gray-900);
-  --semantic-color-quaternary: var(--primitive-color-blue-700);
-  --semantic-color-link-default: var(--primitive-color-blue-600);
-  --semantic-color-link-hover: var(--primitive-color-ink);
-  --semantic-color-link-visited: var(--primitive-color-blue-700);
-  --semantic-color-link-active: var(--primitive-color-blue-500);
-  --semantic-color-state-hover-primary: var(--primitive-color-blue-600);
-  --semantic-color-state-hover-secondary: var(--primitive-color-green-500);
-  // Tinta sobre relleno (on-*), elegida por check:contraste. El verde
-  // secundario es claro: el blanco daba 2,08:1 y pasa a la tinta del tema
-  // (16,5:1 de texto, ~8:1 sobre el verde). Rojo quinario: blanco en los
-  // dos modos. Lo que no aparece sigue en el texto inverso, que ya llegaba.
-  // Al no redeclararse en el oscuro, valen para los dos modos.
-  --semantic-color-ink-dark: var(--primitive-color-ink);
-  --semantic-color-on-secondary: var(--semantic-color-ink-dark);
-  --semantic-color-on-state-hover-secondary: var(--semantic-color-ink-dark);
-  --semantic-color-on-quinary: var(--semantic-color-ink-light);
-  // 1.4.11: el anillo sigue a la variante fuerte, no al primario: con una
-  // marca clara (amarillo, aguamarina, lima) el primario no llega a 3:1.
-  --semantic-focus-ring-color: var(--semantic-color-primary-strong);
-  // gray-500 se quedaba en 3,5:1 sobre el campo blanco; el placeholder es
-  // texto y pide 4,5. El terciario del tema (gray-600) da 5,5.
+  --semantic-color-text-disabled: var(--primitive-color-gray-400);
   --semantic-color-placeholder: var(--semantic-color-text-tertiary);
-  // El botón secundario de contorno se dibuja con el verde oscuro: la menta
-  // es solo relleno (2,08:1 sobre blanco). Es la variante fuerte del rol.
-  --semantic-color-secondary-strong: var(--primitive-color-green-700);
-  --component-button-secondary-filled-color: var(--semantic-color-on-secondary);
-  --component-button-secondary-filled-color-hover: var(--semantic-color-on-state-hover-secondary);
+
+  // FILETES — 1 px, gris 200. El fuerte es tinta: solo responde al puntero.
+  --semantic-color-border-subtle: var(--primitive-color-gray-200);
+  --semantic-color-border-default: var(--primitive-color-gray-300);
+  --semantic-color-border-strong: var(--primitive-color-ink);
+
+  // MARCA — un azul. Los otros roles son tinta: así un segundo botón o una
+  // segunda etiqueta no compiten con la acción principal.
+  --semantic-color-primary: var(--primitive-color-blue-500);
+  --semantic-color-secondary: var(--primitive-color-ink);
+  --semantic-color-tertiary: var(--primitive-color-gray-700);
+  --semantic-color-quaternary: var(--primitive-color-blue-700);
+  --semantic-color-secondary-strong: var(--primitive-color-ink);
+  --semantic-color-state-hover-primary: var(--primitive-color-blue-700);
+  --semantic-color-state-hover-secondary: var(--primitive-color-gray-700);
+  --semantic-color-state-hover-tertiary: var(--primitive-color-ink);
+  --semantic-color-state-hover-quaternary: var(--primitive-color-blue-800);
+  --semantic-color-state-active: var(--primitive-color-blue-700);
+
+  // ENLACES
+  --semantic-color-link-default: var(--primitive-color-blue-500);
+  --semantic-color-link-hover: var(--primitive-color-blue-700);
+  --semantic-color-link-visited: var(--primitive-color-blue-700);
+  --semantic-color-link-active: var(--primitive-color-blue-700);
+  // 1.4.11: el anillo sigue a la variante fuerte, no al relleno. Con una marca
+  // clara el relleno no llegaría a 3:1.
+  --semantic-focus-ring-color: var(--semantic-color-primary-strong);
+
+  // El botón secundario de contorno se dibuja en tinta.
   --component-button-secondary-color: var(--semantic-color-secondary-strong);
-  --component-button-secondary-border: var(--semantic-color-secondary-strong); // el borde lee ahora su propio token
-  --component-button-secondary-filled-border: var(--semantic-color-secondary-strong);
-  // Tonos suaves: la paleta de plano del tema, peldaño 50 de fondo, 200 de
-  // borde y 700 de tinta (600 el rojo). Antes se escribían píldora a píldora
-  // en el componente; desde la acción 14 (2026-10) son roles semánticos y la
-  // píldora, el fragmento de código y el icono los leen de aquí.
+  --component-button-secondary-border: var(--semantic-color-secondary-strong);
+
+  // ESTADOS — ámbar de texto más oscuro que el de relleno (5,21:1).
+  --semantic-color-state-error: var(--primitive-color-error-500);
+  --semantic-color-state-success: var(--primitive-color-success-500);
+  --semantic-color-state-warning: var(--primitive-color-warning-500);
+  --semantic-color-state-warning-text: oklch(0.54 0.15 72);
+
+  // TONOS SUAVES — píldoras, cabeceras de código, iconos.
   --semantic-color-tone-primary-subtle-bg: var(--primitive-color-blue-50);
   --semantic-color-tone-primary-subtle-fg: var(--primitive-color-blue-700);
   --semantic-color-tone-primary-subtle-border: var(--primitive-color-blue-200);
-  --semantic-color-tone-secondary-subtle-bg: var(--primitive-color-green-50);
-  --semantic-color-tone-secondary-subtle-fg: var(--primitive-color-green-700);
-  --semantic-color-tone-secondary-subtle-border: var(--primitive-color-green-200);
+  --semantic-color-tone-secondary-subtle-bg: var(--primitive-color-gray-100);
+  --semantic-color-tone-secondary-subtle-fg: var(--primitive-color-gray-700);
+  --semantic-color-tone-secondary-subtle-border: var(--primitive-color-gray-300);
   --semantic-color-tone-success-subtle-bg: var(--primitive-color-green-50);
   --semantic-color-tone-success-subtle-fg: var(--primitive-color-green-700);
   --semantic-color-tone-success-subtle-border: var(--primitive-color-green-200);
@@ -110,221 +117,155 @@
   --semantic-color-tone-error-subtle-bg: var(--primitive-color-red-50);
   --semantic-color-tone-error-subtle-fg: var(--primitive-color-red-600);
   --semantic-color-tone-error-subtle-border: var(--primitive-color-red-200);
-  --component-pill-neutral-bg: var(--semantic-color-bg-secondary);
-  --component-pill-neutral-color: var(--semantic-color-text-secondary);
-  --component-feature-icon-border-color: var(--semantic-color-border-strong);
-  // Colores categóricos (las seis capas del icono de característica), con la
-  // paleta del tema pasada por dos intensidades.
-  --semantic-color-category-1-bg: var(--primitive-color-blue-50);
-  --semantic-color-category-1-fg: var(--primitive-color-blue-700);
-  --semantic-color-category-2-bg: var(--primitive-color-green-50);
-  --semantic-color-category-2-fg: var(--primitive-color-green-700);
+
+  // CATEGORÍAS — un acento por sección: de las seis capas, solo la de tokens
+  // va en azul lleno. Las demás se distinguen por su dibujo.
+  --semantic-color-category-1-bg: var(--primitive-color-gray-100);
+  --semantic-color-category-1-fg: var(--primitive-color-ink);
+  --semantic-color-category-2-bg: var(--primitive-color-gray-100);
+  --semantic-color-category-2-fg: var(--primitive-color-ink);
   --semantic-color-category-3-bg: var(--primitive-color-gray-100);
-  --semantic-color-category-3-fg: var(--primitive-color-gray-800);
-  --semantic-color-category-4-bg: var(--primitive-color-blue-100);
-  --semantic-color-category-4-fg: var(--primitive-color-blue-800);
-  --semantic-color-category-5-bg: var(--primitive-color-gray-50);
+  --semantic-color-category-3-fg: var(--primitive-color-ink);
+  --semantic-color-category-4-bg: var(--primitive-color-blue-500);
+  --semantic-color-category-4-fg: oklch(1 0 0);
+  --semantic-color-category-5-bg: var(--primitive-color-gray-100);
   --semantic-color-category-5-fg: var(--primitive-color-ink);
-  --semantic-color-category-6-bg: var(--primitive-color-green-100);
-  --semantic-color-category-6-fg: var(--primitive-color-green-800);
-  // Código en línea: chip azul de plano. El bloque, navy (la superficie de
-  // énfasis, que en claro es la de siempre).
-  --semantic-color-code-inline-bg: var(--primitive-color-blue-50);
-  --semantic-color-code-inline-fg: var(--primitive-color-blue-800);
-  --semantic-color-code-inline-border: var(--primitive-color-blue-200);
+  --semantic-color-category-6-bg: var(--primitive-color-gray-100);
+  --semantic-color-category-6-fg: var(--primitive-color-ink);
+
+  // CÓDIGO — en línea, gris; el bloque, navy.
+  --semantic-color-code-inline-bg: var(--primitive-color-gray-100);
+  --semantic-color-code-inline-fg: var(--primitive-color-ink);
+  --semantic-color-code-inline-border: var(--primitive-color-gray-200);
   --semantic-color-code-bg: var(--primitive-color-gray-900);
-  --component-table-base-state-hover-bg: var(--semantic-color-bg-tertiary);
-  --component-table-base-th-bg: var(--semantic-color-bg-secondary);
-  --component-table-bg-th: var(--semantic-color-bg-inverse);
-  --component-table-state-hover-bg: var(--semantic-color-bg-tertiary);
-  // Este tema pinta el hover de la celda con un tinte suave, no con el
-  // relleno de hover: el texto sigue siendo el de la página.
-  --component-table-state-hover-color: var(--semantic-color-text-primary);
-  --semantic-bg-grid-color: color-mix(in srgb, var(--primitive-color-blue-500) 9%, transparent);
-  --semantic-color-state-error: var(--primitive-color-error-500);
-  --semantic-color-state-success: var(--primitive-color-success-500);
-  --semantic-color-state-warning: var(--primitive-color-warning-500);
-  // Ámbar de TEXTO, más oscuro que el de relleno: 5,21:1 sobre blanco
-  // frente a los 3,2:1 del ámbar de estado.
-  --semantic-color-state-warning-text: oklch(0.54 0.15 72);
-  --semantic-color-bg-primary: oklch(1 0 0);                    // blanco
-  --semantic-color-bg-secondary: var(--primitive-color-gray-50); // #F5F7FA
-  --semantic-color-bg-tertiary: var(--primitive-color-blue-50);  // #E8EEFF
-  --semantic-color-border-subtle: var(--primitive-color-gray-200);
-  --semantic-color-border-default: var(--primitive-color-gray-300);
-  --semantic-color-border-strong: var(--primitive-color-ink);
+  --component-code-border-color: var(--semantic-color-code-bg);
+
+  // TARJETA
   --component-feature-card-bg: var(--semantic-color-bg-primary);
-  --component-feature-card-border-color: var(--semantic-color-border-default);
-  --component-code-snippet-border-color: var(--semantic-color-border-strong);
-  --semantic-shadow-hard-color: var(--primitive-color-ink);
-  // Superficie de énfasis (la píldora «dark»): navy con blanco encima.
-  --semantic-color-bg-emphasis: var(--primitive-color-gray-900);
-  --semantic-color-on-emphasis: oklch(1 0 0);
+  --component-feature-card-border-color: var(--semantic-color-border-subtle);
+
+  // SOMBRA — difusa y corta. Solo para lo que flota (menús, diálogos).
+  --semantic-shadow-xs: 0 1px 2px oklch(0.167 0.026 259 / 0.06);
+  --semantic-shadow-sm: 0 2px 6px oklch(0.167 0.026 259 / 0.08);
+  --semantic-shadow-md: 0 4px 16px oklch(0.167 0.026 259 / 0.08);
+  --semantic-shadow-lg: 0 18px 48px oklch(0.167 0.026 259 / 0.12);
+  --semantic-shadow-xl: 0 24px 64px oklch(0.167 0.026 259 / 0.16);
+  --semantic-shadow-card: none;
 }
 
 // ================================================
 // MODO OSCURO — tokens
 // ================================================
-// Declarado fuera del mixin del tema porque Sass no permite
-// anidar declaraciones de mixin. Se aplica dos veces: desde la
-// preferencia del sistema y desde [data-theme="dark"].
+// Declarado fuera del mixin del tema porque Sass no permite anidar
+// declaraciones de mixin. Se aplica dos veces: desde la preferencia del
+// sistema y desde [data-theme="dark"].
+//
+// La página es el navy de la marca. La profundidad viene de la luminosidad:
+//   página 0.185 · sección alterna 0.215 · tarjeta 0.250
 @mixin syx-sketch-dark-tokens {
   color-scheme: dark;
   @include dark-mode-tokens();
 
+  // SUPERFICIES
+  --semantic-color-bg-primary: var(--primitive-color-gray-900);
+  --semantic-color-bg-secondary: oklch(0.215 0.066 270);
+  --semantic-color-bg-tertiary: oklch(0.250 0.068 270);
   --semantic-color-bg-inverse: oklch(1 0 0);
+  --semantic-color-bg-emphasis: var(--primitive-color-gray-100);
+  --semantic-color-on-emphasis: var(--primitive-color-ink);
 
-  --semantic-color-text-primary: var(--primitive-color-gray-100);
-  --semantic-color-text-secondary: var(--primitive-color-gray-300);
-  --semantic-color-text-tertiary: var(--primitive-color-gray-400);
+  // TEXTO
+  --semantic-color-text-primary: oklch(1 0 0);                      // 18,75:1
+  --semantic-color-text-secondary: var(--primitive-color-gray-300); // 12,33:1
+  --semantic-color-text-tertiary: var(--primitive-color-gray-400);  // 7,73:1
   --semantic-color-text-inverse: var(--primitive-color-gray-900);
+  --semantic-color-text-disabled: var(--primitive-color-gray-500);
+  --semantic-color-placeholder: var(--semantic-color-text-tertiary);
 
-  // Trazo y sombra en claro
-  --semantic-shadow-none: none;
-  --semantic-shadow-xs: var(--semantic-shadow-hard-sm);
-  --semantic-shadow-sm: var(--semantic-shadow-hard-sm);
-  --semantic-shadow-md: var(--semantic-shadow-hard);
-  --semantic-shadow-lg: var(--semantic-shadow-hard-lg);
-  --semantic-shadow-xl: var(--semantic-shadow-hard-lg);
-  --semantic-shadow-card: none;
+  // FILETES
+  --semantic-color-border-subtle: oklch(0.325 0.060 268);
+  --semantic-color-border-default: oklch(0.420 0.055 266);
+  --semantic-color-border-strong: var(--primitive-color-gray-200);
 
-  // Azul de marca a 6.77:1 sobre blanco, pero sobre navy hay
-  // que subirlo: blue-300 da 7.39:1.
-  // El azul de marca (#1E3AFF) sobre navy da 1.60:1 — ilegible.
-  // En oscuro, el rol "primary" entero sube a blue-300 (7.39:1),
-  // no solo los enlaces: si no, los contadores del hero, las
-  // franjas y los bordes activos se quedan en el azul oscuro.
-  --semantic-color-primary: var(--primitive-color-blue-300);
-  --semantic-color-secondary: var(--primitive-color-green-300);
-  --semantic-color-tertiary: var(--primitive-color-gray-200);
+  // MARCA — el azul de marca sobre navy da 2,77:1: el rol sube a azul 400.
+  --semantic-color-primary: var(--primitive-color-blue-400);
+  --semantic-color-secondary: var(--primitive-color-gray-100);
+  --semantic-color-tertiary: var(--primitive-color-gray-300);
   --semantic-color-quaternary: var(--primitive-color-blue-200);
-  --semantic-color-link-default: var(--primitive-color-blue-300);
-  --semantic-color-link-hover: var(--primitive-color-green-400);
-  --semantic-color-link-visited: var(--primitive-color-blue-200);
-  --semantic-color-link-active: var(--primitive-color-blue-300);
+  --semantic-color-secondary-strong: var(--primitive-color-gray-100);
   --semantic-color-state-hover-primary: var(--primitive-color-blue-300);
-  --semantic-color-state-hover-secondary: var(--primitive-color-green-300);
+  --semantic-color-state-hover-secondary: oklch(1 0 0);
+  --semantic-color-state-hover-tertiary: var(--primitive-color-gray-100);
+  --semantic-color-state-hover-quaternary: var(--primitive-color-blue-100);
+  --semantic-color-state-active: var(--primitive-color-blue-300);
+
+  // ENLACES
+  --semantic-color-link-default: var(--primitive-color-blue-300);
+  --semantic-color-link-hover: oklch(1 0 0);
+  --semantic-color-link-visited: var(--primitive-color-blue-200);
+  --semantic-color-link-active: var(--primitive-color-blue-200);
   --semantic-focus-ring-color: var(--primitive-color-blue-300);
-  --semantic-color-placeholder: var(--primitive-color-gray-500);
 
-  // Botones: el relleno se aclara (es el primario, que en oscuro ya es
-  // blue-300) y el texto pasa a navy (el texto inverso del oscuro). Lo dan
-  // los valores por defecto; no hace falta reescribir el componente.
-  --semantic-color-secondary-strong: var(--primitive-color-green-300);
-  --component-button-secondary-filled-color: var(--semantic-color-text-inverse);
-  --component-button-secondary-filled-color-hover: var(--semantic-color-text-inverse);
   --component-button-secondary-color: var(--semantic-color-secondary-strong);
-  --component-button-secondary-border: var(--semantic-color-secondary-strong); // el borde lee ahora su propio token
-  --component-button-secondary-filled-border: var(--semantic-color-secondary-strong);
+  --component-button-secondary-border: var(--semantic-color-secondary-strong);
 
-  // Superficies con color: en oscuro los tintes claros
-  // desaparecen, así que van a navy con trazo de color.
+  // ESTADOS — más claros: utilidades como .syx-text-error los usan de texto.
+  --semantic-color-state-error: oklch(0.72 0.17 25);
+  --semantic-color-state-success: oklch(0.80 0.13 168);
+  --semantic-color-state-warning: oklch(0.84 0.13 80);
+  --semantic-color-state-warning-text: var(--semantic-color-state-warning);
+
+  // TONOS SUAVES — sobre navy el tinte claro sería una pegatina encendida.
+  // La de marca y la neutra van con trazo; las de estado, que no llevan borde
+  // en atom-pill, con un velo de su color.
   --semantic-color-tone-primary-subtle-bg: transparent;
   --semantic-color-tone-primary-subtle-fg: var(--primitive-color-blue-300);
   --semantic-color-tone-primary-subtle-border: color-mix(in srgb, var(--primitive-color-blue-300) 50%, transparent);
   --semantic-color-tone-secondary-subtle-bg: transparent;
-  --semantic-color-tone-secondary-subtle-fg: var(--primitive-color-green-300);
-  --semantic-color-tone-secondary-subtle-border: var(--primitive-color-green-500);
-  --semantic-color-tone-success-subtle-bg: transparent;
-  --semantic-color-tone-success-subtle-fg: var(--primitive-color-green-300);
-  --semantic-color-tone-success-subtle-border: color-mix(in srgb, var(--primitive-color-green-300) 45%, transparent);
-  // Aviso y error conservaban su tinte claro y en oscuro se leían como
-  // pegatinas encendidas: van, como el resto, con trazo del color de estado.
-  --semantic-color-tone-warning-subtle-bg: transparent;
+  --semantic-color-tone-secondary-subtle-fg: var(--primitive-color-gray-300);
+  --semantic-color-tone-secondary-subtle-border: var(--semantic-color-border-default);
+  --semantic-color-tone-success-subtle-bg: color-mix(in srgb, var(--semantic-color-state-success) 14%, transparent);
+  --semantic-color-tone-success-subtle-fg: var(--semantic-color-state-success);
+  --semantic-color-tone-success-subtle-border: color-mix(in srgb, var(--semantic-color-state-success) 45%, transparent);
+  --semantic-color-tone-warning-subtle-bg: color-mix(in srgb, var(--semantic-color-state-warning) 14%, transparent);
   --semantic-color-tone-warning-subtle-fg: var(--semantic-color-state-warning);
   --semantic-color-tone-warning-subtle-border: color-mix(in srgb, var(--semantic-color-state-warning) 45%, transparent);
-  --semantic-color-tone-error-subtle-bg: transparent;
+  --semantic-color-tone-error-subtle-bg: color-mix(in srgb, var(--semantic-color-state-error) 14%, transparent);
   --semantic-color-tone-error-subtle-fg: var(--semantic-color-state-error);
   --semantic-color-tone-error-subtle-border: color-mix(in srgb, var(--semantic-color-state-error) 45%, transparent);
-  --component-pill-neutral-bg: transparent;
-  --component-pill-neutral-color: var(--semantic-color-text-secondary);
 
-  --component-feature-icon-border-color: var(--semantic-color-border-default);
-  --semantic-color-category-1-bg: var(--primitive-color-gray-800);
-  --semantic-color-category-1-fg: var(--primitive-color-blue-300);
-  --semantic-color-category-2-bg: var(--primitive-color-gray-800);
-  --semantic-color-category-2-fg: var(--primitive-color-green-300);
-  --semantic-color-category-3-bg: var(--primitive-color-gray-800);
-  --semantic-color-category-3-fg: var(--primitive-color-gray-200);
-  --semantic-color-category-4-bg: var(--primitive-color-gray-800);
-  --semantic-color-category-4-fg: var(--primitive-color-blue-200);
-  --semantic-color-category-5-bg: var(--primitive-color-gray-800);
-  --semantic-color-category-5-fg: var(--primitive-color-gray-100);
-  --semantic-color-category-6-bg: var(--primitive-color-gray-800);
-  --semantic-color-category-6-fg: var(--primitive-color-green-200);
+  // CATEGORÍAS
+  --semantic-color-category-1-bg: oklch(0.325 0.060 268);
+  --semantic-color-category-1-fg: oklch(1 0 0);
+  --semantic-color-category-2-bg: oklch(0.325 0.060 268);
+  --semantic-color-category-2-fg: oklch(1 0 0);
+  --semantic-color-category-3-bg: oklch(0.325 0.060 268);
+  --semantic-color-category-3-fg: oklch(1 0 0);
+  --semantic-color-category-4-bg: var(--primitive-color-blue-500);
+  --semantic-color-category-4-fg: oklch(1 0 0);
+  --semantic-color-category-5-bg: oklch(0.325 0.060 268);
+  --semantic-color-category-5-fg: oklch(1 0 0);
+  --semantic-color-category-6-bg: oklch(0.325 0.060 268);
+  --semantic-color-category-6-fg: oklch(1 0 0);
 
-  // El bloque de código baja de navy a casi negro: sobre el navy de la página
-  // tiene que seguir leyéndose como una pieza aparte.
-  --semantic-color-code-bg: oklch(0.16 0.028 258);
-  // Tablas: el hover y la cabecera van al escalón de las tarjetas. Eran
-  // gray-800 (L 0,300); el bg-tertiary del oscuro es L 0,305, mismo tono y
-  // croma: una diferencia que no se ve, a cambio de no escribir un primitivo
-  // en el componente (R11).
-  --component-table-base-state-hover-bg: var(--semantic-color-bg-tertiary);
-  --component-table-base-th-bg: var(--semantic-color-bg-tertiary);
-  --component-table-bg-th: var(--semantic-color-bg-tertiary);
-  --component-table-state-hover-bg: var(--semantic-color-bg-tertiary);
+  // CÓDIGO — el bloque baja a tinta y se recorta con un filete.
+  --semantic-color-code-inline-bg: oklch(0.325 0.060 268);
+  --semantic-color-code-inline-fg: oklch(1 0 0);
+  --semantic-color-code-inline-border: oklch(0.420 0.055 266);
+  --semantic-color-code-bg: var(--primitive-color-ink);
+  --component-code-border-color: var(--semantic-color-border-subtle);
 
-  // La retícula se atenúa: sobre navy, el mismo 9% deslumbra.
-  --semantic-bg-grid-color: color-mix(in srgb, var(--primitive-color-blue-300) 12%, transparent);
-  // Colores de estado en oscuro.
-  // dark-mode-tokens() deja los estados sin tocar a propósito ("brand colors
-  // and states do NOT change"), y para un fondo/badge es correcto: el color
-  // es el fondo y encima va texto. Pero utilidades como .syx-text-error los
-  // usan como COLOR DE TEXTO, y sobre navy el rojo se queda en 2,83:1.
-  // Aquí suben de luminosidad solo para el modo oscuro.
-  --semantic-color-state-error: oklch(0.72 0.17 25);       // 6,47:1 sobre navy
-  --semantic-color-state-success: oklch(0.78 0.13 168);    // 9,13:1
-  --semantic-color-state-warning: oklch(0.84 0.13 80);     // 10,46:1
-  // En oscuro el ámbar de estado ya da 10,46:1 sobre el fondo: el texto usa
-  // el mismo y no hace falta un tono aparte.
-  --semantic-color-state-warning-text: var(--semantic-color-state-warning);
-  // El botón deshabilitado con relleno lleva texto oscuro sobre el gris: el
-  // texto inverso del oscuro, que es el valor por defecto del componente.
+  // TARJETA — un escalón por encima de la página.
+  --component-feature-card-bg: var(--semantic-color-bg-secondary);
+  --component-feature-card-border-color: var(--semantic-color-border-subtle);
 
-  // ================================================
-  // ELEVACIÓN EN OSCURO
-  // ================================================
-  // En claro el lenguaje se sostiene solo con el trazo: papel blanco y caja
-  // dibujada encima. En oscuro eso no basta —una línea gris sobre fondo gris
-  // no separa nada—, así que la profundidad tiene que venir de la
-  // LUMINOSIDAD: cuanto más elevada está una superficie, más clara es.
-  //
-  //   página        0.221   el papel, lo más oscuro
-  //   sección alt   0.265
-  //   tarjeta       0.305   claramente por encima de la página
-  //   franja CTA    0.355   el punto más alto
-  //
-  // Antes las tarjetas usaban bg-primary, o sea EL MISMO color que la página,
-  // y las secciones alternas quedaban más claras que las tarjetas: la
-  // escalera estaba plana y, a ratos, invertida.
-  --semantic-color-bg-primary: var(--primitive-color-gray-900);
-  --semantic-color-bg-secondary: oklch(0.265 0.036 259);
-  --semantic-color-bg-tertiary: oklch(0.305 0.032 262);
-
-  // Bordes un paso más claros: a 0.409 sobre 0.305 la caja no se leía.
-  --semantic-color-border-subtle: var(--primitive-color-gray-700);
-  --semantic-color-border-default: var(--primitive-color-gray-600);
-  --semantic-color-border-strong: var(--primitive-color-gray-300);
-
-  // Superficies elevadas: la tarjeta, en el escalón de las tarjetas.
-  --component-feature-card-bg: var(--semantic-color-bg-tertiary);
-  --component-feature-card-border-color: var(--semantic-color-border-default);
-  --component-code-snippet-border-color: var(--semantic-color-border-default);
-
-  // La sombra dura se aclara: sobre superficies de 0.305, un gris de 0.52
-  // apenas se veía. El "papel levantado" debe leerse igual que en claro.
-  --semantic-shadow-hard-color: var(--primitive-color-gray-400);
-  // El chip de código en línea estaba a 0.30, el mismo tono que las tarjetas
-  // tras subirlas: dentro de una tarjeta desaparecía. Sube un escalón más y
-  // se tiñe de azul para que se lea como chip y no como fondo.
-  --semantic-color-code-inline-bg: oklch(0.345 0.055 265);
-  --semantic-color-code-inline-border: oklch(0.42 0.08 265);
-  --semantic-color-code-inline-fg: var(--primitive-color-blue-200);
-  // La superficie de énfasis se invierte: sobre papel oscuro, la píldora
-  // «dark» que destaca es la clara.
-  --semantic-color-bg-emphasis: var(--primitive-color-gray-200);
-  --semantic-color-on-emphasis: var(--primitive-color-gray-900);
+  // SOMBRA
+  --semantic-shadow-xs: 0 1px 2px oklch(0 0 0 / 0.3);
+  --semantic-shadow-sm: 0 2px 6px oklch(0 0 0 / 0.35);
+  --semantic-shadow-md: 0 4px 16px oklch(0 0 0 / 0.4);
+  --semantic-shadow-lg: 0 18px 48px oklch(0 0 0 / 0.5);
+  --semantic-shadow-xl: 0 24px 64px oklch(0 0 0 / 0.55);
+  --semantic-shadow-card: none;
 }
 
 @mixin theme-syx-sketch {
@@ -333,72 +274,74 @@
     // SECCIÓN 1: PRIMITIVOS
     // ================================================
 
-    // Spacing — base de 4px: la retícula del papel milimetrado
+    // Spacing — base de 4px
     --primitive-space-base: 0.25rem;
 
-    // Colors — NEUTROS
-    // Grises con matiz frío (H≈265): no son grises puros, llevan
-    // el azul de la marca dentro. Es lo que evita que el blueprint
-    // se vea sucio junto al azul eléctrico.
-    --primitive-color-gray-50: oklch(0.975 0.005 258.3);  // #F5F7FA
-    --primitive-color-gray-100: oklch(0.940 0.008 262);   // #E8EBF1
-    --primitive-color-gray-200: oklch(0.895 0.012 265);   // #D8DCE5
-    --primitive-color-gray-300: oklch(0.830 0.015 265);   // #C2C7D1
-    --primitive-color-gray-400: oklch(0.730 0.020 265);   // #A2A8B5
-    --primitive-color-gray-500: oklch(0.630 0.025 265);   // #828999
-    --primitive-color-gray-600: oklch(0.520 0.030 265);   // #60697B  AA sobre blanco
-    --primitive-color-gray-700: oklch(0.409 0.036 265.9); // #414A5E  pizarra
-    --primitive-color-gray-800: oklch(0.300 0.032 262);   // #252E3E
-    --primitive-color-gray-900: oklch(0.221 0.039 258.3); // #0F1B2D  navy
+    // Colors — GRISES FRÍOS. Del brandbook salvo 400 y 800, que la lámina no
+    // da: están en la misma recta de tono y croma que sus vecinos.
+    --primitive-color-gray-50: oklch(0.9792 0.0041 271.4);  // #F7F8FB
+    --primitive-color-gray-100: oklch(0.9573 0.0074 260.7); // #EEF1F6
+    --primitive-color-gray-200: oklch(0.9086 0.0134 262.4); // #DCE1EA
+    --primitive-color-gray-300: oklch(0.8617 0.0170 259.4); // #CBD2DD  filete
+    --primitive-color-gray-400: oklch(0.725 0.024 262);     // #9EA7B6
+    --primitive-color-gray-500: oklch(0.5510 0.0234 264.4); // #6B7280
+    --primitive-color-gray-600: oklch(0.4461 0.0263 256.8); // #4B5563
+    --primitive-color-gray-700: oklch(0.3729 0.0306 259.7); // #374151  tinta 700
+    --primitive-color-gray-800: oklch(0.270 0.045 270);     // #1E253D
+    --primitive-color-gray-900: oklch(0.1854 0.0647 269.5); // #080F2F  navy
 
-    // Tinta — el color del trazo. Ligeramente más cálido que el
-    // navy para que el texto no compita con las superficies oscuras.
-    --primitive-color-ink: oklch(0.239 0.014 267);        // #1C1F26
+    // Tinta — el color del texto.
+    --primitive-color-ink: oklch(0.1674 0.0258 258.8);      // #080F1A
 
-    // Colors — AZUL ELÉCTRICO (primario)
-    --primitive-color-blue-50: oklch(0.950 0.024 270.3);  // #E8EEFF
-    --primitive-color-blue-100: oklch(0.910 0.043 268);   // #D5E1FF
-    --primitive-color-blue-200: oklch(0.840 0.079 267);   // #B3CAFF
-    --primitive-color-blue-300: oklch(0.740 0.133 267);   // #85A7FF
-    --primitive-color-blue-400: oklch(0.620 0.204 266.5); // #4D7AFF
-    --primitive-color-blue-500: oklch(0.498 0.282 266.24);// #1E3AFF  marca
-    --primitive-color-blue-600: oklch(0.440 0.260 266);   // #152BDE
-    --primitive-color-blue-700: oklch(0.380 0.220 265);   // #0825B4
-    --primitive-color-blue-800: oklch(0.310 0.160 264);   // #03217F
-    --primitive-color-blue-900: oklch(0.250 0.100 262);   // #041D50
+    // Colors — AZUL DE MARCA. 400 y 500 son del brandbook; el resto, la misma
+    // tinta aclarada u oscurecida.
+    --primitive-color-blue-50: oklch(0.965 0.015 271);     // #F0F4FF
+    --primitive-color-blue-100: oklch(0.925 0.035 271);    // #DEE6FF
+    --primitive-color-blue-200: oklch(0.860 0.066 272);    // #C1CFFF
+    --primitive-color-blue-300: oklch(0.770 0.115 272);    // #9BB0FF
+    --primitive-color-blue-400: oklch(0.6644 0.1781 272.8);// #7187FF
+    --primitive-color-blue-500: oklch(0.498 0.282 266.24); // #1E3AFF  marca
+    --primitive-color-blue-600: oklch(0.440 0.255 266);    // #152DDC
+    --primitive-color-blue-700: oklch(0.370 0.205 266);    // #0F26A9
+    --primitive-color-blue-800: oklch(0.300 0.150 267);    // #0E1F77
+    --primitive-color-blue-900: oklch(0.235 0.095 268);    // #0C174A
 
-    // Colors — MENTA (secundario)
-    // Escala construida hacia abajo porque la menta de marca es
-    // clara (L=0.75): los pasos 600-900 existen para poder usarla
-    // como texto sin romper contraste.
-    --primitive-color-green-50: oklch(0.965 0.022 174);   // #E5F9F2
-    --primitive-color-green-100: oklch(0.930 0.045 174);  // #CAF2E5
-    --primitive-color-green-200: oklch(0.880 0.075 173.5);// #A3E8D3
-    --primitive-color-green-300: oklch(0.820 0.105 173);  // #75DABE
-    --primitive-color-green-400: oklch(0.753 0.129 173);  // #3BC9A7  marca
-    --primitive-color-green-500: oklch(0.690 0.134 172);  // #00B692
-    --primitive-color-green-600: oklch(0.600 0.119 170);  // #009675
-    --primitive-color-green-700: oklch(0.500 0.102 168);  // #007558  AA sobre blanco
-    --primitive-color-green-800: oklch(0.400 0.084 166);  // #00563D
+    // Cian — solo acento (lámina 20). 12,40:1 sobre navy.
+    --primitive-color-brand-cyan: oklch(0.8498 0.1396 209.4); // #2EE6FF
 
-    // Colors - State
-    // Éxito = la menta oscura, para que el sistema hable un solo idioma.
+    // Colors — ESTADOS. No son de la marca.
+    --primitive-color-green-50: oklch(0.965 0.022 174);
+    --primitive-color-green-200: oklch(0.880 0.075 173.5);
+    --primitive-color-green-700: oklch(0.500 0.102 168);
     --primitive-color-success-500: oklch(0.500 0.102 168);
     --primitive-color-error-500: oklch(0.520 0.215 27.5);
     --primitive-color-warning-500: oklch(0.660 0.150 72);
-    --primitive-color-disabled: oklch(0.730 0.020 265);
+    --primitive-color-disabled: oklch(0.725 0.024 262);
 
-    // Typography — Space Grotesk en todo el sistema.
-    // Es una grotesca de rasgos técnicos (terminaciones rectas,
-    // 'a' de un solo piso en cursiva, números tabulares) y es la
-    // única familia con las 5 variables ya en /fonts. Syne, que
-    // usan los example-*, es demasiado expresiva para un boceto.
-    --primitive-font-family-space-grotesk-regular: "Space Grotesk", "Space Grotesk Fallback", Arial, sans-serif;
-    --primitive-font-family-space-grotesk-medium: "Space Grotesk", "Space Grotesk Fallback", Arial, sans-serif;
-    --primitive-font-family-space-grotesk-bold: "Space Grotesk", "Space Grotesk Fallback", Arial, sans-serif;
-    // Monoespaciada del sistema: anotaciones, cotas y código.
-    // Sin fichero local, así que va con pila de respaldo.
-    --primitive-font-family-mono: ui-monospace, "JetBrains Mono", "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+    // Typography — Instrument Sans para titulares, cuerpo e interfaz, y
+    // JetBrains Mono solo para metadatos y código (lámina 22).
+    --primitive-font-family-instrument-sans: "Instrument Sans", "Instrument Sans Fallback", Arial, sans-serif;
+    --primitive-font-family-mono: "JetBrains Mono", "JetBrains Mono Fallback", ui-monospace, Menlo, Consolas, monospace;
+
+    // Escala — cada escalón multiplica por la raíz cúbica de φ, 1,174: tres
+    // escalones hacen un φ (lámina 23). S(n) = 1,174ⁿ rem, de 375 a 1440 px.
+    --primitive-font-size-xs: clamp(0.726rem, 0.681rem + 0.19vw, 0.852rem);   // S(-2) → S(-1)
+    --primitive-font-size-sm: clamp(0.8125rem, 0.768rem + 0.188vw, 0.9375rem);
+    --primitive-font-size-base: clamp(1rem, 0.978rem + 0.094vw, 1.0625rem);   // cuerpo, 17 px
+    --primitive-font-size-md: clamp(1.174rem, 1.102rem + 0.307vw, 1.378rem);  // S(1) → S(2)
+    --primitive-font-size-lg: clamp(1.378rem, 1.294rem + 0.36vw, 1.618rem);   // S(2) → S(3)
+    --primitive-font-size-xl: clamp(1.618rem, 1.519rem + 0.423vw, 1.9rem);    // S(3) → S(4)
+    --primitive-font-size-2xl: clamp(1.9rem, 1.647rem + 1.079vw, 2.618rem);   // S(4) → S(6)
+    --primitive-font-size-3xl: clamp(2.23rem, 1.933rem + 1.267vw, 3.073rem);  // S(5) → S(7)
+    --primitive-font-size-4xl: clamp(2.618rem, 2.048rem + 2.431vw, 4.236rem); // S(6) → S(9)
+
+    // El interlineado baja y el tracking se cierra según crece la letra.
+    --primitive-line-height-tight: 1.02;
+    --primitive-line-height-snug: 1.18;
+    --primitive-line-height-normal: 1.382;
+    --primitive-line-height-relaxed: 1.618;
+    --primitive-letter-spacing-tight: -0.0236em;
+    --primitive-letter-spacing-display: -0.0382em;
 
     // Icons - Theme Specific
     --primitive-icon-arrow-default: url('#{$icon-path},<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M14.8299 11.2897L10.5899 7.0497C10.497 6.95598 10.3864 6.88158 10.2645 6.83081C10.1427 6.78004 10.012 6.75391 9.87994 6.75391C9.74793 6.75391 9.61723 6.78004 9.49537 6.83081C9.37351 6.88158 9.26291 6.95598 9.16994 7.0497C8.98369 7.23707 8.87915 7.49052 8.87915 7.7547C8.87915 8.01889 8.98369 8.27234 9.16994 8.4597L12.7099 11.9997L9.16994 15.5397C8.98369 15.7271 8.87915 15.9805 8.87915 16.2447C8.87915 16.5089 8.98369 16.7623 9.16994 16.9497C9.26338 17.0424 9.3742 17.1157 9.49604 17.1655C9.61787 17.2152 9.74834 17.2405 9.87994 17.2397C10.0115 17.2405 10.142 17.2152 10.2638 17.1655C10.3857 17.1157 10.4965 17.0424 10.5899 16.9497L14.8299 12.7097C14.9237 12.6167 14.9981 12.5061 15.0488 12.3843C15.0996 12.2624 15.1257 12.1317 15.1257 11.9997C15.1257 11.8677 15.0996 11.737 15.0488 11.6151C14.9981 11.4933 14.9237 11.3827 14.8299 11.2897Z" fill="black"/></svg>');
@@ -429,82 +372,54 @@
     --icon-user-interface-tick: var(--primitive-icon-ui-tick);
 
     // ================================================
-    // COLOR SEMÁNTICO
+    // COLOR SEMÁNTICO (igual en los dos modos)
     // ================================================
-    // El reparto: el azul es el único color que pide acción.
-    // La menta señala estado (correcto, activo, disponible).
-    // Todo lo demás es tinta sobre papel.
     --semantic-color-quinary: var(--primitive-color-error-500);
+    --semantic-color-on-quinary: var(--semantic-color-ink-light);
+    --semantic-color-ink-dark: var(--primitive-color-ink);
 
-    // Texto — tinta
-    --semantic-color-text-disabled: var(--primitive-color-gray-400);
-
-    // Trazo — tres pesos. `strong` es tinta pura: es el borde
-    // "dibujado" y también el color de la sombra dura.
-    // Foco del campo: la variante fuerte, como en los otros seis temas. Con
-    // el relleno de marca, una marca clara (amarillo, aguamarina, lima) dejaba
-    // el borde de foco en 1,27:1 sobre el papel (WCAG 1.4.11 pide 3:1).
+    // Foco del campo: la variante fuerte, que cumple 3:1 aunque cambie la marca.
     --semantic-color-border-focus: var(--semantic-color-primary-strong);
-
-    // Enlaces — azul-600 (8.65:1) en lugar del azul de marca:
-    // el texto corrido necesita más contraste que un botón.
-
-    // Estados interactivos
-    --semantic-color-state-hover-tertiary: var(--primitive-color-ink);
-    --semantic-color-state-hover-quaternary: var(--primitive-color-blue-800);
-    --semantic-color-state-active: var(--primitive-color-blue-700);
     --semantic-color-state-disabled: var(--primitive-color-disabled);
 
-    --semantic-color-selection-text: oklch(1 0 0);
+    --semantic-color-selection-text: var(--semantic-color-on-primary);
     --semantic-color-selection-bg: var(--semantic-color-primary);
     --reset-selection-color: var(--semantic-color-selection-text);
     --reset-selection-bg: var(--semantic-color-selection-bg);
 
     // ================================================
-    // FORMA: radios casi nulos
+    // FORMA: 4 px lo que se pulsa, 12 px lo que contiene
     // ================================================
-    // Con base 4px la escala ya cae donde queremos, pero la
-    // fijamos explícitamente porque es una decisión de diseño,
-    // no una consecuencia aritmética.
     --semantic-border-radius-none: 0;
-    --semantic-border-radius-sm: 0.125rem;    // 2px
-    --semantic-border-radius-default: 0.25rem; // 4px
-    --semantic-border-radius-lg: 0.375rem;    // 6px
-    --semantic-border-radius-xl: 0.5rem;      // 8px  — techo del tema
-    --semantic-border-radius-2xl: 0.5rem;     // 8px  — deliberadamente igual
-    --semantic-border-radius-full: 9999px;    // solo switch y avatares
+    --semantic-border-radius-sm: 0.25rem;
+    --semantic-border-radius-default: 0.25rem; // control
+    --semantic-border-radius-lg: 0.75rem;      // superficie
+    --semantic-border-radius-xl: 0.75rem;
+    --semantic-border-radius-2xl: 0.75rem;     // techo del tema
+    --semantic-border-radius-full: 9999px;
     --semantic-border-radius-circle: 50%;
 
     // ================================================
-    // PROFUNDIDAD: sombra sólida, nunca difuminada
+    // PROFUNDIDAD: la página es plana
     // ================================================
-    // Toda la escala de elevación se reasigna a sombras duras.
-    // Un componente que pida `--semantic-shadow-md` recibe papel
-    // levantado, no un halo gris.
-    --semantic-shadow-hard-offset: 0.25rem;
+    // Lo que separa es el filete o el cambio de fondo. La sombra dura del
+    // sistema se apaga aquí, en su color: quien la pida no recibe nada.
+    --semantic-shadow-none: none;
+    --semantic-shadow-hard-color: transparent;
     --semantic-shadow-inner: none;
     --semantic-shadow-focus: 0 0 0 0.1875rem color-mix(in srgb, var(--semantic-focus-ring-color) 35%, transparent);
 
-    // Retícula de papel milimetrado — apagada por defecto en la
-    // capa semántica, encendida aquí. Los organismos la piden
-    // con `background-image: var(--semantic-bg-grid)`.
-    --semantic-bg-grid-size: 1.5rem;
-    --semantic-bg-grid-width: 1px;
-
     // ================================================
-    // MOVIMIENTO: seco, sin rebote
+    // MOVIMIENTO: responde y se para (lámina 30)
     // ================================================
-    // Un boceto no hace muelles. Curva casi lineal y duraciones
-    // por debajo de lo habitual del sistema.
-    --semantic-duration-instant: 0.06s;
-    --semantic-duration-fast: 0.1s;
+    // 160 ms al puntero, 260 ms al cambiar de estado.
+    --semantic-duration-instant: 0.08s;
+    --semantic-duration-fast: 0.16s;
     --semantic-duration-base: 0.16s;
-    --semantic-duration-slow: 0.28s;
-    --semantic-easing-standard: cubic-bezier(0.2, 0, 0, 1);
-    --semantic-easing-out: cubic-bezier(0.2, 0, 0, 1);
+    --semantic-duration-slow: 0.26s;
+    --semantic-easing-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+    --semantic-easing-out: cubic-bezier(0.2, 0.7, 0.2, 1);
 
-    // Foco: grueso y azul. Es el único elemento del tema al que
-    // se le permite gritar.
     --semantic-focus-ring-width: 0.1875rem; // 3px
     --semantic-focus-ring-offset: 0.125rem;
     --theme-focus-ring-width: 0.1875rem;
@@ -512,11 +427,24 @@
     // ================================================
     // TIPOGRAFÍA
     // ================================================
-    --semantic-font-family-primary: var(--primitive-font-family-space-grotesk-regular);
-    --semantic-font-family-primary-bold: var(--primitive-font-family-space-grotesk-bold);
-    --semantic-font-family-heading: var(--primitive-font-family-space-grotesk-bold);
-    --semantic-font-family-heading-md: var(--primitive-font-family-space-grotesk-medium);
+    --semantic-font-family-primary: var(--primitive-font-family-instrument-sans);
+    --semantic-font-family-primary-bold: var(--primitive-font-family-instrument-sans);
+    --semantic-font-family-heading: var(--primitive-font-family-instrument-sans);
+    --semantic-font-family-heading-md: var(--primitive-font-family-instrument-sans);
     --semantic-font-family-mono: var(--primitive-font-family-mono);
+
+    // Los titulares van en 500: la marca no grita. `black` es el peso que
+    // piden los titulares de cartel, así que baja con ellos. El énfasis, 600.
+    --semantic-font-weight-black: var(--primitive-font-weight-medium);
+    --semantic-font-weight-heading: var(--primitive-font-weight-medium);
+    --semantic-font-weight-heading-md: var(--primitive-font-weight-medium);
+    --semantic-font-weight-bold: var(--primitive-font-weight-semibold);
+    --semantic-font-weight-primary-bold: var(--primitive-font-weight-semibold);
+
+    // Los rotulillos se escriben en frase, sin mayúsculas ni aire entre letras.
+    --semantic-text-transform-overline: none;
+    --semantic-letter-spacing-wide: 0;
+    --semantic-letter-spacing-wider: 0;
 
     // Filters
     --semantic-filter-primary: var(--primitive-filter-blue);
@@ -524,17 +452,11 @@
     // ================================================
     // RESET
     // ================================================
-    // El papel es blanco. Por defecto el sistema pinta el <body> con
-    // bg-secondary, lo que dejaba un escalón visible donde termina el
-    // telón del hero (que se funde a bg-primary).
     --reset-body-background-color: var(--semantic-color-bg-primary);
     --reset-html-font: normal normal 400 100%/1.5 var(--semantic-font-family-primary);
     --reset-body-font-size: var(--semantic-font-size-body);
     --reset-body-line-height: var(--primitive-line-height-relaxed);
     --reset-h-font-family: var(--semantic-font-family-heading);
-    // Los example-* fijan los encabezados con calc(n × 4px), lo que
-    // los deja diminutos y sin escala. Aquí van a la escala fluida
-    // que ya existe en primitivos y nunca se estaba usando.
     --reset-h1-size: var(--semantic-font-size-h1);
     --reset-h1-line-height: var(--primitive-line-height-tight);
     --reset-h1-letter-spacing: var(--primitive-letter-spacing-display);
@@ -557,12 +479,8 @@
     // ================================================
     // LAYOUT
     // ================================================
-    // Ancho máximo más estrecho que example-01 (1440px → 1200px):
-    // el aire lateral es parte del look.
-    // 1440 px, no 1200: con 1200 una pantalla de 1920 usaba el 63 % y una de
-    // 2200 el 55 %. Las tarjetas pasan de 373 a 456 px de ancho. El texto
-    // largo no se alarga por esto: titulares y párrafos llevan su propia
-    // medida de lectura, independiente de la columna.
+    // 1440 px. El texto largo no se alarga por esto: titulares y párrafos
+    // llevan su propia medida de lectura.
     --layout-max-width: calc(360 * var(--primitive-space-base));
     --layout-pad-1: calc(2 * var(--primitive-space-base));
     --layout-gap-1: calc(var(--primitive-space-base));
@@ -576,95 +494,64 @@
     --layout-gap-5: calc(8 * var(--primitive-space-base));
 
     // Theme
-    --theme-radius: var(--semantic-border-radius-default);
+    --theme-radius: var(--semantic-border-radius-lg);
 
     // ================================================
-    // COMPONENTES — donde se nota el boceto
+    // COMPONENTES
     // ================================================
 
-    // BOTÓN: trazo de 2px y papel levantado.
-    // Reposo = elevado 2px · hover = elevado 4px · click = aplastado
-    // contra el papel, desplazándose justo lo que medía la sombra.
-    --component-button-border-width: 0.125rem;
-    --component-button-border-style: solid;
+    // BOTÓN: plano. Cambia de tono al pasar el puntero y baja 1 px al pulsar.
+    --component-button-border-width: 0.0625rem;
     --component-button-border-radius: var(--semantic-border-radius-default);
-    --component-button-border-radius-circle: var(--semantic-border-radius-circle);
-    --component-button-shadow: var(--semantic-shadow-hard-sm);
-    --component-button-shadow-hover: var(--semantic-shadow-hard);
-    --component-button-shadow-active: none;
-    --component-button-active-offset-x: 0.125rem;
-    --component-button-active-offset-y: 0.125rem;
-    --component-button-transition-duration: var(--semantic-duration-base);
+    --component-button-primary-filled-border: var(--semantic-color-primary);
+    --component-button-secondary-filled-border: var(--semantic-color-secondary);
     --component-button-transition-duration-active: var(--semantic-duration-instant);
-    --component-button-transition-easing: var(--semantic-easing-standard);
-
-    // Texto de los botones rellenos: blanco sobre azul (6.77:1) y
-    // tinta sobre menta (7.94:1). La menta jamás lleva blanco.
     --component-btn-group-gap: 0.75rem;
 
-    // TARJETAS: rectángulo dibujado. Sin sombra en reposo; al
-    // pasar por encima, el papel se levanta y el trazo se vuelve
-    // tinta. Sin desplazamiento vertical: lo que se mueve es la
-    // sombra, no la tarjeta.
-    --component-feature-card-border-width: 0.0625rem;
-    --component-feature-card-border-radius: var(--semantic-border-radius-default);
-    --component-feature-card-shadow: none;
+    // CIFRAS: a la izquierda, como todo el texto.
+    --component-stat-align: flex-start;
+    --component-stat-text-align: start;
+
+    // TARJETAS: filete de 1 px. Al pasar el puntero, el filete se vuelve tinta.
     --component-feature-card-border-color-hover: var(--semantic-color-border-strong);
-    --component-feature-card-shadow-hover: var(--semantic-shadow-hard);
+    --component-feature-card-shadow-hover: none;
     --component-feature-card-hover-lift: 0px;
 
-    // PÍLDORAS: rectangulares. Quitar el radio de 999px es el
-    // gesto que más cambia la percepción del sistema.
+    // PÍLDORAS: etiquetas, no botones. El mismo radio que un control.
     --component-pill-border-radius: var(--semantic-border-radius-sm);
-    --component-pill-border-width: 0.0625rem;
-    --component-pill-neutral-border-color: var(--semantic-color-border-default);
+    --component-pill-padding-block: 0.4375rem;
+    --component-pill-padding-inline: 0.625rem;
+    --component-pill-font-weight: var(--semantic-font-weight-medium);
+    --component-pill-neutral-bg: var(--semantic-color-bg-secondary);
+    --component-pill-neutral-border-color: var(--semantic-color-border-subtle);
 
-    // ICONOS DE CARACTERÍSTICA: cuadrados con trazo, como una
-    // casilla de plano. Cada capa de Atomic Design conserva su
-    // color, pero pasado por la paleta del tema.
+    // ICONOS DE CARACTERÍSTICA
     --component-feature-icon-border-radius: var(--semantic-border-radius-default);
-    --component-feature-icon-border-width: 0.0625rem;
-    --component-feature-icon-shadow: var(--semantic-shadow-hard-sm);
 
-    // CÓDIGO: la muestra técnica. Fondo navy, trazo tinta.
-    --component-code-border-radius: var(--semantic-border-radius-default);
-    --component-code-border-width: 0.0625rem;
-    --component-code-border-color: var(--semantic-color-border-strong);
-    --component-code-line-height: 1.7;
+    // CÓDIGO
     --component-code-inline-border-radius: var(--semantic-border-radius-sm);
-    --component-code-snippet-border-width: 0.0625rem;
-    --component-code-snippet-border-radius: var(--semantic-border-radius-default);
-    --component-code-snippet-shadow: var(--semantic-shadow-hard-sm);
-    --component-code-snippet-header-bg: var(--semantic-color-bg-secondary);
 
-    // SUPERFICIES BASE
-    --component-blockquote-bg: var(--semantic-color-bg-secondary);
-    --component-blockquote-color: var(--semantic-color-text-secondary);
-    --component-blockquote-border-width: 0.125rem;
+    // CITA: un filete de tinta, sin caja.
+    --component-blockquote-bg: transparent;
+    --component-blockquote-border-width: 0.1875rem;
     --component-blockquote-border-color: var(--semantic-color-border-strong);
     --component-blockquote-border-radius: 0;
-    --component-hr-thickness: 1px;
-    --component-hr-color: var(--semantic-color-border-default);
-    // Tabla base (elementos <table> sin clase, en docs y artículos)
-    --component-table-base-border-color: var(--semantic-color-border-subtle);
-    --component-table-base-th-color: var(--semantic-color-text-primary);
-    --component-table-base-th-border-width: 0.125rem;
-    --component-table-base-th-border-color: var(--semantic-color-border-strong);
-    // atom-table: la cabecera pasa de azul de marca a navy. El azul
-    // eléctrico queda reservado para lo que se puede pulsar.
-    --component-table-color-th: var(--semantic-color-ink-light);
-    --component-table-th-font-family: var(--semantic-font-family-heading);
+
+    // TABLA: cabecera en negrita sobre el papel y un filete por fila, como las
+    // láminas del brandbook. El color queda para lo que se puede pulsar.
+    --component-table-base-th-bg: transparent;
+    --component-table-base-th-border-width: 0.0625rem;
+    --component-table-bg-th: var(--semantic-color-bg-primary);
+    --component-table-color-th: var(--semantic-color-text-primary);
     --component-table-border-width: 1px;
-    --component-table-border-color: var(--semantic-color-border-subtle);
+    --component-table-state-hover-bg: var(--semantic-color-bg-secondary);
+    --component-table-state-hover-color: var(--semantic-color-text-primary);
     --component-table-state-hover-border-color: var(--semantic-color-border-strong);
     --component-table-state-hover-shadow: none;
 
-    // FORMULARIOS: campos rectangulares con trazo visible.
-    --component-form-field-border-radius: var(--semantic-border-radius-default);
-    --component-switch-border-radius: var(--semantic-border-radius-sm);
-    --component-switch-slider-shadow: var(--semantic-shadow-hard-sm);
-    --component-radio-border-radius: var(--semantic-border-radius-circle);
-    --component-radio-dot-border-radius: var(--semantic-border-radius-circle);
+    // FORMULARIOS: filete de 1 px; el foco lo dobla el anillo.
+    --component-form-field-border-width: 0.0625rem;
+    --component-form-field-font-weight: var(--semantic-font-weight-regular);
 
     // List ordered
     --component-list-ordered-gap: calc(8 * var(--semantic-space-stack-xs));
@@ -680,57 +567,42 @@
     --component-list-lvl2-margin-left: var(--semantic-space-stack-xl);
     --component-list-lvl3-margin-left: var(--semantic-space-stack-xl);
 
-    // Container: group: form-field
-    // Sintaxis del código, elegida contra el navy del bloque, no contra la
-    // página. Con los roles de marca por defecto, `val` era el navy del
-    // propio fondo: texto invisible.
+    // CÓDIGO — sintaxis elegida contra el navy del bloque, no contra la página.
+    // El cian es el acento de la marca y aquí no toca ninguna superficie.
+    --semantic-color-code-fg: var(--primitive-color-gray-100);
     --semantic-color-code-tag: var(--primitive-color-blue-300);
-    --semantic-color-code-attr: var(--primitive-color-green-300);
+    --semantic-color-code-attr: var(--primitive-color-brand-cyan);
     --semantic-color-code-val: var(--primitive-color-blue-100);
-    --semantic-color-code-comment: var(--primitive-color-gray-500);
-    --semantic-color-code-fn: var(--primitive-color-green-200);
+    --semantic-color-code-comment: var(--primitive-color-gray-400);
+    --semantic-color-code-fn: var(--primitive-color-blue-200);
 
     // ================================================
-    // RITMO Y ALINEACIÓN — la pasada de diseño
+    // RITMO
     // ================================================
-
-    // Escala de layout más generosa. El sistema separa layout de componente
-    // justo para esto: las secciones respiran el doble sin que botones,
-    // tarjetas o formularios se inflen ni un píxel.
+    // El sistema separa layout de componente justo para esto: las secciones
+    // respiran más sin que botones, tarjetas o formularios crezcan.
+    --semantic-space-layout-sm: clamp(1.25rem, 1rem + 1vw, 2rem);
     --semantic-space-layout-md: clamp(1.5rem, 1rem + 2vw, 2.5rem);
     --semantic-space-layout-lg: clamp(2.5rem, 1.5rem + 4vw, 4.5rem);
-    --semantic-space-layout-xl: clamp(4.5rem, 2rem + 9vw, 8rem);
-    --semantic-space-layout-xxl: clamp(6rem, 3rem + 12vw, 11rem);
+    --semantic-space-layout-xl: clamp(4.236rem, 2rem + 9vw, 6.854rem);
+    --semantic-space-layout-xxl: clamp(5.388rem, 3rem + 12vw, 8.719rem);
 
-    // Las cabeceras de sección, el hero, el CTA, las capas, el diagrama de
-    // tokens, la puntuación y los badges de docs.html —el aspecto de las
-    // páginas de SYX en este tema— viven en la capa del sitio:
-    // scss/site/tokens/_syx-sketch.scss. Aquí solo queda lo que usa el
-    // sistema. La columna de contenido sí es del sistema: la lee también la
-    // cabecera (org-site-header) para alinear el logo con las secciones.
-    //
-    // Columna de contenido de 75rem centrada, con 1,5rem de guardia mínima
-    // a los lados. Sin esto, alinear a la izquierda pegaba el texto al borde
-    // de la pantalla en monitores anchos.
-    // El suelo de la canaleta crece con la pantalla en vez de quedarse en el
-    // valor de móvil: con 1.5rem clavados y la columna a 1440, un portátil de
-    // 1440 dejaba el logo y el botón de GitHub tocando el borde. El segundo
-    // término manda en cuanto la pantalla supera la columna.
+    // Columna de contenido centrada. La canaleta mínima crece con la pantalla;
+    // el segundo término manda en cuanto la pantalla supera la columna. La lee
+    // también org-site-header, para alinear el logo con las secciones.
+    // El aspecto de las páginas de SYX en este tema vive en la capa del sitio:
+    // scss/site/tokens/_syx-sketch.scss.
     --component-section-padding-inline:
       max(clamp(1.5rem, 3.5vw, 4.5rem), calc((100% - var(--layout-max-width)) / 2));
+
     // Valores del modo claro (ver el mixin arriba).
     @include syx-sketch-light-tokens;
   }
 
   // ================================================
-  // MODO OSCURO — "blueprint invertido"
+  // MODO OSCURO
   // ================================================
-  // El papel pasa a ser navy y la tinta, blanca. La sombra dura
-  // no puede seguir siendo negra (sería invisible): pasa a un
-  // gris claro, como el trazo de tiza sobre pizarra.
   // Doble activación: preferencia del SO + [data-theme="dark"].
-  // ================================================
-
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
       @include syx-sketch-dark-tokens;
@@ -757,5 +629,6 @@
 // call this mixin instead of repeating the @font-face list.
 // ================================================
 @mixin theme-syx-sketch-fonts {
-  @include syx-font("Space Grotesk", 300 400 500 600 700);
+  @include syx-font("Instrument Sans", 400 500 600 700);
+  @include syx-font("JetBrains Mono", 400 500 700);
 }

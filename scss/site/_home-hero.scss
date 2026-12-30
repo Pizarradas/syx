@@ -1,6 +1,7 @@
 // CORE
 // ===============================================
 @use "../abstracts/index" as *;
+@use "brand-surface" as *;
 // ===============================================
 
 // ORG: home-hero
@@ -17,12 +18,18 @@
   }
 
   .org-home-hero {
+    @include site-brand-surface;
+
     position: relative;
     overflow: hidden;
     padding-block: var(--component-section-padding-block);
     padding-inline: var(--component-section-padding-inline);
     padding-block-start: var(--component-hero-padding-block-start);
+    padding-block-end: var(--component-hero-padding-block-end);
     text-align: var(--component-hero-text-align);
+    background-color: var(--component-hero-bg);
+    margin: var(--component-hero-margin);
+    border-radius: var(--component-hero-radius);
 
     // Radial gradient backdrop
     &::before {
@@ -39,7 +46,7 @@
         var(--component-hero-backdrop-height)
       );
       transform: var(--component-hero-backdrop-translate);
-      background-image: var(--component-hero-backdrop);
+      background: var(--component-hero-backdrop);
       pointer-events: none;
       z-index: 0;
     }
@@ -76,6 +83,7 @@
         display: var(--component-hero-figure-display-wide);
       }
 
+      position: relative; // por encima del telón, que está posicionado
       grid-column: 2;
       // `1 / -1` NO sirve: la línea -1 es el final de la rejilla EXPLÍCITA, y
       // aquí solo hay columnas declaradas; las 7 filas son implícitas, así que
@@ -93,7 +101,7 @@
       background-image: var(--component-hero-figure);
       background-size: var(--component-hero-figure-size);
       background-repeat: no-repeat;
-      background-position: center;
+      background-position: var(--component-hero-figure-position);
       opacity: var(--component-hero-figure-opacity);
       pointer-events: none;
 
@@ -134,8 +142,14 @@
       letter-spacing: var(--component-hero-headline-tracking);
       color: var(--semantic-color-text-primary);
       margin-inline: var(--component-hero-content-inline);
-      margin-block-end: var(--semantic-space-component-md);
+      margin-block-end: var(--component-hero-headline-gap);
       max-width: var(--component-hero-headline-max-width);
+      text-wrap: var(--component-section-title-wrap);
+      text-transform: var(--component-section-title-transform);
+
+      @include breakpoint(laptop) {
+        grid-column: var(--component-hero-headline-column-wide);
+      }
 
       // Gradient on the key word
       &-accent {
@@ -160,6 +174,11 @@
       max-width: var(--component-hero-sub-max-width);
       margin-inline: var(--component-hero-content-inline);
       margin-block-end: var(--semantic-space-layout-sm);
+
+      @include breakpoint(laptop) {
+        grid-column: var(--component-hero-sub-column-wide);
+        grid-row: var(--component-hero-sub-row-wide);
+      }
     }
 
     // &__actions
@@ -182,13 +201,24 @@
 
     // &__stats — row of atom-stat blocks
     &__stats {
-      display: flex;
+      display: var(--component-hero-stats-display);
+      grid-template-columns: var(--component-hero-stats-columns);
       justify-content: var(--component-hero-justify);
       flex-wrap: wrap;
       gap: var(--semantic-space-layout-md);
       padding-block-start: var(--semantic-space-layout-sm);
       border-block-start: var(--component-hero-stats-border-width) solid var(--component-hero-stats-border-color);
       margin-block-start: var(--semantic-space-layout-sm);
+
+      // Las cifras pueden salir de la columna del texto: a la otra columna, a
+      // todo el ancho, o en una rejilla con una casilla por dato.
+      @include breakpoint(laptop) {
+        display: var(--component-hero-stats-display-wide);
+        grid-template-columns: var(--component-hero-stats-columns-wide);
+        grid-column: var(--component-hero-stats-column-wide);
+        grid-row: var(--component-hero-stats-row-wide);
+        align-self: var(--component-hero-stats-align-wide);
+      }
     }
 
     // &__scroll-hint
@@ -200,9 +230,9 @@
       font-size: var(--semantic-font-size-overline);
       color: var(--semantic-color-text-secondary);
       letter-spacing: var(--semantic-letter-spacing-wide);
-      text-transform: uppercase;
+      text-transform: var(--semantic-text-transform-overline);
       margin-block-start: var(--semantic-space-layout-md);
-      opacity: 0.7;
+      opacity: var(--component-hero-scroll-hint-opacity);
     }
 
     // &--live — la pila animada (js/site/hero-stack.js) sustituye a la figura
@@ -211,6 +241,11 @@
     // Va aquí, después del ::after, para ganarle por orden de origen.
     &--live::after {
       display: none;
+
+      // Un tema con figura propia y sin pila animada la conserva.
+      @include breakpoint(laptop) {
+        display: var(--component-hero-figure-live-display-wide);
+      }
     }
 
     // &__stack — la pila animada. Ocupa el mismo hueco que la figura del
@@ -231,7 +266,7 @@
       overflow: visible;
 
       @include breakpoint(laptop) {
-        display: var(--component-hero-figure-display-wide);
+        display: var(--component-hero-stack-display-wide);
       }
     }
 
