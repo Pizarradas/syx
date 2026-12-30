@@ -164,7 +164,7 @@ comprobar('niega un token que ya existe', () => {
 });
 
 comprobar('ante una familia inventada, ofrece las que sí existen', () => {
-  negar(['token', '--name', '--component-site-header-blur', '--value', 'var(--semantic-color-primary)'],
+  negar(['token', '--name', '--component-page-header-blur', '--value', 'var(--semantic-color-primary)'],
     'header-bg', 'no sugiere la familia real');
 });
 
