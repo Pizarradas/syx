@@ -44,7 +44,9 @@
       // necesitan inclinarse); la negrita solo como último recurso, que desde
       // que cada familia trae sus pesos reales queda para las que no tienen
       // negrita (Inter, DM Mono, Bebas Neue); versalitas falsas, nunca.
-      font-synthesis: weight style;
+      // Un tema que prefiera su peso más alto real a una negrita engordada lo
+      // dice en el token.
+      font-synthesis: var(--reset-font-synthesis);
     }
 
     // -----------------------------------------------

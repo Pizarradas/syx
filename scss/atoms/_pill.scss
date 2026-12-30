@@ -12,12 +12,12 @@
       // cualquier .atom-icon dentro se pegaba a la primera letra; sin la caja
       // (epígrafes del tema blueprint) quedaba encima.
       gap: var(--component-pill-gap);
-      padding: calc(var(--semantic-space-component-xs, 0.25rem) * 2) calc(var(--semantic-space-component-xs, 0.25rem) * 6);
+      padding: var(--component-pill-padding-block) var(--component-pill-padding-inline);
       border-radius: var(--component-pill-border-radius);
       font-size: var(--semantic-font-size-overline);
-      font-weight: var(--semantic-font-weight-bold);
+      font-weight: var(--component-pill-font-weight);
       letter-spacing: var(--semantic-letter-spacing-wide);
-      text-transform: uppercase;
+      text-transform: var(--semantic-text-transform-overline);
       line-height: var(--component-pill-line-height);
       white-space: nowrap;
 

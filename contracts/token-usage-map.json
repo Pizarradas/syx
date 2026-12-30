@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "totalMappedTokens": 1550
+    "totalMappedTokens": 1704
   },
   "map": {
     "--primitive-fluid-space-xs": {
@@ -45,7 +45,6 @@
         "scss/abstracts/tokens/semantic/_colors.scss",
         "scss/base/helpers/_backgrounds.scss",
         "scss/base/helpers/_fonts.scss",
-        "scss/themes/example-02/_theme.scss",
         "scss/utilities/_text.scss"
       ]
     },
@@ -57,8 +56,6 @@
         "scss/base/helpers/_backgrounds.scss",
         "scss/base/helpers/_fonts.scss",
         "scss/setup-builder.scss",
-        "scss/themes/example-02/_theme.scss",
-        "scss/themes/example-06/_theme.scss",
         "scss/utilities/_text.scss"
       ]
     },
@@ -83,8 +80,16 @@
         "scss/site/_ranking.scss",
         "scss/site/_theme-swatch-card.scss",
         "scss/site/tokens/_defaults.scss",
+        "scss/site/tokens/_example-02.scss",
+        "scss/site/tokens/_example-06.scss",
+        "scss/site/tokens/_marca-comun.scss",
         "scss/site/tokens/_syx-sketch.scss",
         "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_accessibility.scss",
         "scss/utilities/_text.scss"
@@ -97,6 +102,7 @@
         "scss/abstracts/tokens/components/_app-shell.scss",
         "scss/abstracts/tokens/components/_buttons.scss",
         "scss/abstracts/tokens/components/_card.scss",
+        "scss/abstracts/tokens/components/_cards.scss",
         "scss/abstracts/tokens/components/_dialogs.scss",
         "scss/abstracts/tokens/components/_disclosures.scss",
         "scss/abstracts/tokens/components/_empty-states.scss",
@@ -112,7 +118,6 @@
         "scss/atoms/_txt.scss",
         "scss/base/_elements.scss",
         "scss/base/_reset-tokens.scss",
-        "scss/molecules/_feature-card.scss",
         "scss/organisms/_site-header.scss",
         "scss/pages/_theme-builder.scss",
         "scss/site/_home-features.scss",
@@ -124,7 +129,15 @@
         "scss/site/_theme-swatch-card.scss",
         "scss/site/_token-chart.scss",
         "scss/site/tokens/_defaults.scss",
+        "scss/site/tokens/_example-04.scss",
+        "scss/site/tokens/_marca-comun.scss",
         "scss/site/tokens/_syx-sketch.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
@@ -134,6 +147,7 @@
         "scss/abstracts/tokens/components/_app-shell.scss",
         "scss/abstracts/tokens/components/_avatars.scss",
         "scss/abstracts/tokens/components/_card.scss",
+        "scss/abstracts/tokens/components/_cards.scss",
         "scss/abstracts/tokens/components/_disclosures.scss",
         "scss/abstracts/tokens/components/_empty-states.scss",
         "scss/abstracts/tokens/components/_loading.scss",
@@ -145,7 +159,6 @@
         "scss/atoms/_feature-icon.scss",
         "scss/atoms/_stat-counter.scss",
         "scss/molecules/_code-snippet.scss",
-        "scss/molecules/_feature-card.scss",
         "scss/organisms/_site-header.scss",
         "scss/pages/_theme-builder.scss",
         "scss/site/_evidence.scss",
@@ -158,8 +171,8 @@
         "scss/site/_ranking.scss",
         "scss/site/_token-chart.scss",
         "scss/site/tokens/_defaults.scss",
+        "scss/site/tokens/_marca-comun.scss",
         "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
     },
@@ -184,7 +197,10 @@
         "scss/site/_compare-card.scss",
         "scss/site/_theme-swatch-card.scss",
         "scss/site/tokens/_defaults.scss",
+        "scss/site/tokens/_example-02.scss",
+        "scss/site/tokens/_marca-comun.scss",
         "scss/site/tokens/_syx-sketch.scss",
+        "scss/themes/example-02/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
@@ -205,12 +221,21 @@
         "scss/base/helpers/_backgrounds.scss",
         "scss/organisms/_site-header.scss",
         "scss/pages/_theme-builder.scss",
-        "scss/site/_home-themes.scss",
-        "scss/site/_home-tokens.scss",
         "scss/site/_ranking.scss",
         "scss/site/tokens/_defaults.scss",
+        "scss/site/tokens/_example-01.scss",
+        "scss/site/tokens/_example-02.scss",
+        "scss/site/tokens/_example-03.scss",
+        "scss/site/tokens/_example-04.scss",
+        "scss/site/tokens/_example-05.scss",
+        "scss/site/tokens/_example-06.scss",
         "scss/site/tokens/_syx-sketch.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
         "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
@@ -226,6 +251,7 @@
         "scss/atoms/_icon.scss",
         "scss/site/_compare-card.scss",
         "scss/site/_score.scss",
+        "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
     },
@@ -303,6 +329,13 @@
         "scss/abstracts/tokens/semantic/_dark-mode.scss",
         "scss/abstracts/tokens/semantic/_shadows.scss",
         "scss/site/_token-chart.scss",
+        "scss/site/tokens/_defaults.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
@@ -342,10 +375,10 @@
         "scss/abstracts/tokens/components/_headers.scss",
         "scss/abstracts/tokens/components/_labels.scss",
         "scss/abstracts/tokens/components/_navigation.scss",
+        "scss/abstracts/tokens/components/_pills.scss",
         "scss/abstracts/tokens/components/_tables.scss",
         "scss/abstracts/tokens/components/_tabs.scss",
         "scss/abstracts/tokens/components/_tooltips.scss",
-        "scss/atoms/_pill.scss",
         "scss/atoms/_stat-counter.scss",
         "scss/molecules/_code-snippet.scss"
       ]
@@ -391,7 +424,8 @@
         "scss/organisms/_site-header.scss",
         "scss/site/_compare-card.scss",
         "scss/site/_home-features.scss",
-        "scss/site/_ranking.scss"
+        "scss/site/_ranking.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--semantic-border-radius-default": {
@@ -408,6 +442,12 @@
         "scss/base/_deprecated-aliases.scss",
         "scss/site/tokens/_syx-sketch.scss",
         "scss/themes/_template/_theme.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_accessibility.scss"
       ]
@@ -427,8 +467,8 @@
         "scss/abstracts/tokens/components/_app-shell.scss",
         "scss/abstracts/tokens/components/_avatars.scss",
         "scss/abstracts/tokens/components/_headers.scss",
+        "scss/abstracts/tokens/components/_pills.scss",
         "scss/atoms/_pagination.scss",
-        "scss/atoms/_pill.scss",
         "scss/molecules/_code-snippet.scss",
         "scss/molecules/_feature-card.scss",
         "scss/molecules/_form-field.scss",
@@ -490,6 +530,7 @@
         "scss/abstracts/tokens/components/_dialogs.scss",
         "scss/abstracts/tokens/components/_disclosures.scss",
         "scss/abstracts/tokens/components/_empty-states.scss",
+        "scss/abstracts/tokens/components/_headers.scss",
         "scss/abstracts/tokens/components/_links.scss",
         "scss/abstracts/tokens/components/_menus.scss",
         "scss/abstracts/tokens/components/_pills.scss",
@@ -515,6 +556,7 @@
         "scss/abstracts/tokens/components/_card.scss",
         "scss/abstracts/tokens/components/_cards.scss",
         "scss/abstracts/tokens/components/_dialogs.scss",
+        "scss/abstracts/tokens/components/_headers.scss",
         "scss/abstracts/tokens/components/_loading.scss",
         "scss/abstracts/tokens/components/_menus.scss",
         "scss/abstracts/tokens/components/_pills.scss",
@@ -531,6 +573,8 @@
         "scss/site/_compare-card.scss",
         "scss/site/_ranking.scss",
         "scss/site/tokens/_defaults.scss",
+        "scss/site/tokens/_syx-sketch.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_display.scss"
       ]
@@ -582,7 +626,13 @@
         "scss/atoms/_radio.scss",
         "scss/base/helpers/_backgrounds.scss",
         "scss/site/tokens/_defaults.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/site/tokens/_syx-sketch.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss"
       ]
     },
     "--semantic-color-primary-strong": {
@@ -598,6 +648,9 @@
         "scss/abstracts/tokens/semantic/_colors.scss",
         "scss/abstracts/tokens/semantic/_dark-mode.scss",
         "scss/site/tokens/_chart.scss",
+        "scss/site/tokens/_example-03.scss",
+        "scss/site/tokens/_example-06.scss",
+        "scss/site/tokens/_syx-sketch.scss",
         "scss/themes/example-01/_theme.scss",
         "scss/themes/example-02/_theme.scss",
         "scss/themes/example-03/_theme.scss",
@@ -631,7 +684,8 @@
         "scss/atoms/_spinner.scss",
         "scss/molecules/_empty-state.scss",
         "scss/site/tokens/_defaults.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-05/_theme.scss"
       ]
     },
     "--semantic-font-size-body-small": {
@@ -675,6 +729,12 @@
         "scss/site/_home-features.scss",
         "scss/site/_home-layers.scss",
         "scss/site/_home-tokens.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
@@ -683,6 +743,7 @@
       "usages": [
         "scss/abstracts/tokens/components/_avatars.scss",
         "scss/site/_home-features.scss",
+        "scss/site/tokens/_example-04.scss",
         "scss/utilities/_text.scss"
       ]
     },
@@ -702,7 +763,13 @@
         "scss/site/_home-tokens.scss",
         "scss/site/_ranking.scss",
         "scss/site/tokens/_defaults.scss",
-        "scss/site/tokens/_syx-sketch.scss",
+        "scss/site/tokens/_example-01.scss",
+        "scss/site/tokens/_example-02.scss",
+        "scss/site/tokens/_example-03.scss",
+        "scss/site/tokens/_example-04.scss",
+        "scss/site/tokens/_example-05.scss",
+        "scss/site/tokens/_example-06.scss",
+        "scss/site/tokens/_marca-comun.scss",
         "scss/themes/example-01/_theme.scss",
         "scss/themes/example-02/_theme.scss",
         "scss/themes/example-03/_theme.scss",
@@ -729,10 +796,15 @@
         "scss/abstracts/tokens/semantic/_dark-mode.scss",
         "scss/base/helpers/_backgrounds.scss",
         "scss/site/tokens/_defaults.scss",
+        "scss/site/tokens/_marca-comun.scss",
+        "scss/site/tokens/_syx-sketch.scss",
         "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
         "scss/themes/example-03/_theme.scss",
         "scss/themes/example-04/_theme.scss",
         "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
+        "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_accessibility.scss",
         "scss/utilities/_text.scss"
       ]
@@ -750,9 +822,14 @@
         "scss/abstracts/tokens/semantic/_dark-mode.scss",
         "scss/atoms/_icon.scss",
         "scss/atoms/_stat-counter.scss",
+        "scss/site/tokens/_example-06.scss",
+        "scss/site/tokens/_marca-comun.scss",
+        "scss/themes/example-01/_theme.scss",
         "scss/themes/example-02/_theme.scss",
         "scss/themes/example-03/_theme.scss",
         "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/utilities/_text.scss"
       ]
     },
@@ -764,7 +841,15 @@
         "scss/abstracts/tokens/semantic/_dark-mode.scss",
         "scss/base/helpers/_backgrounds.scss",
         "scss/base/helpers/_fonts.scss",
-        "scss/site/tokens/_defaults.scss"
+        "scss/site/tokens/_defaults.scss",
+        "scss/site/tokens/_example-02.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
+        "scss/themes/syx-sketch/_theme.scss"
       ]
     },
     "--semantic-color-state-hover-secondary": {
@@ -777,13 +862,13 @@
         "scss/abstracts/tokens/components/_buttons.scss",
         "scss/abstracts/tokens/semantic/_dark-mode.scss",
         "scss/base/helpers/_backgrounds.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss"
       ]
     },
     "--semantic-color-on-state-hover-secondary": {
       "usages": [
-        "scss/abstracts/tokens/components/_buttons.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/abstracts/tokens/components/_buttons.scss"
       ]
     },
     "--semantic-color-tertiary-text": {
@@ -837,9 +922,7 @@
     "--semantic-color-on-quaternary": {
       "usages": [
         "scss/abstracts/tokens/components/_buttons.scss",
-        "scss/base/helpers/_backgrounds.scss",
-        "scss/themes/example-03/_theme.scss",
-        "scss/themes/example-04/_theme.scss"
+        "scss/base/helpers/_backgrounds.scss"
       ]
     },
     "--semantic-color-on-state-hover-quaternary": {
@@ -904,7 +987,8 @@
         "scss/abstracts/tokens/components/_forms.scss",
         "scss/abstracts/tokens/components/_links.scss",
         "scss/abstracts/tokens/components/_navigation.scss",
-        "scss/abstracts/tokens/components/_tables.scss"
+        "scss/abstracts/tokens/components/_tables.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--semantic-font-size-h6": {
@@ -912,6 +996,13 @@
         "scss/abstracts/tokens/components/_buttons.scss",
         "scss/abstracts/tokens/components/_titles.scss",
         "scss/base/_reset-tokens.scss",
+        "scss/site/tokens/_example-01.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
@@ -944,8 +1035,7 @@
         "scss/site/_home-footer.scss",
         "scss/site/_home-layers.scss",
         "scss/site/_home-tokens.scss",
-        "scss/site/_theme-swatch-card.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/site/_theme-swatch-card.scss"
       ]
     },
     "--semantic-easing-standard": {
@@ -960,8 +1050,7 @@
         "scss/site/_home-footer.scss",
         "scss/site/_home-layers.scss",
         "scss/site/_home-tokens.scss",
-        "scss/site/_theme-swatch-card.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/site/_theme-swatch-card.scss"
       ]
     },
     "--component-button-danger-filled-bg-hover": {
@@ -991,7 +1080,7 @@
         "scss/pages/_theme-builder.scss",
         "scss/site/_token-chart.scss",
         "scss/site/tokens/_defaults.scss",
-        "scss/themes/syx-sketch/_theme.scss",
+        "scss/themes/example-01/_theme.scss",
         "scss/utilities/_text.scss"
       ]
     },
@@ -1000,7 +1089,13 @@
         "scss/abstracts/tokens/components/_card.scss",
         "scss/abstracts/tokens/semantic/_shadows.scss",
         "scss/site/tokens/_defaults.scss",
+        "scss/site/tokens/_example-01.scss",
+        "scss/site/tokens/_example-03.scss",
+        "scss/site/tokens/_example-04.scss",
+        "scss/site/tokens/_example-05.scss",
         "scss/site/tokens/_syx-sketch.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
@@ -1013,7 +1108,15 @@
         "scss/abstracts/tokens/components/_pills.scss",
         "scss/site/_compare-card.scss",
         "scss/site/_ranking.scss",
-        "scss/site/tokens/_defaults.scss"
+        "scss/site/tokens/_defaults.scss",
+        "scss/site/tokens/_syx-sketch.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
+        "scss/themes/syx-sketch/_theme.scss"
       ]
     },
     "--semantic-space-stack-sm": {
@@ -1038,13 +1141,20 @@
     "--semantic-font-size-h5": {
       "usages": [
         "scss/abstracts/tokens/components/_card.scss",
+        "scss/abstracts/tokens/components/_cards.scss",
         "scss/abstracts/tokens/components/_dialogs.scss",
         "scss/abstracts/tokens/components/_empty-states.scss",
         "scss/abstracts/tokens/components/_titles.scss",
         "scss/base/_reset-tokens.scss",
         "scss/base/helpers/_font-sizes.scss",
-        "scss/molecules/_feature-card.scss",
         "scss/site/_home-footer.scss",
+        "scss/site/tokens/_example-03.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
@@ -1053,6 +1163,7 @@
         "scss/abstracts/tokens/components/_card.scss",
         "scss/abstracts/tokens/components/_empty-states.scss",
         "scss/abstracts/tokens/components/_titles.scss",
+        "scss/themes/example-05/_theme.scss",
         "scss/utilities/_text.scss"
       ]
     },
@@ -1063,9 +1174,6 @@
         "scss/abstracts/tokens/components/_titles.scss",
         "scss/molecules/_empty-state.scss",
         "scss/molecules/_feature-card.scss",
-        "scss/site/_home-cta.scss",
-        "scss/site/_home-layers.scss",
-        "scss/site/_home-tokens.scss",
         "scss/site/tokens/_defaults.scss",
         "scss/utilities/_text.scss"
       ]
@@ -1083,6 +1191,19 @@
         "scss/abstracts/tokens/components/_dialogs.scss",
         "scss/abstracts/tokens/components/_menus.scss",
         "scss/abstracts/tokens/components/_toasts.scss"
+      ]
+    },
+    "--semantic-space-layout-md": {
+      "usages": [
+        "scss/abstracts/tokens/components/_cards.scss",
+        "scss/abstracts/tokens/components/_headers.scss",
+        "scss/atoms/_code.scss",
+        "scss/organisms/_site-header.scss",
+        "scss/site/_home-cta.scss",
+        "scss/site/_home-features.scss",
+        "scss/site/_home-hero.scss",
+        "scss/site/tokens/_defaults.scss",
+        "scss/site/tokens/_example-01.scss"
       ]
     },
     "--semantic-color-tone-success-subtle-bg": {
@@ -1143,7 +1264,7 @@
         "scss/pages/_theme-builder.scss",
         "scss/site/_token-chart.scss",
         "scss/site/tokens/_defaults.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/themes/example-01/_theme.scss"
       ]
     },
     "--semantic-easing-out": {
@@ -1161,6 +1282,7 @@
       "usages": [
         "scss/abstracts/tokens/components/_disclosures.scss",
         "scss/abstracts/tokens/components/_empty-states.scss",
+        "scss/abstracts/tokens/components/_labels.scss",
         "scss/abstracts/tokens/components/_pills.scss",
         "scss/abstracts/tokens/components/_surfaces.scss",
         "scss/abstracts/tokens/components/_tabs.scss",
@@ -1169,7 +1291,13 @@
         "scss/site/_evidence.scss",
         "scss/site/_score.scss",
         "scss/site/tokens/_defaults.scss",
+        "scss/site/tokens/_example-04.scss",
+        "scss/site/tokens/_example-05.scss",
+        "scss/site/tokens/_example-06.scss",
         "scss/site/tokens/_syx-sketch.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
@@ -1185,6 +1313,11 @@
         "scss/site/_home-hero.scss",
         "scss/site/_home-layers.scss",
         "scss/site/_theme-swatch-card.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
+        "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
     },
@@ -1367,17 +1500,6 @@
         "scss/utilities/_spacing.scss"
       ]
     },
-    "--semantic-space-layout-md": {
-      "usages": [
-        "scss/abstracts/tokens/components/_headers.scss",
-        "scss/atoms/_code.scss",
-        "scss/molecules/_feature-card.scss",
-        "scss/organisms/_site-header.scss",
-        "scss/site/_home-cta.scss",
-        "scss/site/_home-features.scss",
-        "scss/site/_home-hero.scss"
-      ]
-    },
     "--semantic-color-link-default": {
       "usages": [
         "scss/abstracts/tokens/components/_links.scss",
@@ -1484,6 +1606,12 @@
         "scss/site/_theme-swatch-card.scss",
         "scss/site/tokens/_defaults.scss",
         "scss/themes/_template/_theme.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
@@ -1589,7 +1717,14 @@
         "scss/atoms/_breadcrumb.scss",
         "scss/site/_ranking.scss",
         "scss/site/tokens/_defaults.scss",
+        "scss/site/tokens/_marca-comun.scss",
         "scss/site/tokens/_syx-sketch.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
@@ -1683,7 +1818,8 @@
     },
     "--semantic-color-code-bg": {
       "usages": [
-        "scss/abstracts/tokens/components/_surfaces.scss"
+        "scss/abstracts/tokens/components/_surfaces.scss",
+        "scss/themes/syx-sketch/_theme.scss"
       ]
     },
     "--semantic-color-code-fg": {
@@ -1735,6 +1871,12 @@
         "scss/abstracts/tokens/components/_titles.scss",
         "scss/base/_reset-tokens.scss",
         "scss/site/_ranking.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
@@ -1744,6 +1886,12 @@
         "scss/abstracts/tokens/components/_titles.scss",
         "scss/base/_reset-tokens.scss",
         "scss/base/helpers/_font-sizes.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
@@ -1753,6 +1901,13 @@
         "scss/abstracts/tokens/components/_titles.scss",
         "scss/base/_reset-tokens.scss",
         "scss/base/helpers/_font-sizes.scss",
+        "scss/site/tokens/_example-02.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
@@ -1763,6 +1918,14 @@
         "scss/base/_reset-tokens.scss",
         "scss/base/helpers/_font-sizes.scss",
         "scss/organisms/_site-header.scss",
+        "scss/site/tokens/_example-03.scss",
+        "scss/site/tokens/_example-05.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
@@ -1783,6 +1946,13 @@
         "scss/site/_home-layers.scss",
         "scss/site/_home-themes.scss",
         "scss/site/_ranking.scss",
+        "scss/site/tokens/_example-03.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
@@ -1801,7 +1971,6 @@
         "scss/base/_reset-tokens.scss",
         "scss/base/helpers/_fonts.scss",
         "scss/setup-builder.scss",
-        "scss/site/tokens/_syx-sketch.scss",
         "scss/themes/_template/_theme.scss",
         "scss/themes/example-01/_theme.scss",
         "scss/themes/example-02/_theme.scss",
@@ -1934,24 +2103,19 @@
         "scss/site/tokens/_defaults.scss",
         "scss/site/tokens/_syx-sketch.scss",
         "scss/themes/example-01/_theme.scss",
-        "scss/themes/example-02/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
     "--primitive-color-green-500": {
       "usages": [
         "scss/abstracts/tokens/semantic/_colors.scss",
-        "scss/site/tokens/_defaults.scss",
-        "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/example-02/_theme.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--primitive-color-yellow-500": {
       "usages": [
         "scss/abstracts/tokens/semantic/_colors.scss",
-        "scss/site/tokens/_defaults.scss",
-        "scss/themes/example-02/_theme.scss"
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--semantic-color-quinary": {
@@ -1980,7 +2144,6 @@
       "usages": [
         "scss/abstracts/tokens/semantic/_colors.scss",
         "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/example-02/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
@@ -2012,8 +2175,6 @@
         "scss/abstracts/tokens/semantic/_dark-mode.scss",
         "scss/site/tokens/_defaults.scss",
         "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/example-02/_theme.scss",
-        "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
     },
@@ -2034,7 +2195,6 @@
         "scss/abstracts/tokens/semantic/_dark-mode.scss",
         "scss/site/tokens/_defaults.scss",
         "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/example-02/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
@@ -2042,7 +2202,6 @@
       "usages": [
         "scss/abstracts/tokens/semantic/_colors.scss",
         "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/example-02/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
@@ -2111,9 +2270,7 @@
     "--primitive-color-gray-800": {
       "usages": [
         "scss/abstracts/tokens/semantic/_dark-mode.scss",
-        "scss/setup-builder.scss",
-        "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/setup-builder.scss"
       ]
     },
     "--primitive-color-gray-700": {
@@ -2121,7 +2278,6 @@
         "scss/abstracts/tokens/semantic/_dark-mode.scss",
         "scss/setup-builder.scss",
         "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/example-02/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
@@ -2132,42 +2288,22 @@
     },
     "--primitive-shadow-xs": {
       "usages": [
-        "scss/abstracts/tokens/semantic/_shadows.scss",
-        "scss/themes/example-02/_theme.scss",
-        "scss/themes/example-03/_theme.scss",
-        "scss/themes/example-04/_theme.scss",
-        "scss/themes/example-05/_theme.scss",
-        "scss/themes/example-06/_theme.scss"
+        "scss/abstracts/tokens/semantic/_shadows.scss"
       ]
     },
     "--primitive-shadow-sm": {
       "usages": [
-        "scss/abstracts/tokens/semantic/_shadows.scss",
-        "scss/themes/example-02/_theme.scss",
-        "scss/themes/example-03/_theme.scss",
-        "scss/themes/example-04/_theme.scss",
-        "scss/themes/example-05/_theme.scss",
-        "scss/themes/example-06/_theme.scss"
+        "scss/abstracts/tokens/semantic/_shadows.scss"
       ]
     },
     "--primitive-shadow-md": {
       "usages": [
-        "scss/abstracts/tokens/semantic/_shadows.scss",
-        "scss/themes/example-02/_theme.scss",
-        "scss/themes/example-03/_theme.scss",
-        "scss/themes/example-04/_theme.scss",
-        "scss/themes/example-05/_theme.scss",
-        "scss/themes/example-06/_theme.scss"
+        "scss/abstracts/tokens/semantic/_shadows.scss"
       ]
     },
     "--primitive-shadow-lg": {
       "usages": [
-        "scss/abstracts/tokens/semantic/_shadows.scss",
-        "scss/themes/example-02/_theme.scss",
-        "scss/themes/example-03/_theme.scss",
-        "scss/themes/example-04/_theme.scss",
-        "scss/themes/example-05/_theme.scss",
-        "scss/themes/example-06/_theme.scss"
+        "scss/abstracts/tokens/semantic/_shadows.scss"
       ]
     },
     "--primitive-shadow-xl": {
@@ -2239,15 +2375,13 @@
     "--primitive-font-family-space-grotesk-regular": {
       "usages": [
         "scss/abstracts/tokens/semantic/_typography.scss",
-        "scss/themes/example-02/_theme.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/themes/example-02/_theme.scss"
       ]
     },
     "--primitive-font-family-space-grotesk-bold": {
       "usages": [
         "scss/abstracts/tokens/semantic/_typography.scss",
-        "scss/themes/example-02/_theme.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/themes/example-02/_theme.scss"
       ]
     },
     "--primitive-font-size-xs": {
@@ -2266,6 +2400,13 @@
         "scss/abstracts/tokens/semantic/_typography.scss",
         "scss/base/helpers/_font-sizes.scss",
         "scss/base/helpers/_fonts.scss",
+        "scss/site/tokens/_syx-sketch.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
@@ -2275,6 +2416,12 @@
         "scss/abstracts/tokens/semantic/_typography.scss",
         "scss/base/helpers/_font-sizes.scss",
         "scss/base/helpers/_fonts.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
@@ -2289,6 +2436,12 @@
       "usages": [
         "scss/abstracts/tokens/semantic/_typography.scss",
         "scss/base/_elements.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
@@ -2296,6 +2449,10 @@
       "usages": [
         "scss/abstracts/tokens/semantic/_typography.scss",
         "scss/setup-builder.scss",
+        "scss/site/tokens/_example-03.scss",
+        "scss/site/tokens/_example-04.scss",
+        "scss/site/tokens/_example-05.scss",
+        "scss/themes/example-03/_theme.scss",
         "scss/themes/example-05/_theme.scss",
         "scss/utilities/_text.scss"
       ]
@@ -2305,7 +2462,15 @@
         "scss/abstracts/tokens/semantic/_typography.scss",
         "scss/base/_elements.scss",
         "scss/base/helpers/_fonts.scss",
+        "scss/site/tokens/_example-04.scss",
+        "scss/site/tokens/_example-05.scss",
+        "scss/site/tokens/_example-06.scss",
+        "scss/site/tokens/_syx-sketch.scss",
+        "scss/themes/example-01/_theme.scss",
         "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
+        "scss/themes/syx-sketch/_theme.scss",
         "scss/utilities/_text.scss"
       ]
     },
@@ -2313,7 +2478,11 @@
       "usages": [
         "scss/abstracts/tokens/semantic/_typography.scss",
         "scss/base/helpers/_fonts.scss",
-        "scss/site/tokens/_syx-sketch.scss",
+        "scss/site/tokens/_example-01.scss",
+        "scss/site/tokens/_example-02.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
         "scss/utilities/_text.scss"
       ]
     },
@@ -2325,6 +2494,7 @@
     "--primitive-letter-spacing-tight": {
       "usages": [
         "scss/abstracts/tokens/semantic/_typography.scss",
+        "scss/site/tokens/_syx-sketch.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
@@ -2476,17 +2646,20 @@
     },
     "--component-button-primary-filled-border": {
       "usages": [
-        "scss/atoms/_btn.scss"
+        "scss/atoms/_btn.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-button-primary-filled-bg": {
       "usages": [
-        "scss/atoms/_btn.scss"
+        "scss/atoms/_btn.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-button-primary-filled-color": {
       "usages": [
-        "scss/atoms/_btn.scss"
+        "scss/atoms/_btn.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-button-primary-color": {
@@ -2496,7 +2669,8 @@
     },
     "--component-button-secondary-border": {
       "usages": [
-        "scss/atoms/_btn.scss"
+        "scss/atoms/_btn.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-button-secondary-filled-border": {
@@ -2516,7 +2690,8 @@
     },
     "--component-button-secondary-color": {
       "usages": [
-        "scss/atoms/_btn.scss"
+        "scss/atoms/_btn.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-button-tertiary-border": {
@@ -2651,32 +2826,38 @@
     },
     "--component-button-primary-filled-bg-hover": {
       "usages": [
-        "scss/atoms/_btn.scss"
+        "scss/atoms/_btn.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-button-primary-filled-border-hover": {
       "usages": [
-        "scss/atoms/_btn.scss"
+        "scss/atoms/_btn.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-button-primary-filled-color-hover": {
       "usages": [
-        "scss/atoms/_btn.scss"
+        "scss/atoms/_btn.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-button-secondary-border-hover": {
       "usages": [
-        "scss/atoms/_btn.scss"
+        "scss/atoms/_btn.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-button-secondary-bg-hover": {
       "usages": [
-        "scss/atoms/_btn.scss"
+        "scss/atoms/_btn.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-button-secondary-color-hover": {
       "usages": [
-        "scss/atoms/_btn.scss"
+        "scss/atoms/_btn.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-button-secondary-filled-bg-hover": {
@@ -2965,7 +3146,8 @@
         "scss/site/_ranking.scss",
         "scss/site/_score.scss",
         "scss/site/_token-chart.scss",
-        "scss/site/tokens/_defaults.scss"
+        "scss/site/tokens/_defaults.scss",
+        "scss/themes/example-06/_theme.scss"
       ]
     },
     "--component-code-font-size": {
@@ -2981,7 +3163,8 @@
     "--component-code-border-radius": {
       "usages": [
         "scss/atoms/_code.scss",
-        "scss/base/_elements.scss"
+        "scss/base/_elements.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-code-border-width": {
@@ -3001,6 +3184,9 @@
         "scss/site/_home-cta.scss",
         "scss/site/_home-hero.scss",
         "scss/site/_home-layers.scss",
+        "scss/site/tokens/_defaults.scss",
+        "scss/site/tokens/_example-03.scss",
+        "scss/site/tokens/_example-04.scss",
         "scss/utilities/_accessibility.scss"
       ]
     },
@@ -3048,7 +3234,8 @@
     },
     "--component-code-inline-border-color": {
       "usages": [
-        "scss/atoms/_code.scss"
+        "scss/atoms/_code.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-feature-icon-size": {
@@ -3554,6 +3741,7 @@
     "--semantic-color-ink-light": {
       "usages": [
         "scss/atoms/_icon.scss",
+        "scss/themes/example-01/_theme.scss",
         "scss/themes/example-02/_theme.scss",
         "scss/themes/example-03/_theme.scss",
         "scss/themes/example-04/_theme.scss",
@@ -3571,8 +3759,7 @@
         "scss/themes/example-03/_theme.scss",
         "scss/themes/example-04/_theme.scss",
         "scss/themes/example-05/_theme.scss",
-        "scss/themes/example-06/_theme.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/themes/example-06/_theme.scss"
       ]
     },
     "--component-label-border-radius": {
@@ -3797,7 +3984,22 @@
         "scss/atoms/_pill.scss"
       ]
     },
+    "--component-pill-padding-block": {
+      "usages": [
+        "scss/atoms/_pill.scss"
+      ]
+    },
+    "--component-pill-padding-inline": {
+      "usages": [
+        "scss/atoms/_pill.scss"
+      ]
+    },
     "--component-pill-border-radius": {
+      "usages": [
+        "scss/atoms/_pill.scss"
+      ]
+    },
+    "--component-pill-font-weight": {
       "usages": [
         "scss/atoms/_pill.scss"
       ]
@@ -3816,6 +4018,20 @@
         "scss/utilities/_text.scss"
       ]
     },
+    "--semantic-text-transform-overline": {
+      "usages": [
+        "scss/atoms/_pill.scss",
+        "scss/atoms/_stat-counter.scss",
+        "scss/molecules/_code-snippet.scss",
+        "scss/organisms/_site-header.scss",
+        "scss/site/_evidence.scss",
+        "scss/site/_home-cta.scss",
+        "scss/site/_home-hero.scss",
+        "scss/site/_home-layers.scss",
+        "scss/site/_home-tokens.scss",
+        "scss/utilities/_text.scss"
+      ]
+    },
     "--component-pill-line-height": {
       "usages": [
         "scss/atoms/_pill.scss"
@@ -3823,22 +4039,26 @@
     },
     "--component-pill-neutral-bg": {
       "usages": [
-        "scss/atoms/_pill.scss"
+        "scss/atoms/_pill.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-pill-neutral-color": {
       "usages": [
-        "scss/atoms/_pill.scss"
+        "scss/atoms/_pill.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-pill-primary-bg": {
       "usages": [
-        "scss/atoms/_pill.scss"
+        "scss/atoms/_pill.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-pill-primary-color": {
       "usages": [
-        "scss/atoms/_pill.scss"
+        "scss/atoms/_pill.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-pill-border-width": {
@@ -3853,7 +4073,8 @@
     },
     "--component-pill-primary-border-color": {
       "usages": [
-        "scss/atoms/_pill.scss"
+        "scss/atoms/_pill.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-pill-secondary-bg": {
@@ -3918,7 +4139,8 @@
     },
     "--component-pill-neutral-border-color": {
       "usages": [
-        "scss/atoms/_pill.scss"
+        "scss/atoms/_pill.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-pill-subtle-bg": {
@@ -4132,11 +4354,45 @@
         "scss/atoms/_spinner.scss"
       ]
     },
+    "--component-stat-direction": {
+      "usages": [
+        "scss/atoms/_stat-counter.scss"
+      ]
+    },
+    "--component-stat-align": {
+      "usages": [
+        "scss/atoms/_stat-counter.scss"
+      ]
+    },
+    "--component-stat-padding": {
+      "usages": [
+        "scss/atoms/_stat-counter.scss"
+      ]
+    },
+    "--component-stat-border-color": {
+      "usages": [
+        "scss/atoms/_stat-counter.scss"
+      ]
+    },
+    "--component-stat-border-width": {
+      "usages": [
+        "scss/atoms/_stat-counter.scss"
+      ]
+    },
+    "--component-stat-text-align": {
+      "usages": [
+        "scss/atoms/_stat-counter.scss"
+      ]
+    },
+    "--component-stat-number-font-size": {
+      "usages": [
+        "scss/atoms/_stat-counter.scss"
+      ]
+    },
     "--semantic-font-weight-black": {
       "usages": [
         "scss/atoms/_stat-counter.scss",
         "scss/organisms/_site-header.scss",
-        "scss/site/_home-cta.scss",
         "scss/site/_home-layers.scss",
         "scss/site/tokens/_defaults.scss"
       ]
@@ -4476,12 +4732,14 @@
     "--component-code-inline-bg": {
       "usages": [
         "scss/base/_elements.scss",
+        "scss/site/tokens/_defaults.scss",
         "scss/utilities/_text.scss"
       ]
     },
     "--component-code-inline-color": {
       "usages": [
         "scss/base/_elements.scss",
+        "scss/site/tokens/_defaults.scss",
         "scss/utilities/_text.scss"
       ]
     },
@@ -4531,6 +4789,11 @@
       ]
     },
     "--reset-html-font": {
+      "usages": [
+        "scss/base/_reset.scss"
+      ]
+    },
+    "--reset-font-synthesis": {
       "usages": [
         "scss/base/_reset.scss"
       ]
@@ -4784,6 +5047,12 @@
     "--layout-max-width": {
       "usages": [
         "scss/layout/grids/_grid.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
@@ -5232,7 +5501,33 @@
         "scss/molecules/_feature-card.scss"
       ]
     },
+    "--component-feature-card-row-span-wide": {
+      "usages": [
+        "scss/molecules/_feature-card.scss"
+      ]
+    },
+    "--component-feature-card-columns-wide": {
+      "usages": [
+        "scss/molecules/_feature-card.scss"
+      ]
+    },
+    "--component-feature-card-padding": {
+      "usages": [
+        "scss/molecules/_feature-card.scss"
+      ]
+    },
+    "--component-feature-card-bg-image": {
+      "usages": [
+        "scss/molecules/_feature-card.scss"
+      ]
+    },
     "--component-feature-card-bg": {
+      "usages": [
+        "scss/molecules/_feature-card.scss",
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-feature-card-border-style": {
       "usages": [
         "scss/molecules/_feature-card.scss"
       ]
@@ -5242,14 +5537,10 @@
         "scss/molecules/_feature-card.scss"
       ]
     },
-    "--component-feature-card-border-style": {
-      "usages": [
-        "scss/molecules/_feature-card.scss"
-      ]
-    },
     "--component-feature-card-border-color": {
       "usages": [
-        "scss/molecules/_feature-card.scss"
+        "scss/molecules/_feature-card.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-feature-card-border-radius": {
@@ -5275,6 +5566,29 @@
     "--component-feature-card-hover-lift": {
       "usages": [
         "scss/molecules/_feature-card.scss"
+      ]
+    },
+    "--component-feature-card-title-font-size": {
+      "usages": [
+        "scss/molecules/_feature-card.scss",
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-feature-card-title-transform": {
+      "usages": [
+        "scss/molecules/_feature-card.scss"
+      ]
+    },
+    "--component-feature-card-title-color": {
+      "usages": [
+        "scss/molecules/_feature-card.scss",
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-feature-card-body-color": {
+      "usages": [
+        "scss/molecules/_feature-card.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-form-group-gap": {
@@ -5819,6 +6133,26 @@
         "scss/site/_home-tokens.scss"
       ]
     },
+    "--component-site-header-border-width": {
+      "usages": [
+        "scss/organisms/_site-header.scss"
+      ]
+    },
+    "--component-site-header-border-color": {
+      "usages": [
+        "scss/organisms/_site-header.scss"
+      ]
+    },
+    "--component-site-header-nav-tracking": {
+      "usages": [
+        "scss/organisms/_site-header.scss"
+      ]
+    },
+    "--component-site-header-nav-transform": {
+      "usages": [
+        "scss/organisms/_site-header.scss"
+      ]
+    },
     "--component-header-control-height": {
       "usages": [
         "scss/organisms/_site-header.scss"
@@ -5939,7 +6273,151 @@
       "usages": [
         "scss/setup-builder.scss",
         "scss/site/tokens/_defaults.scss",
-        "scss/site/tokens/_syx-sketch.scss"
+        "scss/site/tokens/_syx-sketch.scss",
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/syx-sketch/_theme.scss"
+      ]
+    },
+    "--component-brand-surface-text-primary": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-text-secondary": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-primary-text": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-focus-ring-color": {
+      "usages": [
+        "scss/site/_brand-surface.scss",
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-brand-surface-shadow-focus": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-section-divider-color": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-button-primary-filled-bg": {
+      "usages": [
+        "scss/site/_brand-surface.scss",
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-brand-surface-button-primary-filled-border": {
+      "usages": [
+        "scss/site/_brand-surface.scss",
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-brand-surface-button-primary-filled-color": {
+      "usages": [
+        "scss/site/_brand-surface.scss",
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-brand-surface-button-primary-filled-bg-hover": {
+      "usages": [
+        "scss/site/_brand-surface.scss",
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-brand-surface-button-primary-filled-border-hover": {
+      "usages": [
+        "scss/site/_brand-surface.scss",
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-brand-surface-button-primary-filled-color-hover": {
+      "usages": [
+        "scss/site/_brand-surface.scss",
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-brand-surface-button-secondary-color": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-button-secondary-border": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-button-secondary-color-hover": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-button-secondary-border-hover": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-button-secondary-bg-hover": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-button-shadow-focus": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-pill-primary-bg": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-pill-primary-color": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-pill-primary-border-color": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-pill-neutral-bg": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-pill-neutral-color": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-pill-neutral-border-color": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-code-inline-bg": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-code-inline-color": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
+      ]
+    },
+    "--component-brand-surface-code-inline-border-color": {
+      "usages": [
+        "scss/site/_brand-surface.scss"
       ]
     },
     "--component-evidence-padding": {
@@ -5983,6 +6461,41 @@
         "scss/site/_score.scss"
       ]
     },
+    "--component-cta-button-bg": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-button-color": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-button-border": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-button-bg-hover": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-button-color-hover": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-button-border-hover": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-focus-ring-color": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
     "--component-cta-border-block-width": {
       "usages": [
         "scss/site/_home-cta.scss"
@@ -6006,7 +6519,39 @@
         "scss/site/_home-hero.scss",
         "scss/site/_home-layers.scss",
         "scss/site/_home-themes.scss",
-        "scss/site/_home-tokens.scss"
+        "scss/site/_home-tokens.scss",
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-cta-text-align": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-margin": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-radius": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-display-wide": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-columns-wide": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-hero-column-gap-wide": {
+      "usages": [
+        "scss/site/_home-cta.scss",
+        "scss/site/_home-hero.scss"
       ]
     },
     "--component-cta-bg": {
@@ -6049,12 +6594,72 @@
         "scss/site/_home-cta.scss"
       ]
     },
+    "--component-cta-headline-leading": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-headline-weight": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
     "--component-cta-color": {
       "usages": [
         "scss/site/_home-cta.scss"
       ]
     },
+    "--component-cta-headline-tracking": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-section-title-transform": {
+      "usages": [
+        "scss/site/_home-cta.scss",
+        "scss/site/_home-features.scss",
+        "scss/site/_home-hero.scss",
+        "scss/site/_home-layers.scss",
+        "scss/site/_home-themes.scss",
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-section-title-wrap": {
+      "usages": [
+        "scss/site/_home-cta.scss",
+        "scss/site/_home-features.scss",
+        "scss/site/_home-hero.scss",
+        "scss/site/_home-layers.scss",
+        "scss/site/_home-themes.scss",
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-cta-content-inline": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-headline-max-width": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
     "--component-cta-sub-color": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-justify": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-aside-column-wide": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-actions-row-wide": {
       "usages": [
         "scss/site/_home-cta.scss"
       ]
@@ -6082,6 +6687,16 @@
     "--component-cta-code-color": {
       "usages": [
         "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-cta-code-row-wide": {
+      "usages": [
+        "scss/site/_home-cta.scss"
+      ]
+    },
+    "--component-section-bg": {
+      "usages": [
+        "scss/site/_home-features.scss"
       ]
     },
     "--component-section-bg-image": {
@@ -6190,31 +6805,91 @@
         "scss/site/_home-layers.scss",
         "scss/site/_home-themes.scss",
         "scss/site/_home-tokens.scss",
+        "scss/site/tokens/_defaults.scss",
+        "scss/site/tokens/_example-01.scss",
+        "scss/site/tokens/_example-03.scss",
+        "scss/site/tokens/_example-06.scss",
         "scss/site/tokens/_syx-sketch.scss"
+      ]
+    },
+    "--component-section-header-display-wide": {
+      "usages": [
+        "scss/site/_home-features.scss",
+        "scss/site/_home-themes.scss",
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-section-header-columns-wide": {
+      "usages": [
+        "scss/site/_home-features.scss",
+        "scss/site/_home-themes.scss",
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-section-header-gap-wide": {
+      "usages": [
+        "scss/site/_home-features.scss",
+        "scss/site/_home-themes.scss",
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-section-overline-column-wide": {
+      "usages": [
+        "scss/site/_home-features.scss",
+        "scss/site/_home-themes.scss",
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-section-overline-row-wide": {
+      "usages": [
+        "scss/site/_home-features.scss",
+        "scss/site/_home-themes.scss",
+        "scss/site/_home-tokens.scss"
       ]
     },
     "--component-section-title-font-size": {
       "usages": [
         "scss/site/_home-features.scss",
-        "scss/site/_home-themes.scss"
+        "scss/site/_home-themes.scss",
+        "scss/site/tokens/_example-01.scss",
+        "scss/site/tokens/_example-02.scss",
+        "scss/site/tokens/_example-03.scss",
+        "scss/site/tokens/_example-04.scss",
+        "scss/site/tokens/_example-05.scss",
+        "scss/site/tokens/_example-06.scss",
+        "scss/site/tokens/_syx-sketch.scss"
       ]
     },
     "--component-section-title-leading": {
       "usages": [
         "scss/site/_home-features.scss",
-        "scss/site/_home-themes.scss"
+        "scss/site/_home-themes.scss",
+        "scss/site/tokens/_example-01.scss",
+        "scss/site/tokens/_example-02.scss",
+        "scss/site/tokens/_example-03.scss",
+        "scss/site/tokens/_example-04.scss",
+        "scss/site/tokens/_example-05.scss",
+        "scss/site/tokens/_example-06.scss"
       ]
     },
     "--component-section-title-weight": {
       "usages": [
         "scss/site/_home-features.scss",
-        "scss/site/_home-themes.scss"
+        "scss/site/_home-themes.scss",
+        "scss/site/tokens/_example-01.scss",
+        "scss/site/tokens/_example-02.scss",
+        "scss/site/tokens/_example-03.scss",
+        "scss/site/tokens/_example-04.scss",
+        "scss/site/tokens/_example-05.scss",
+        "scss/site/tokens/_example-06.scss",
+        "scss/site/tokens/_syx-sketch.scss"
       ]
     },
     "--component-section-title-tracking": {
       "usages": [
         "scss/site/_home-features.scss",
-        "scss/site/_home-themes.scss"
+        "scss/site/_home-themes.scss",
+        "scss/site/tokens/_syx-sketch.scss"
       ]
     },
     "--component-section-header-margin-inline": {
@@ -6230,22 +6905,101 @@
         "scss/site/_home-themes.scss"
       ]
     },
-    "--component-grid-gutter": {
+    "--component-section-title-column-wide": {
       "usages": [
         "scss/site/_home-features.scss",
-        "scss/site/_home-themes.scss"
+        "scss/site/_home-themes.scss",
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-section-sub-column-wide": {
+      "usages": [
+        "scss/site/_home-features.scss",
+        "scss/site/_home-themes.scss",
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-section-sub-align-wide": {
+      "usages": [
+        "scss/site/_home-features.scss",
+        "scss/site/_home-themes.scss",
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-feature-grid-columns": {
+      "usages": [
+        "scss/site/_home-features.scss",
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-feature-grid-columns-wide": {
+      "usages": [
+        "scss/site/_home-features.scss"
+      ]
+    },
+    "--component-feature-grid-lead-column-wide": {
+      "usages": [
+        "scss/site/_home-features.scss",
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-feature-grid-lead-odd-column-wide": {
+      "usages": [
+        "scss/site/_home-features.scss"
+      ]
+    },
+    "--component-feature-grid-close-column-wide": {
+      "usages": [
+        "scss/site/_home-features.scss"
+      ]
+    },
+    "--component-feature-grid-gap": {
+      "usages": [
+        "scss/site/_home-features.scss"
+      ]
+    },
+    "--component-feature-grid-lead-bg": {
+      "usages": [
+        "scss/site/_home-features.scss"
+      ]
+    },
+    "--component-feature-grid-lead-border-color": {
+      "usages": [
+        "scss/site/_home-features.scss"
+      ]
+    },
+    "--component-feature-grid-lead-title-color": {
+      "usages": [
+        "scss/site/_home-features.scss"
+      ]
+    },
+    "--component-feature-grid-lead-body-color": {
+      "usages": [
+        "scss/site/_home-features.scss"
+      ]
+    },
+    "--component-feature-grid-lead-title-font-size": {
+      "usages": [
+        "scss/site/_home-features.scss"
+      ]
+    },
+    "--component-feature-card-padding-narrow": {
+      "usages": [
+        "scss/site/_home-features.scss"
       ]
     },
     "--component-section-divider-width": {
       "usages": [
         "scss/site/_home-features.scss",
-        "scss/site/_home-footer.scss"
+        "scss/site/_home-footer.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-section-divider-color": {
       "usages": [
         "scss/site/_home-features.scss",
-        "scss/site/_home-footer.scss"
+        "scss/site/_home-footer.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-table-scroll-mask": {
@@ -6273,12 +7027,52 @@
         "scss/site/_home-footer.scss"
       ]
     },
+    "--component-footer-direction-wide": {
+      "usages": [
+        "scss/site/_home-footer.scss"
+      ]
+    },
+    "--component-footer-align-wide": {
+      "usages": [
+        "scss/site/_home-footer.scss"
+      ]
+    },
+    "--component-footer-credit-align": {
+      "usages": [
+        "scss/site/_home-footer.scss"
+      ]
+    },
+    "--component-footer-credit-border-width": {
+      "usages": [
+        "scss/site/_home-footer.scss"
+      ]
+    },
     "--component-hero-padding-block-start": {
       "usages": [
         "scss/site/_home-hero.scss"
       ]
     },
+    "--component-hero-padding-block-end": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
     "--component-hero-text-align": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
+    "--component-hero-bg": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
+    "--component-hero-margin": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
+    "--component-hero-radius": {
       "usages": [
         "scss/site/_home-hero.scss"
       ]
@@ -6310,7 +7104,8 @@
     },
     "--component-hero-backdrop": {
       "usages": [
-        "scss/site/_home-hero.scss"
+        "scss/site/_home-hero.scss",
+        "scss/site/tokens/_syx-sketch.scss"
       ]
     },
     "--component-hero-columns": {
@@ -6330,11 +7125,6 @@
         "scss/site/_home-hero.scss"
       ]
     },
-    "--component-hero-column-gap-wide": {
-      "usages": [
-        "scss/site/_home-hero.scss"
-      ]
-    },
     "--component-hero-figure-display": {
       "usages": [
         "scss/site/_home-hero.scss"
@@ -6342,7 +7132,8 @@
     },
     "--component-hero-figure-display-wide": {
       "usages": [
-        "scss/site/_home-hero.scss"
+        "scss/site/_home-hero.scss",
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--component-hero-figure-row-span": {
@@ -6361,6 +7152,11 @@
       ]
     },
     "--component-hero-figure-size": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
+    "--component-hero-figure-position": {
       "usages": [
         "scss/site/_home-hero.scss"
       ]
@@ -6405,7 +7201,17 @@
         "scss/site/_home-hero.scss"
       ]
     },
+    "--component-hero-headline-gap": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
     "--component-hero-headline-max-width": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
+    "--component-hero-headline-column-wide": {
       "usages": [
         "scss/site/_home-hero.scss"
       ]
@@ -6455,7 +7261,27 @@
         "scss/site/_home-hero.scss"
       ]
     },
+    "--component-hero-sub-column-wide": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
+    "--component-hero-sub-row-wide": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
     "--component-hero-justify": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
+    "--component-hero-stats-display": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
+    "--component-hero-stats-columns": {
       "usages": [
         "scss/site/_home-hero.scss"
       ]
@@ -6470,12 +7296,52 @@
         "scss/site/_home-hero.scss"
       ]
     },
+    "--component-hero-stats-display-wide": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
+    "--component-hero-stats-columns-wide": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
+    "--component-hero-stats-column-wide": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
+    "--component-hero-stats-row-wide": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
+    "--component-hero-stats-align-wide": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
     "--component-hero-scroll-hint-align": {
       "usages": [
         "scss/site/_home-hero.scss"
       ]
     },
+    "--component-hero-scroll-hint-opacity": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
+    "--component-hero-figure-live-display-wide": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
     "--component-hero-stack-max-width": {
+      "usages": [
+        "scss/site/_home-hero.scss"
+      ]
+    },
+    "--component-hero-stack-display-wide": {
       "usages": [
         "scss/site/_home-hero.scss"
       ]
@@ -6565,7 +7431,32 @@
         "scss/site/_home-hero.scss"
       ]
     },
+    "--component-layer-columns-wide": {
+      "usages": [
+        "scss/site/_home-layers.scss"
+      ]
+    },
+    "--component-layer-title-font-size": {
+      "usages": [
+        "scss/site/_home-layers.scss"
+      ]
+    },
+    "--component-layer-title-leading": {
+      "usages": [
+        "scss/site/_home-layers.scss"
+      ]
+    },
+    "--component-layer-title-tracking": {
+      "usages": [
+        "scss/site/_home-layers.scss"
+      ]
+    },
     "--component-layer-item-gap": {
+      "usages": [
+        "scss/site/_home-layers.scss"
+      ]
+    },
+    "--component-layer-visual-order-wide": {
       "usages": [
         "scss/site/_home-layers.scss"
       ]
@@ -6586,6 +7477,17 @@
       ]
     },
     "--component-layer-item-bg": {
+      "usages": [
+        "scss/site/_home-layers.scss"
+      ]
+    },
+    "--_layer-step": {
+      "usages": [
+        "scss/site/_home-layers.scss",
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-layer-item-indent": {
       "usages": [
         "scss/site/_home-layers.scss"
       ]
@@ -6675,12 +7577,60 @@
         "scss/site/_home-layers.scss"
       ]
     },
-    "--component-theme-grid-min": {
+    "--component-section-alt-bg": {
+      "usages": [
+        "scss/site/_home-themes.scss",
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-theme-grid-columns": {
+      "usages": [
+        "scss/site/_home-themes.scss",
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-theme-grid-columns-wide": {
       "usages": [
         "scss/site/_home-themes.scss"
       ]
     },
+    "--component-theme-grid-lead-column-wide": {
+      "usages": [
+        "scss/site/_home-themes.scss"
+      ]
+    },
+    "--component-grid-gutter": {
+      "usages": [
+        "scss/site/_home-themes.scss",
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
     "--component-section-justify": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-title-font-size": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-title-leading": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-title-weight": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-title-tracking": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-diagram-direction-wide": {
       "usages": [
         "scss/site/_home-tokens.scss"
       ]
@@ -6696,6 +7646,11 @@
       ]
     },
     "--component-token-layer-border-color": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-layer-padding": {
       "usages": [
         "scss/site/_home-tokens.scss"
       ]
@@ -6716,6 +7671,26 @@
       ]
     },
     "--component-token-layer-badge-width": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-layer-indent": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-layer-display-wide": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-layer-flex-wide": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-layer-stripe-bottom": {
       "usages": [
         "scss/site/_home-tokens.scss"
       ]
@@ -6833,10 +7808,25 @@
         "scss/site/_home-tokens.scss"
       ]
     },
+    "--component-token-label-weight-strong": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
     "--component-token-step-color": {
       "usages": [
         "scss/site/_home-tokens.scss",
         "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-token-step-margin-wide": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-badge-padding-narrow": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
       ]
     },
     "--component-token-badge-radius": {
@@ -6845,6 +7835,61 @@
       ]
     },
     "--component-token-badge-border-width": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-label-weight": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-badge-align": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-badge-items": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-badge-padding": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-layer-title-font-size": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-layer-title-weight": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-code-padding": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-code-radius": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-code-gap": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-connector-align": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-connector-padding": {
       "usages": [
         "scss/site/_home-tokens.scss"
       ]
@@ -6859,7 +7904,32 @@
         "scss/site/_home-tokens.scss"
       ]
     },
+    "--component-token-connector-line-display-wide": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
     "--component-token-connector-arrow-color": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-connector-arrow-transform-wide": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-label-weight-soft": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-connector-label-opacity": {
+      "usages": [
+        "scss/site/_home-tokens.scss"
+      ]
+    },
+    "--component-token-rule-margin": {
       "usages": [
         "scss/site/_home-tokens.scss"
       ]
@@ -6922,7 +7992,9 @@
     },
     "--semantic-font-weight-regular": {
       "usages": [
-        "scss/site/_ranking.scss"
+        "scss/site/_ranking.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/syx-sketch/_theme.scss"
       ]
     },
     "--component-ranking-max-offset": {
@@ -6977,9 +8049,7 @@
     },
     "--semantic-shadow-hard-sm": {
       "usages": [
-        "scss/site/_score.scss",
-        "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/site/_score.scss"
       ]
     },
     "--component-theme-card-border-width": {
@@ -7327,11 +8397,19 @@
         "scss/utilities/_spacing.scss"
       ]
     },
+    "--component-theme-grid-min": {
+      "usages": [
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
+    "--component-button-shadow-focus": {
+      "usages": [
+        "scss/site/tokens/_defaults.scss"
+      ]
+    },
     "--semantic-bg-grid": {
       "usages": [
-        "scss/site/tokens/_defaults.scss",
-        "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/site/tokens/_defaults.scss"
       ]
     },
     "--primitive-color-green-600": {
@@ -7352,8 +8430,7 @@
     "--primitive-color-blue-600": {
       "usages": [
         "scss/site/tokens/_defaults.scss",
-        "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/site/tokens/_syx-sketch.scss"
       ]
     },
     "--primitive-color-yellow-400": {
@@ -7393,25 +8470,7 @@
         "scss/site/tokens/_defaults.scss"
       ]
     },
-    "--primitive-color-blue-700": {
-      "usages": [
-        "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/syx-sketch/_theme.scss"
-      ]
-    },
-    "--primitive-color-green-400": {
-      "usages": [
-        "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/syx-sketch/_theme.scss"
-      ]
-    },
     "--primitive-color-blue-50": {
-      "usages": [
-        "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/syx-sketch/_theme.scss"
-      ]
-    },
-    "--primitive-color-green-700": {
       "usages": [
         "scss/site/tokens/_syx-sketch.scss",
         "scss/themes/syx-sketch/_theme.scss"
@@ -7423,7 +8482,7 @@
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
-    "--primitive-color-blue-800": {
+    "--primitive-color-blue-700": {
       "usages": [
         "scss/site/tokens/_syx-sketch.scss",
         "scss/themes/syx-sketch/_theme.scss"
@@ -7434,34 +8493,17 @@
         "scss/site/tokens/_syx-sketch.scss"
       ]
     },
-    "--primitive-color-green-50": {
+    "--primitive-color-blue-800": {
       "usages": [
         "scss/site/tokens/_syx-sketch.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
-    "--primitive-color-green-200": {
+    "--primitive-letter-spacing-display": {
       "usages": [
         "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/syx-sketch/_theme.scss"
-      ]
-    },
-    "--primitive-color-green-300": {
-      "usages": [
-        "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/syx-sketch/_theme.scss"
-      ]
-    },
-    "--primitive-color-green-800": {
-      "usages": [
-        "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/syx-sketch/_theme.scss"
-      ]
-    },
-    "--semantic-shadow-hard": {
-      "usages": [
-        "scss/site/tokens/_syx-sketch.scss",
-        "scss/themes/syx-sketch/_theme.scss"
+        "scss/themes/syx-sketch/_theme.scss",
+        "scss/utilities/_text.scss"
       ]
     },
     "--primitive-color-brand-700": {
@@ -7492,6 +8534,29 @@
     "--primitive-color-brand-300": {
       "usages": [
         "scss/themes/_template/_theme.scss"
+      ]
+    },
+    "--primitive-color-disabled": {
+      "usages": [
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-04/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
+        "scss/themes/syx-sketch/_theme.scss"
+      ]
+    },
+    "--primitive-color-cyan-500": {
+      "usages": [
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-06/_theme.scss"
+      ]
+    },
+    "--primitive-color-orange-500": {
+      "usages": [
+        "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-03/_theme.scss"
       ]
     },
     "--primitive-icon-arrow-default": {
@@ -7582,29 +8647,6 @@
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
-    "--primitive-color-cyan-500": {
-      "usages": [
-        "scss/themes/example-01/_theme.scss",
-        "scss/themes/example-06/_theme.scss"
-      ]
-    },
-    "--primitive-color-orange-500": {
-      "usages": [
-        "scss/themes/example-01/_theme.scss",
-        "scss/themes/example-03/_theme.scss"
-      ]
-    },
-    "--primitive-color-disabled": {
-      "usages": [
-        "scss/themes/example-01/_theme.scss",
-        "scss/themes/example-02/_theme.scss",
-        "scss/themes/example-03/_theme.scss",
-        "scss/themes/example-04/_theme.scss",
-        "scss/themes/example-05/_theme.scss",
-        "scss/themes/example-06/_theme.scss",
-        "scss/themes/syx-sketch/_theme.scss"
-      ]
-    },
     "--primitive-font-family-syne-bold": {
       "usages": [
         "scss/themes/example-01/_theme.scss",
@@ -7619,6 +8661,10 @@
     "--primitive-font-family-mono": {
       "usages": [
         "scss/themes/example-01/_theme.scss",
+        "scss/themes/example-02/_theme.scss",
+        "scss/themes/example-03/_theme.scss",
+        "scss/themes/example-05/_theme.scss",
+        "scss/themes/example-06/_theme.scss",
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
@@ -7627,17 +8673,27 @@
         "scss/themes/example-02/_theme.scss"
       ]
     },
-    "--primitive-color-pink-50": {
+    "--primitive-color-cream-50": {
       "usages": [
-        "scss/themes/example-02/_theme.scss"
+        "scss/themes/example-03/_theme.scss"
       ]
     },
-    "--primitive-color-coral-500": {
+    "--primitive-color-cream-100": {
+      "usages": [
+        "scss/themes/example-03/_theme.scss"
+      ]
+    },
+    "--primitive-color-brown-900": {
       "usages": [
         "scss/themes/example-03/_theme.scss"
       ]
     },
     "--primitive-color-brown-700": {
+      "usages": [
+        "scss/themes/example-03/_theme.scss"
+      ]
+    },
+    "--primitive-color-coral-500": {
       "usages": [
         "scss/themes/example-03/_theme.scss"
       ]
@@ -7657,47 +8713,32 @@
         "scss/themes/example-03/_theme.scss"
       ]
     },
+    "--primitive-font-family-grotesk": {
+      "usages": [
+        "scss/themes/example-03/_theme.scss"
+      ]
+    },
     "--primitive-font-family-playfair-regular": {
       "usages": [
         "scss/themes/example-03/_theme.scss"
       ]
     },
-    "--primitive-font-family-playfair-bold": {
+    "--primitive-color-sage-50": {
       "usages": [
-        "scss/themes/example-03/_theme.scss"
+        "scss/themes/example-04/_theme.scss"
       ]
     },
-    "--primitive-color-coral-50": {
+    "--primitive-color-sage-100": {
       "usages": [
-        "scss/themes/example-03/_theme.scss"
+        "scss/themes/example-04/_theme.scss"
       ]
     },
-    "--primitive-color-cream-50": {
+    "--primitive-color-moss-950": {
       "usages": [
-        "scss/themes/example-03/_theme.scss"
-      ]
-    },
-    "--primitive-color-cream-100": {
-      "usages": [
-        "scss/themes/example-03/_theme.scss"
-      ]
-    },
-    "--primitive-color-brown-900": {
-      "usages": [
-        "scss/themes/example-03/_theme.scss"
+        "scss/themes/example-04/_theme.scss"
       ]
     },
     "--primitive-color-forest-500": {
-      "usages": [
-        "scss/themes/example-04/_theme.scss"
-      ]
-    },
-    "--primitive-color-earth-500": {
-      "usages": [
-        "scss/themes/example-04/_theme.scss"
-      ]
-    },
-    "--primitive-color-moss-900": {
       "usages": [
         "scss/themes/example-04/_theme.scss"
       ]
@@ -7707,7 +8748,17 @@
         "scss/themes/example-04/_theme.scss"
       ]
     },
+    "--primitive-color-earth-500": {
+      "usages": [
+        "scss/themes/example-04/_theme.scss"
+      ]
+    },
     "--primitive-color-earth-600": {
+      "usages": [
+        "scss/themes/example-04/_theme.scss"
+      ]
+    },
+    "--primitive-color-moss-900": {
       "usages": [
         "scss/themes/example-04/_theme.scss"
       ]
@@ -7727,52 +8778,17 @@
         "scss/themes/example-04/_theme.scss"
       ]
     },
-    "--primitive-color-forest-50": {
+    "--primitive-color-dark-950": {
       "usages": [
-        "scss/themes/example-04/_theme.scss"
+        "scss/themes/example-05/_theme.scss"
       ]
     },
-    "--primitive-color-sage-50": {
+    "--primitive-color-dark-900": {
       "usages": [
-        "scss/themes/example-04/_theme.scss"
-      ]
-    },
-    "--primitive-color-sage-100": {
-      "usages": [
-        "scss/themes/example-04/_theme.scss"
-      ]
-    },
-    "--primitive-color-moss-950": {
-      "usages": [
-        "scss/themes/example-04/_theme.scss"
+        "scss/themes/example-05/_theme.scss"
       ]
     },
     "--primitive-color-gold-500": {
-      "usages": [
-        "scss/themes/example-05/_theme.scss"
-      ]
-    },
-    "--primitive-color-midnight-500": {
-      "usages": [
-        "scss/themes/example-05/_theme.scss"
-      ]
-    },
-    "--primitive-color-silver-300": {
-      "usages": [
-        "scss/themes/example-05/_theme.scss"
-      ]
-    },
-    "--primitive-color-gold-600": {
-      "usages": [
-        "scss/themes/example-05/_theme.scss"
-      ]
-    },
-    "--primitive-color-midnight-600": {
-      "usages": [
-        "scss/themes/example-05/_theme.scss"
-      ]
-    },
-    "--primitive-filter-gold": {
       "usages": [
         "scss/themes/example-05/_theme.scss"
       ]
@@ -7782,17 +8798,17 @@
         "scss/themes/example-05/_theme.scss"
       ]
     },
-    "--primitive-color-silver-100": {
+    "--primitive-color-midnight-500": {
       "usages": [
         "scss/themes/example-05/_theme.scss"
       ]
     },
-    "--primitive-color-dark-950": {
+    "--primitive-color-midnight-600": {
       "usages": [
         "scss/themes/example-05/_theme.scss"
       ]
     },
-    "--primitive-color-dark-900": {
+    "--primitive-color-gold-600": {
       "usages": [
         "scss/themes/example-05/_theme.scss"
       ]
@@ -7807,12 +8823,37 @@
         "scss/themes/example-05/_theme.scss"
       ]
     },
-    "--primitive-color-dark-400": {
+    "--primitive-color-silver-100": {
+      "usages": [
+        "scss/themes/example-05/_theme.scss"
+      ]
+    },
+    "--primitive-color-silver-200": {
+      "usages": [
+        "scss/themes/example-05/_theme.scss"
+      ]
+    },
+    "--primitive-color-silver-300": {
       "usages": [
         "scss/themes/example-05/_theme.scss"
       ]
     },
     "--primitive-color-dark-500": {
+      "usages": [
+        "scss/themes/example-05/_theme.scss"
+      ]
+    },
+    "--primitive-color-dark-600": {
+      "usages": [
+        "scss/themes/example-05/_theme.scss"
+      ]
+    },
+    "--primitive-color-dark-400": {
+      "usages": [
+        "scss/themes/example-05/_theme.scss"
+      ]
+    },
+    "--primitive-filter-gold": {
       "usages": [
         "scss/themes/example-05/_theme.scss"
       ]
@@ -7828,27 +8869,17 @@
         "scss/themes/example-05/_theme.scss"
       ]
     },
-    "--primitive-color-silver-200": {
-      "usages": [
-        "scss/themes/example-05/_theme.scss"
-      ]
-    },
-    "--primitive-color-dark-600": {
-      "usages": [
-        "scss/themes/example-05/_theme.scss"
-      ]
-    },
-    "--primitive-color-violet-500": {
-      "usages": [
-        "scss/themes/example-06/_theme.scss"
-      ]
-    },
     "--primitive-color-cyan-50": {
       "usages": [
         "scss/themes/example-06/_theme.scss"
       ]
     },
-    "--primitive-color-neon-100": {
+    "--primitive-color-space-950": {
+      "usages": [
+        "scss/themes/example-06/_theme.scss"
+      ]
+    },
+    "--primitive-color-space-900": {
       "usages": [
         "scss/themes/example-06/_theme.scss"
       ]
@@ -7863,32 +8894,12 @@
         "scss/themes/example-06/_theme.scss"
       ]
     },
-    "--primitive-color-space-950": {
-      "usages": [
-        "scss/themes/example-06/_theme.scss"
-      ]
-    },
-    "--primitive-filter-cyan": {
-      "usages": [
-        "scss/themes/example-06/_theme.scss"
-      ]
-    },
-    "--primitive-font-family-grotesk-bold": {
-      "usages": [
-        "scss/themes/example-06/_theme.scss"
-      ]
-    },
-    "--primitive-font-family-grotesk-normal": {
-      "usages": [
-        "scss/themes/example-06/_theme.scss"
-      ]
-    },
-    "--primitive-color-space-900": {
-      "usages": [
-        "scss/themes/example-06/_theme.scss"
-      ]
-    },
     "--primitive-color-space-800": {
+      "usages": [
+        "scss/themes/example-06/_theme.scss"
+      ]
+    },
+    "--primitive-color-neon-100": {
       "usages": [
         "scss/themes/example-06/_theme.scss"
       ]
@@ -7908,17 +8919,37 @@
         "scss/themes/example-06/_theme.scss"
       ]
     },
-    "--primitive-color-cyan-700": {
+    "--primitive-color-violet-500": {
       "usages": [
         "scss/themes/example-06/_theme.scss"
       ]
     },
-    "--semantic-shadow-hard-lg": {
+    "--primitive-filter-cyan": {
+      "usages": [
+        "scss/themes/example-06/_theme.scss"
+      ]
+    },
+    "--primitive-font-family-grotesk-normal": {
+      "usages": [
+        "scss/themes/example-06/_theme.scss"
+      ]
+    },
+    "--semantic-color-secondary-strong": {
       "usages": [
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
-    "--semantic-color-secondary-strong": {
+    "--primitive-color-green-50": {
+      "usages": [
+        "scss/themes/syx-sketch/_theme.scss"
+      ]
+    },
+    "--primitive-color-green-700": {
+      "usages": [
+        "scss/themes/syx-sketch/_theme.scss"
+      ]
+    },
+    "--primitive-color-green-200": {
       "usages": [
         "scss/themes/syx-sketch/_theme.scss"
       ]
@@ -7943,12 +8974,12 @@
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
-    "--primitive-color-green-100": {
+    "--primitive-font-family-instrument-sans": {
       "usages": [
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
-    "--primitive-font-family-space-grotesk-medium": {
+    "--primitive-font-weight-semibold": {
       "usages": [
         "scss/themes/syx-sketch/_theme.scss"
       ]
@@ -7958,13 +8989,12 @@
         "scss/themes/syx-sketch/_theme.scss"
       ]
     },
-    "--primitive-letter-spacing-display": {
+    "--semantic-duration-instant": {
       "usages": [
-        "scss/themes/syx-sketch/_theme.scss",
-        "scss/utilities/_text.scss"
+        "scss/themes/syx-sketch/_theme.scss"
       ]
     },
-    "--semantic-duration-instant": {
+    "--primitive-color-brand-cyan": {
       "usages": [
         "scss/themes/syx-sketch/_theme.scss"
       ]
@@ -8037,6 +9067,10 @@
       "usages": [],
       "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
     },
+    "--primitive-color-pink-50": {
+      "usages": [],
+      "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
+    },
     "--primitive-color-pink-100": {
       "usages": [],
       "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
@@ -8066,6 +9100,22 @@
       "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
     },
     "--primitive-color-pink-900": {
+      "usages": [],
+      "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
+    },
+    "--primitive-color-green-100": {
+      "usages": [],
+      "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
+    },
+    "--primitive-color-green-300": {
+      "usages": [],
+      "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
+    },
+    "--primitive-color-green-400": {
+      "usages": [],
+      "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
+    },
+    "--primitive-color-green-800": {
       "usages": [],
       "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
     },
@@ -8226,10 +9276,6 @@
       "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
     },
     "--primitive-line-height-loose": {
-      "usages": [],
-      "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
-    },
-    "--primitive-font-weight-semibold": {
       "usages": [],
       "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
     },
@@ -8445,6 +9491,14 @@
       "usages": [],
       "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
     },
+    "--semantic-shadow-hard": {
+      "usages": [],
+      "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
+    },
+    "--semantic-shadow-hard-lg": {
+      "usages": [],
+      "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
+    },
     "--semantic-filter-secondary": {
       "usages": [],
       "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
@@ -8482,10 +9536,6 @@
       "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
     },
     "--component-button-gap": {
-      "usages": [],
-      "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
-    },
-    "--component-button-shadow-focus": {
       "usages": [],
       "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
     },
@@ -8754,10 +9804,6 @@
       "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
     },
     "--lc-icon-check-circle": {
-      "usages": [],
-      "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
-    },
-    "--component-section-bg": {
       "usages": [],
       "note": "defined in CSS/tokens.json but no var() usage found in SCSS (may be set directly)"
     },

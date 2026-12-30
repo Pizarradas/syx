@@ -4,6 +4,16 @@
 // ================================================
 
 :root {
+  // CIFRA (atom-stat) — alineación del número y su etiqueta
+  // Cifra y etiqueta: apiladas por defecto; en fila, como una línea de tabla.
+  --component-stat-direction: column;
+  --component-stat-align: center;
+  --component-stat-padding: 0;
+  --component-stat-border-width: 0;
+  --component-stat-border-color: var(--semantic-color-border-default);
+  --component-stat-number-font-size: clamp(2.5rem, 6vw, 4rem);
+  --component-stat-text-align: center;
+
   // LABEL: SIZES (Legacy Scope Mapping)
   // ================================================
   --component-label-padding-sm: var(--semantic-space-component-xs); // Scope 1

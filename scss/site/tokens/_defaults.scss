@@ -43,6 +43,8 @@
     --component-section-divider-color: var(--semantic-color-border-subtle);
     --component-section-bg: transparent;
     --component-section-bg-image: none;
+    // Fondo de las secciones alternas (diagrama de tokens y temas).
+    --component-section-alt-bg: var(--semantic-color-bg-secondary);
     // Alineación de las cabeceras de sección. `center` es el valor histórico:
     // pill + titular grande + subtítulo, los cuatro bloques iguales, lo que
     // deja la página sin ritmo. Un tema editorial las alinea a la izquierda.
@@ -58,6 +60,46 @@
     --component-section-rule-width: 0;
     --component-section-rule-color: var(--semantic-color-border-strong);
     --component-section-rule-spacing: 0;
+
+    // COMPOSICIÓN DE LA CABECERA (pantalla ancha)
+    // ================================================
+    // Epígrafe, titular y entradilla van apilados. Con `grid` y dos columnas,
+    // un tema los reparte: titular a la izquierda y entradilla a la derecha, o
+    // el epígrafe en un margen como el de una página de manual.
+    --component-section-header-display-wide: block;
+    --component-section-header-columns-wide: none;
+    --component-section-header-gap-wide: var(--semantic-space-layout-lg);
+    --component-section-overline-column-wide: 1 / -1;
+    --component-section-overline-row-wide: auto;
+    --component-section-title-column-wide: auto;
+    --component-section-sub-column-wide: auto;
+    --component-section-sub-align-wide: auto;
+    --component-section-title-transform: none;
+    --component-feature-card-padding-narrow: var(--semantic-space-component-lg);
+    // `balance` reparte el titular y evita la palabra suelta en la última línea.
+    --component-section-title-wrap: wrap;
+
+    // REJILLAS DE TARJETAS
+    // ================================================
+    // Como mucho tres columnas de características y cuatro de temas, y menos
+    // cuando no quepan. `auto-fill` con un mínimo fijo no sabe parar: al
+    // ensanchar la página metía una columna más y dejaba huecos. El mínimo es
+    // la parte que le tocaría a una de tres (o de cuatro).
+    --component-feature-grid-columns: repeat( auto-fill, minmax(min(100%, max(18rem, (100% - 2 * var(--component-grid-gutter)) / 3)), 1fr) );
+    --component-feature-grid-columns-wide: var(--component-feature-grid-columns);
+    --component-feature-grid-gap: var(--component-grid-gutter);
+    --component-feature-grid-lead-column-wide: auto;
+    --component-feature-grid-lead-odd-column-wide: var(--component-feature-grid-lead-column-wide);
+    --component-feature-grid-close-column-wide: auto;
+    // Superficie de la tarjeta que abre. Por defecto, la de todas.
+    --component-feature-grid-lead-bg: var(--component-feature-card-bg);
+    --component-feature-grid-lead-border-color: var(--component-feature-card-border-color);
+    --component-feature-grid-lead-title-color: var(--component-feature-card-title-color);
+    --component-feature-grid-lead-body-color: var(--component-feature-card-body-color);
+    --component-feature-grid-lead-title-font-size: var(--component-feature-card-title-font-size);
+    --component-theme-grid-columns: repeat( auto-fill, minmax( min(100%, max(var(--component-theme-grid-min), (100% - 3 * var(--component-grid-gutter)) / 4)), 1fr ) );
+    --component-theme-grid-columns-wide: var(--component-theme-grid-columns);
+    --component-theme-grid-lead-column-wide: auto;
 
     // NUMERACIÓN Y COTA — el gesto de plano
     // ================================================
@@ -81,10 +123,48 @@
     --component-section-overline-padding: initial;
     --component-section-overline-color: initial;
 
+    // SUPERFICIE DE MARCA — portada, CTA y pie (site/_brand-surface.scss)
+    // ================================================
+    // Por defecto, los valores de la página. Un tema que pinte esas secciones
+    // con su color redefine aquí lo que va encima.
+    --component-brand-surface-text-primary: var(--semantic-color-text-primary);
+    --component-brand-surface-text-secondary: var(--semantic-color-text-secondary);
+    --component-brand-surface-primary-text: var(--semantic-color-primary-text);
+    --component-brand-surface-focus-ring-color: var(--semantic-focus-ring-color);
+    --component-brand-surface-shadow-focus: var(--semantic-shadow-focus);
+    --component-brand-surface-section-divider-color: var(--component-section-divider-color);
+    --component-brand-surface-button-primary-filled-bg: var(--component-button-primary-filled-bg);
+    --component-brand-surface-button-primary-filled-border: var(--component-button-primary-filled-border);
+    --component-brand-surface-button-primary-filled-color: var(--component-button-primary-filled-color);
+    --component-brand-surface-button-primary-filled-bg-hover: var(--component-button-primary-filled-bg-hover);
+    --component-brand-surface-button-primary-filled-border-hover: var(--component-button-primary-filled-border-hover);
+    --component-brand-surface-button-primary-filled-color-hover: var(--component-button-primary-filled-color-hover);
+    --component-brand-surface-button-secondary-color: var(--component-button-secondary-color);
+    --component-brand-surface-button-secondary-border: var(--component-button-secondary-border);
+    --component-brand-surface-button-secondary-color-hover: var(--component-button-secondary-color-hover);
+    --component-brand-surface-button-secondary-border-hover: var(--component-button-secondary-border-hover);
+    --component-brand-surface-button-secondary-bg-hover: var(--component-button-secondary-bg-hover);
+    --component-brand-surface-button-shadow-focus: var(--component-button-shadow-focus);
+    --component-brand-surface-pill-primary-bg: var(--component-pill-primary-bg);
+    --component-brand-surface-pill-primary-color: var(--component-pill-primary-color);
+    --component-brand-surface-pill-primary-border-color: var(--component-pill-primary-border-color);
+    --component-brand-surface-pill-neutral-bg: var(--component-pill-neutral-bg);
+    --component-brand-surface-pill-neutral-color: var(--component-pill-neutral-color);
+    --component-brand-surface-pill-neutral-border-color: var(--component-pill-neutral-border-color);
+    --component-brand-surface-code-inline-bg: var(--component-code-inline-bg);
+    --component-brand-surface-code-inline-color: var(--component-code-inline-color);
+    --component-brand-surface-code-inline-border-color: var(--component-code-inline-border-color);
+
     // HERO
     // ================================================
     // Alineación: `center` es el valor histórico. Un tema editorial
     // o de agencia lo pone a `left` / `flex-start`.
+    // Fondo de la sección. Transparente: se ve el de la página.
+    --component-hero-bg: transparent;
+    // Margen y radio: con ellos la portada deja de ir a sangre y pasa a ser un
+    // panel dentro de la página.
+    --component-hero-margin: 0;
+    --component-hero-radius: 0;
     --component-hero-text-align: center;
     --component-hero-justify: center;
     --component-hero-content-margin: 0 auto;
@@ -92,7 +172,9 @@
     // lo alinea a la izquierda respetando el max-width.
     --component-hero-content-inline: auto;
     --component-hero-padding-block-start: calc(var(--semantic-space-layout-xl) * 1.5);
+    --component-hero-padding-block-end: var(--component-section-padding-block);
     --component-hero-scroll-hint-align: center;
+    --component-hero-scroll-hint-opacity: 0.7;
 
     // HERO A DOS COLUMNAS + FIGURA
     // ================================================
@@ -106,6 +188,50 @@
     // así que cada fila la medía por su propio texto (89, 114, 132 y 155 px) y
     // la descripción arrancaba en cuatro sitios distintos.
     --component-token-layer-badge-width: 10rem;
+
+    // Titulares del diagrama de tokens y de la pila de capas, y los chips de
+    // código del diagrama. Eran valores escritos en el organismo.
+    --component-token-connector-label-opacity: 0.7;
+    --component-token-title-font-size: clamp(1.5rem, 4vw, 2.25rem);
+    --component-token-title-weight: 800;
+    --component-token-title-tracking: -0.02em;
+    --component-token-title-leading: var(--semantic-line-height-heading);
+    --component-token-code-padding: var(--semantic-space-layout-md);
+    --component-token-code-gap: var(--semantic-space-layout-sm);
+    --component-token-code-radius: var(--component-code-border-radius);
+    --component-layer-title-font-size: clamp(1.75rem, 4vw, 2.75rem);
+    --component-layer-title-tracking: -0.025em;
+    --component-layer-title-leading: var(--semantic-line-height-heading);
+
+    // Composición del diagrama de tokens: en cascada (columna) o en tubería
+    // (fila), con o sin escalón entre capas.
+    --component-token-diagram-direction-wide: column;
+    --component-token-layer-display-wide: grid;
+    --component-token-layer-flex-wide: none;
+    --component-token-layer-indent: 0rem;
+    --component-token-layer-padding: 1.5rem;
+    --component-token-layer-title-font-size: 1.125rem;
+    // Pesos por token: una familia sin negrita (Bebas Neue, DM Mono) los baja
+    // al que trae; si no, el navegador engorda la letra a la fuerza.
+    --component-token-layer-title-weight: 700;
+    --component-token-label-weight-strong: 800;
+    --component-token-label-weight: 700;
+    --component-token-label-weight-soft: 600;
+    --component-token-layer-stripe-bottom: 0;
+    --component-token-badge-align: center;
+    --component-token-badge-padding-narrow: 0.25rem 0.75rem;
+    --component-token-badge-items: center;
+    --component-token-badge-padding: 0.5rem 0.875rem;
+    --component-token-step-margin-wide: 0;
+    --component-token-connector-align: center;
+    --component-token-connector-padding: 0.25rem 0;
+    --component-token-connector-line-display-wide: block;
+    --component-token-connector-arrow-transform-wide: none;
+    --component-token-rule-margin: 2rem auto 0;
+    // Y de la pila de @layer: reparto de columnas, lado y pirámide.
+    --component-layer-columns-wide: 1fr 1fr;
+    --component-layer-visual-order-wide: 0;
+    --component-layer-item-indent: 0rem;
 
     --component-hero-columns: 1fr;
     --component-hero-column-gap: 0;
@@ -126,11 +252,27 @@
     --component-hero-columns-wide: var(--component-hero-columns);
     --component-hero-column-gap-wide: var(--component-hero-column-gap);
     --component-hero-figure-display-wide: none;
+    // Dónde cae cada bloque cuando hay dos columnas.
+    --component-hero-headline-column-wide: 1;
+    --component-hero-sub-column-wide: 1;
+    --component-hero-sub-row-wide: auto;
+    --component-hero-stats-display: flex;
+    --component-hero-stats-columns: none;
+    --component-hero-stats-display-wide: flex;
+    --component-hero-stats-columns-wide: none;
+    --component-hero-stats-column-wide: 1;
+    --component-hero-stats-row-wide: auto;
+    --component-hero-stats-align-wide: auto;
 
     // Pila isométrica animada (js/site/hero-stack.js). Ocupa el hueco de la
     // figura del ::after y hereda sus mismos interruptores de display. El
     // script comprueba que --component-hero-stack-ink exista antes de
     // arrancar: es su forma de saber que la capa del sitio está cargada.
+    // La figura estática y la pila animada comparten interruptor; un tema que
+    // quiera su propia figura apaga solo la pila.
+    --component-hero-stack-display-wide: var(--component-hero-figure-display-wide);
+    --component-hero-figure-live-display-wide: none;
+    --component-hero-figure-position: center;
     --component-hero-stack-max-width: 27.5rem;
     --component-hero-stack-ink: var(--semantic-color-text-primary);
     --component-hero-stack-accent: var(--semantic-color-primary);
@@ -166,6 +308,7 @@
     --component-hero-headline-weight: var(--semantic-font-weight-black);
     --component-hero-headline-leading: 1.05;
     --component-hero-headline-tracking: -0.03em;
+    --component-hero-headline-gap: var(--semantic-space-component-md);
     --component-hero-headline-max-width: 18ch;
 
     // Palabra destacada del titular. Por defecto es texto recortado
@@ -196,6 +339,31 @@
     --component-cta-overline-color: color-mix(in srgb, var(--semantic-color-on-primary) 75%, transparent);
     --component-cta-sub-color: color-mix(in srgb, var(--semantic-color-on-primary) 80%, transparent);
     --component-cta-headline-font-size: clamp(1.75rem, 4vw, 3rem);
+    --component-cta-headline-max-width: 28ch;
+    // Botón del cierre: el de la superficie de marca, salvo que el cierre vaya
+    // en otro color que la portada.
+    --component-cta-button-bg: var(--component-brand-surface-button-primary-filled-bg);
+    --component-cta-button-color: var(--component-brand-surface-button-primary-filled-color);
+    --component-cta-button-border: var(--component-brand-surface-button-primary-filled-border);
+    --component-cta-button-bg-hover: var(--component-brand-surface-button-primary-filled-bg-hover);
+    --component-cta-button-color-hover: var(--component-brand-surface-button-primary-filled-color-hover);
+    --component-cta-button-border-hover: var(--component-brand-surface-button-primary-filled-border-hover);
+    --component-cta-focus-ring-color: var(--component-brand-surface-focus-ring-color);
+    --component-cta-headline-weight: var(--semantic-font-weight-black);
+    --component-cta-headline-tracking: -0.025em;
+    --component-cta-headline-leading: var(--semantic-line-height-heading);
+    --component-cta-text-align: center;
+    --component-cta-justify: center;
+    --component-cta-content-inline: auto;
+    --component-cta-margin: 0;
+    --component-cta-radius: 0;
+    // En pantalla ancha puede partirse: el mensaje a un lado y el botón con la
+    // orden de instalación al otro.
+    --component-cta-display-wide: block;
+    --component-cta-columns-wide: none;
+    --component-cta-aside-column-wide: auto;
+    --component-cta-actions-row-wide: auto;
+    --component-cta-code-row-wide: auto;
 
     // Círculo decorativo de la esquina. `-decor-bg: transparent`
     // lo apaga sin tocar el organismo.
@@ -252,6 +420,12 @@
     --component-footer-bg: var(--semantic-color-bg-primary);
     --component-footer-border-width: var(--semantic-border-width-thin);
     --component-footer-border-color: var(--semantic-color-border-subtle);
+    // Filete sobre la línea de créditos. Un tema que ya separa el pie con el
+    // divisor puede apagarlo.
+    --component-footer-credit-border-width: var(--component-section-divider-width);
+    --component-footer-credit-align: center;
+    --component-footer-direction-wide: row;
+    --component-footer-align-wide: center;
 
     // TOKENS — el diagrama "7-Layer Token Architecture"
     // ================================================
@@ -364,7 +538,7 @@
     --component-theme-card-check-border-radius: var(--semantic-border-radius-circle);
     --component-theme-card-dot-border-radius: var(--semantic-border-radius-circle);
     --component-theme-card-dot-border-width: var(--semantic-border-width-thin);
-    --component-theme-card-dot-border-color: var(--semantic-color-border-subtle);
+    --component-theme-card-dot-border-color: color-mix(in oklab, var(--semantic-color-text-primary) 45%, transparent);
     // Ángulo del degradado de cada muestra. Un tema plano lo
     // neutraliza poniendo los dos stops del gradiente al mismo color.
     --component-theme-card-swatch-angle: 135deg;
@@ -373,18 +547,18 @@
     // ================================================
     // Dos paradas por tema. Un tema plano (sin degradados)
     // solo tiene que igualar `-from` y `-to`.
-    --component-theme-card-swatch-01-from: oklch(0.60 0.23 276.966);
-    --component-theme-card-swatch-01-to: oklch(0.60 0.165 70.08);
-    --component-theme-card-swatch-02-from: oklch(0.60 0.247 293.009);
-    --component-theme-card-swatch-02-to: oklch(0.60 0.241 6.902);
-    --component-theme-card-swatch-03-from: oklch(0.60 0.181 22.839);
-    --component-theme-card-swatch-03-to: oklch(0.60 0.171 70.604);
-    --component-theme-card-swatch-04-from: oklch(0.60 0.182 151.711);
-    --component-theme-card-swatch-04-to: oklch(0.60 0.136 154.449);
-    --component-theme-card-swatch-05-from: oklch(0.60 0.074 256.04);
-    --component-theme-card-swatch-05-to: oklch(0.60 0.139 91.059);
-    --component-theme-card-swatch-06-from: oklch(0.75 0.15 190);
-    --component-theme-card-swatch-06-to: oklch(0.65 0.25 300);
+    --component-theme-card-swatch-01-from: oklch(0.44 0.245 277);
+    --component-theme-card-swatch-01-to: oklch(0.80 0.165 75);
+    --component-theme-card-swatch-02-from: oklch(0.52 0.25 293);
+    --component-theme-card-swatch-02-to: oklch(0.55 0.235 4);
+    --component-theme-card-swatch-03-from: oklch(0.555 0.19 25);
+    --component-theme-card-swatch-03-to: oklch(0.93 0.035 60);
+    --component-theme-card-swatch-04-from: oklch(0.46 0.125 152);
+    --component-theme-card-swatch-04-to: oklch(0.47 0.105 50);
+    --component-theme-card-swatch-05-from: oklch(0.165 0.032 262);
+    --component-theme-card-swatch-05-to: oklch(0.80 0.13 88);
+    --component-theme-card-swatch-06-from: oklch(0.84 0.145 195);
+    --component-theme-card-swatch-06-to: oklch(0.50 0.24 300);
 
     // THEME CARD — puntos de la leyenda
     // ================================================
@@ -403,11 +577,11 @@
 
     // THEME CARD — muestra del tema Blueprint
     // ================================================
-    // No lleva degradado: papel, retícula y tinta.
-    --component-theme-card-swatch-sketch-bg: oklch(1 0 0);
-    --component-theme-card-swatch-sketch-image: repeating-linear-gradient(to right, oklch(0.498 0.282 266.24 / 0.16) 0 1px, transparent 1px 12px), repeating-linear-gradient(to bottom, oklch(0.498 0.282 266.24 / 0.16) 0 1px, transparent 1px 12px);
+    // El azul de la portada con su trama: puntos a 45° que se apagan.
+    --component-theme-card-swatch-sketch-bg: oklch(0.498 0.282 266.24);
+    --component-theme-card-swatch-sketch-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Csvg x='100%25' overflow='visible'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' opacity='.24'%3E%3Cpath stroke-width='1' d='M0 112h0M-16 112h0M-32 112h0M-40 104h0M-64 96h0M-72 88h0M-80 80h0M-88 72h0M-96 64h0M-104 40h0M-112 0h0M-112 16h0M-112 32h0'/%3E%3Cpath stroke-width='2' d='M-8 104h0M-24 104h0M-32 96h0M-48 96h0M-56 88h0M-64 80h0M-72 72h0M-80 64h0M-88 56h0M-96 32h0M-96 48h0M-104 8h0M-104 24h0'/%3E%3Cpath stroke-width='3' d='M0 96h0M-16 96h0M-24 88h0M-40 88h0M-48 80h0M-56 72h0M-64 64h0M-72 56h0M-80 48h0M-88 24h0M-88 40h0M-96 0h0M-96 16h0'/%3E%3Cpath stroke-width='4' d='M0 80h0M-8 88h0M-16 80h0M-32 80h0M-40 72h0M-48 64h0M-56 56h0M-64 48h0M-72 40h0M-80 0h0M-80 16h0M-80 32h0M-88 8h0'/%3E%3Cpath stroke-width='5' d='M-8 72h0M-24 72h0M-32 64h0M-40 56h0M-56 40h0M-64 32h0M-72 8h0M-72 24h0'/%3E%3Cpath stroke-width='6' d='M0 64h0M-16 64h0M-24 56h0M-32 48h0M-48 32h0M-48 48h0M-56 24h0M-64 0h0M-64 16h0'/%3E%3Cpath stroke-width='7' d='M0 48h0M-8 56h0M-16 48h0M-24 40h0M-32 32h0M-40 24h0M-40 40h0M-48 0h0M-48 16h0M-56 8h0'/%3E%3Cpath stroke-width='8' d='M-8 40h0M-16 32h0M-24 24h0M-32 16h0M-40 8h0'/%3E%3Cpath stroke-width='9' d='M0 32h0M-8 24h0M-16 16h0M-24 8h0M-32 0h0'/%3E%3Cpath stroke-width='10' d='M0 16h0M-8 8h0M-16 0h0'/%3E%3Cpath stroke-width='11' d='M0 0h0'/%3E%3C/g%3E%3C/svg%3E%3C/svg%3E");
     --component-theme-card-dot-sketch-a: oklch(0.498 0.282 266.24);
-    --component-theme-card-dot-sketch-b: oklch(0.753 0.129 173);
+    --component-theme-card-dot-sketch-b: oklch(0.1854 0.0647 269.5);
     // Ancho mínimo de tarjeta en la rejilla de temas. Con 11rem y 7 tarjetas
     // caían 5 + 1 y la última quedaba huérfana; con 16rem caen 4 + 3.
     --component-theme-grid-min: 16rem;

@@ -1,0 +1,161 @@
+// SITE TOKENS: EXAMPLE-05 · Midnight / Gold: cartel art déco
+// ================================================
+// Medianoche y rayos de oro que salen del pie de la portada, titular condensado
+// a todo el ancho y marcos de doble filete. En claro, la página es papel marfil,
+// pero portada y pie siguen siendo de noche: es un tema oscuro de carácter.
+// Mismo HTML que los otros seis temas: solo cambian estos valores.
+// ================================================
+
+@use '../../abstracts/index' as *;
+@use 'marca-comun' as *;
+
+// El cierre, por modo: el bloque de color a sangre que de día funciona, de
+// noche deslumbra. En oscuro el color pasa del fondo a la letra.
+@mixin site-tokens-example-05-light {
+  --component-cta-bg: linear-gradient(oklch(0.80 0.13 88) 0 0);
+  --component-cta-color: oklch(0.165 0.032 262);
+  --component-cta-overline-color: oklch(0.165 0.032 262);
+  --component-cta-sub-color: oklch(0.205 0.04 262);
+  --component-cta-button-bg: oklch(0.165 0.032 262);
+  --component-cta-button-border: oklch(0.165 0.032 262);
+  --component-cta-button-color: oklch(0.87 0.105 92);
+  --component-cta-button-bg-hover: oklch(0.28 0.06 260);
+  --component-cta-button-border-hover: oklch(0.28 0.06 260);
+  --component-cta-button-color-hover: oklch(0.955 0.022 92);
+  --component-cta-focus-ring-color: oklch(0.165 0.032 262);
+  --component-cta-code-color: oklch(0.165 0.032 262);
+  --component-cta-code-border-color: oklch(0.165 0.032 262);
+}
+
+@mixin site-tokens-example-05-dark {
+  --component-cta-bg: radial-gradient(ellipse 75% 85% at 50% 100%, transparent 30%, oklch(0.165 0.032 262) 100%), repeating-conic-gradient(from 270deg at 50% 100%, oklch(0.80 0.13 88 / 0.16) 0 3deg, transparent 3deg 9deg), linear-gradient(oklch(0.165 0.032 262) 0 0);
+  --component-cta-color: oklch(0.80 0.13 88);
+  --component-cta-overline-color: oklch(0.87 0.105 92);
+  --component-cta-sub-color: oklch(0.86 0.028 92);
+  --component-cta-button-bg: oklch(0.80 0.13 88);
+  --component-cta-button-border: oklch(0.80 0.13 88);
+  --component-cta-button-color: oklch(0.165 0.032 262);
+  --component-cta-button-bg-hover: oklch(0.87 0.105 92);
+  --component-cta-button-border-hover: oklch(0.87 0.105 92);
+  --component-cta-button-color-hover: oklch(0.165 0.032 262);
+  --component-cta-focus-ring-color: oklch(0.80 0.13 88);
+  --component-cta-code-color: oklch(0.86 0.028 92);
+  --component-cta-code-border-color: color-mix(in oklab, oklch(0.86 0.028 92) 45%, transparent);
+}
+
+@mixin site-tokens-example-05 {
+  :root {
+    @include site-rampa-marca;
+    --component-section-title-wrap: balance;
+    // El fundido de las tablas tapa con el color de la página, no con blanco.
+    --component-table-scroll-mask: var(--semantic-color-bg-secondary);
+
+    --component-section-title-font-size: clamp(3rem, 1.4rem + 7vw, 8rem);
+    --component-section-title-weight: var(--primitive-font-weight-regular);
+    --component-section-title-tracking: 0;
+    --component-section-title-leading: 0.9;
+    --component-section-title-max-width: 20ch;
+    --component-section-index-content: "◆";
+    --component-section-index-color: var(--semantic-color-border-strong);
+    --component-section-index-size: 1rem;
+    @include site-epigrafe-texto(var(--semantic-color-primary-text));
+
+    --component-feature-grid-lead-odd-column-wide: 1 / -1;
+
+    @include site-superficie-marca(
+      $tinta: oklch(0.955 0.022 92), $tinta-2: oklch(0.86 0.028 92), $filete: oklch(0.80 0.13 88 / 0.5),
+      $acento: oklch(0.80 0.13 88), $sobre: oklch(0.165 0.032 262), $acento-2: oklch(0.87 0.105 92),
+      $velo: oklch(0.80 0.13 88 / 0.16)
+    );
+    --component-hero-bg: oklch(0.165 0.032 262);
+    --component-hero-backdrop:
+      radial-gradient(ellipse 75% 85% at 50% 100%, transparent 30%, oklch(0.165 0.032 262) 100%),
+      repeating-conic-gradient(from 270deg at 50% 100%, oklch(0.80 0.13 88 / 0.2) 0 3deg, transparent 3deg 9deg);
+    --component-hero-backdrop-width: 100%;
+    --component-hero-backdrop-height: 100%;
+    --component-hero-backdrop-left: 0;
+    --component-hero-backdrop-translate: none;
+    --component-hero-padding-block-end: clamp(2.5rem, 1.5rem + 3vw, 4.5rem);
+    --component-token-badge-padding-narrow: 0;
+    --component-hero-padding-block-start: clamp(3rem, 2rem + 3vw, 5rem);
+    --component-hero-headline-font-size: clamp(4.5rem, 1.5rem + 12.5vw, 13.5rem);
+    --component-hero-headline-weight: var(--primitive-font-weight-regular);
+    --component-hero-headline-leading: 0.84;
+    --component-hero-headline-tracking: 0;
+    --component-hero-headline-max-width: 18ch;
+    --component-hero-accent-bg: linear-gradient(180deg, oklch(0.93 0.08 95), oklch(0.72 0.125 84));
+    --component-hero-sub-max-width: 54ch;
+
+    --component-token-title-font-size: var(--component-section-title-font-size);
+    --component-token-title-weight: var(--component-section-title-weight);
+    --component-token-title-leading: var(--component-section-title-leading);
+    --component-token-title-tracking: 0;
+    --component-token-layer-title-font-size: var(--semantic-font-size-h4);
+    --component-token-layer-title-weight: var(--primitive-font-weight-regular);
+    --component-token-label-weight-strong: var(--primitive-font-weight-medium);
+    --component-token-label-weight: var(--primitive-font-weight-medium);
+    --component-token-label-weight-soft: var(--primitive-font-weight-medium);
+    --component-token-layer-border-width: 1px;
+    --component-token-layer-padding: 1.75rem 2rem;
+    --component-token-layer-stripe-width: 0;
+    --component-token-layer-hover-lift: 0;
+    --component-token-layer-shadow-hover: inset 0 0 0 1px var(--semantic-color-border-strong);
+    --component-token-badge-radius: 0;
+    --component-token-badge-border-width: 0;
+    --component-token-badge-align: start;
+    --component-token-badge-items: flex-start;
+    --component-token-badge-padding: 0.5rem 0;
+    --component-token-rule-border-width: 1px;
+    --component-token-rule-bg: transparent;
+    --component-token-code-padding: 0.375rem 0.625rem;
+    --component-token-code-gap: 0;
+
+    --component-layer-title-font-size: var(--component-section-title-font-size);
+    --component-layer-title-leading: var(--component-section-title-leading);
+    --component-layer-title-tracking: 0;
+    --component-layer-visual-order-wide: -1;
+    // Zigurat: la silueta escalonada de un rascacielos de los años veinte.
+    --component-layer-item-indent: clamp(0rem, 1.8vw, 1.75rem);
+    --component-layer-item-gap: 0;
+    --component-layer-item-border-radius: 0;
+    --component-layer-item-border-color: var(--semantic-color-border-default);
+    --component-layer-item-accent-width: 1px;
+    --component-layer-item-shadow-hover: inset 0 0 0 1px var(--semantic-color-border-strong);
+
+    --component-theme-card-swatch-height: 9rem;
+    --component-theme-card-border-radius: 0;
+    --component-theme-card-border-style: double;
+    --component-theme-card-border-width: 4px;
+    --component-theme-card-border-color: var(--semantic-color-border-default);
+    --component-theme-card-shadow-hover: none;
+    --component-theme-grid-columns-wide: repeat(4, minmax(0, 1fr));
+    --component-theme-grid-lead-column-wide: span 2;
+
+    --component-cta-headline-font-size: clamp(3.25rem, 1.5rem + 8vw, 9rem);
+    --component-cta-headline-max-width: 18ch;
+    --component-cta-headline-weight: var(--primitive-font-weight-regular);
+    --component-cta-headline-tracking: 0;
+    --component-cta-headline-leading: 0.88;
+    --component-cta-decor-bg: transparent;
+    --component-cta-code-bg: transparent;
+    --component-cta-code-border-radius: 0;
+    --component-footer-bg: oklch(0.165 0.032 262);
+    --component-footer-border-width: 0;
+
+    @include site-tokens-example-05-dark;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      @include site-tokens-example-05-dark;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    @include site-tokens-example-05-dark;
+  }
+
+  :root[data-theme="light"] {
+    @include site-tokens-example-05-light;
+  }
+}

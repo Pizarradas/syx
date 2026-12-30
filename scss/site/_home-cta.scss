@@ -1,6 +1,7 @@
 // CORE
 // ===============================================
 @use "../abstracts/index" as *;
+@use "brand-surface" as *;
 // ===============================================
 
 // ORG: home-cta
@@ -12,6 +13,15 @@
   @layer syx.organisms {
 
   .org-home-cta {
+    @include site-brand-surface;
+    --component-button-primary-filled-bg: var(--component-cta-button-bg);
+    --component-button-primary-filled-color: var(--component-cta-button-color);
+    --component-button-primary-filled-border: var(--component-cta-button-border);
+    --component-button-primary-filled-bg-hover: var(--component-cta-button-bg-hover);
+    --component-button-primary-filled-color-hover: var(--component-cta-button-color-hover);
+    --component-button-primary-filled-border-hover: var(--component-cta-button-border-hover);
+    --semantic-focus-ring-color: var(--component-cta-focus-ring-color);
+
     border-block: var(--component-cta-border-block-width) solid var(--component-cta-border-color);
     // Reasigna la sombra dura dentro de la sección: el valor
     // global es tinta y aquí el fondo puede ser oscuro.
@@ -20,7 +30,16 @@
     overflow: hidden;
     padding-block: var(--component-section-padding-block);
     padding-inline: var(--component-section-padding-inline);
-    text-align: center;
+    text-align: var(--component-cta-text-align);
+    margin: var(--component-cta-margin);
+    border-radius: var(--component-cta-radius);
+
+    @include breakpoint(laptop) {
+      display: var(--component-cta-display-wide);
+      grid-template-columns: var(--component-cta-columns-wide);
+      grid-template-rows: auto auto 1fr;
+      column-gap: var(--component-hero-column-gap-wide);
+    }
 
     // Gradient background
     &::before {
@@ -51,6 +70,15 @@
       z-index: 1;
     }
 
+    // Con la retícula a dos columnas, el texto ocupa siempre la primera.
+    &__overline,
+    &__headline,
+    &__sub {
+      @include breakpoint(laptop) {
+        grid-column: 1;
+      }
+    }
+
     // &__overline
     &__overline {
       display: block;
@@ -59,19 +87,22 @@
       font-size: var(--semantic-font-size-overline);
       font-weight: var(--semantic-font-weight-bold);
       letter-spacing: 0.1em;
-      text-transform: uppercase;
+      text-transform: var(--semantic-text-transform-overline);
     }
 
     // &__headline
     &__headline {
       font-family: var(--semantic-font-family-heading);
       font-size: var(--component-cta-headline-font-size);
-      line-height: var(--semantic-line-height-heading);
-      font-weight: var(--semantic-font-weight-black);
+      line-height: var(--component-cta-headline-leading);
+      font-weight: var(--component-cta-headline-weight);
       color: var(--component-cta-color);
-      letter-spacing: -0.025em;
-      margin: 0 auto var(--semantic-space-component-md);
-      max-width: 28ch;
+      letter-spacing: var(--component-cta-headline-tracking);
+      text-transform: var(--component-section-title-transform);
+      text-wrap: var(--component-section-title-wrap);
+      margin-block: 0 var(--semantic-space-component-md);
+      margin-inline: var(--component-cta-content-inline);
+      max-width: var(--component-cta-headline-max-width);
     }
 
     // &__sub
@@ -80,13 +111,20 @@
       line-height: var(--semantic-line-height-body);
       color: var(--component-cta-sub-color);
       max-width: 52ch;
-      margin: 0 auto var(--semantic-space-layout-md);
+      margin-block: 0 var(--semantic-space-layout-md);
+      margin-inline: var(--component-cta-content-inline);
     }
 
     // &__actions
     &__actions {
       display: flex;
-      justify-content: center;
+      justify-content: var(--component-cta-justify);
+
+      @include breakpoint(laptop) {
+        grid-column: var(--component-cta-aside-column-wide);
+        grid-row: var(--component-cta-actions-row-wide);
+        align-self: end;
+      }
       flex-wrap: wrap;
       gap: var(--semantic-space-component-md);
     }
@@ -104,6 +142,13 @@
       font-family: var(--semantic-font-family-mono);
       font-size: var(--semantic-font-size-body-small);
       color: var(--component-cta-code-color);
+
+      @include breakpoint(laptop) {
+        grid-column: var(--component-cta-aside-column-wide);
+        grid-row: var(--component-cta-code-row-wide);
+        justify-self: start;
+        align-self: start;
+      }
     }
   }
 

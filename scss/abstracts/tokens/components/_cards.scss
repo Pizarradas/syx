@@ -23,6 +23,15 @@
   // Nº de filas que la tarjeta comparte con su rejilla vía subgrid:
   // icono, titular y cuerpo.
   --component-feature-card-row-span: 3;
+  // En pantalla ancha la tarjeta puede tumbarse: una fila y varias columnas.
+  --component-feature-card-row-span-wide: 3;
+  --component-feature-card-columns-wide: none;
+  --component-feature-card-padding: var(--semantic-space-layout-md);
+  --component-feature-card-bg-image: none;
+  --component-feature-card-title-font-size: var(--semantic-font-size-h5);
+  --component-feature-card-title-transform: none;
+  --component-feature-card-title-color: var(--semantic-color-text-primary);
+  --component-feature-card-body-color: var(--semantic-color-text-secondary);
 
   // CODE SNIPPET
   // ================================================

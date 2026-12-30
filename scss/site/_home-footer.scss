@@ -1,6 +1,7 @@
 // CORE
 // ===============================================
 @use "../abstracts/index" as *;
+@use "brand-surface" as *;
 // ===============================================
 
 // ORG: home-footer
@@ -12,6 +13,8 @@
   @layer syx.organisms {
 
   .org-home-footer {
+    @include site-brand-surface;
+
     padding-block: var(--component-section-padding-block);
     padding-inline: var(--component-section-padding-inline);
     border-block-start: var(--component-footer-border-width) solid var(--component-footer-border-color);
@@ -31,7 +34,8 @@
       margin: 0 auto;
 
       @include breakpoint(tablet) {
-        flex-direction: row;
+        flex-direction: var(--component-footer-direction-wide);
+        align-items: var(--component-footer-align-wide);
         justify-content: space-between;
         text-align: start;
       }
@@ -97,11 +101,11 @@
     // &__credit — bottom credit bar
     &__credit {
       width: 100%;
-      text-align: center;
+      text-align: var(--component-footer-credit-align);
       font-size: var(--semantic-font-size-overline);
       color: var(--semantic-color-text-secondary);
       padding-block-start: var(--semantic-space-component-md);
-      border-block-start: var(--component-section-divider-width) solid var(--component-section-divider-color);
+      border-block-start: var(--component-footer-credit-border-width) solid var(--component-section-divider-color);
     }
   }
 

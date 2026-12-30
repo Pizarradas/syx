@@ -1,0 +1,148 @@
+// SITE TOKENS: EXAMPLE-04 · Forest / Earth: página de manual
+// ================================================
+// Una terminal bien compuesta: el epígrafe en un margen a la izquierda, como en
+// `man`, las características en renglones y no en tarjetas, y las cifras en una
+// tabla al lado del titular. Nada redondeado, nada con sombra.
+// Mismo HTML que los otros seis temas: solo cambian estos valores.
+// ================================================
+
+@use '../../abstracts/index' as *;
+@use 'marca-comun' as *;
+
+@mixin site-tokens-example-04 {
+  :root {
+    @include site-rampa-marca;
+    --component-section-title-wrap: balance;
+    // El fundido de las tablas tapa con el color de la página, no con blanco.
+    --component-table-scroll-mask: var(--semantic-color-bg-secondary);
+
+    --component-section-title-font-size: clamp(1.6rem, 1.3rem + 1.3vw, 2.4rem);
+    --component-section-title-weight: var(--primitive-font-weight-medium);
+    --component-section-title-tracking: -0.04em;
+    --component-section-title-leading: 1.2;
+    --component-section-title-max-width: 34ch;
+    --component-section-alt-bg: transparent;
+    --component-section-align: start;
+    --component-section-justify: flex-start;
+    --component-section-header-margin-inline: 0 auto;
+    --component-section-index-content: "";
+    --component-section-index-size: 0;
+    --component-section-index-gap: 0.75rem;
+    --component-section-tick-width: 1px;
+    --component-section-tick-height: 0;
+    --component-section-tick-color: var(--semantic-color-border-strong);
+    // Margen de 18 rem + 1.5 de calle: la misma columna en la que arranca la
+    // descripción de cada renglón (1.5 + 16.5 rem más sus dos calles).
+    --component-section-header-display-wide: grid;
+    --component-section-header-columns-wide: 18rem minmax(0, 1fr);
+    --component-section-header-gap-wide: 3rem;
+    --component-section-overline-column-wide: 1;
+    --component-section-overline-row-wide: 2 / span 2;
+    --component-section-title-column-wide: 2;
+    --component-section-sub-column-wide: 2;
+    @include site-epigrafe-texto(var(--semantic-color-primary-text));
+
+    --component-feature-grid-columns-wide: minmax(0, 1fr);
+    --component-feature-grid-gap: 0;
+
+    --component-hero-bg: transparent;
+    --component-hero-backdrop: repeating-linear-gradient(to bottom, color-mix(in oklab, var(--semantic-color-text-primary) 4%, transparent) 0 1px, transparent 1px 4px);
+    --component-hero-backdrop-width: 100%;
+    --component-hero-backdrop-height: 100%;
+    --component-hero-backdrop-left: 0;
+    --component-hero-backdrop-translate: none;
+    --component-hero-stats-display: grid;
+    --component-hero-stats-columns: minmax(0, 1fr);
+    --component-hero-padding-block-end: var(--semantic-space-layout-sm);
+    --component-token-badge-padding-narrow: 0;
+    --component-feature-card-padding-narrow: 1.25rem 0;
+    --component-hero-padding-block-start: clamp(2.5rem, 1.8rem + 3vw, 4.5rem);
+    --component-hero-text-align: start;
+    --component-hero-justify: flex-start;
+    --component-hero-content-inline: 0 auto;
+    --component-hero-scroll-hint-align: flex-start;
+    --component-hero-headline-font-size: clamp(2.1rem, 1.2rem + 3.6vw, 4.25rem);
+    --component-hero-headline-weight: var(--primitive-font-weight-medium);
+    --component-hero-headline-leading: 1.08;
+    --component-hero-headline-tracking: -0.07em;
+    --component-hero-headline-max-width: 17ch;
+    --component-hero-accent-bg: none;
+    --component-hero-accent-fill: var(--semantic-color-primary-text);
+    --component-hero-sub-font-size: var(--semantic-font-size-body-large);
+    --component-hero-sub-max-width: 58ch;
+    --component-hero-scroll-hint-opacity: 1;
+    --component-hero-columns-wide: minmax(0, 1fr) 20rem;
+    --component-hero-column-gap-wide: clamp(2rem, 6vw, 6rem);
+    --component-hero-stats-column-wide: 2;
+    --component-hero-stats-row-wide: 1 / span 5;
+    --component-hero-stats-align-wide: center;
+    --component-hero-stats-display-wide: grid;
+    --component-hero-stats-columns-wide: 1fr;
+    --component-hero-stats-border-color: var(--semantic-color-border-strong);
+
+    --component-token-title-font-size: var(--component-section-title-font-size);
+    --component-token-title-weight: var(--component-section-title-weight);
+    --component-token-title-leading: var(--component-section-title-leading);
+    --component-token-title-tracking: -0.04em;
+    --component-token-layer-title-weight: var(--primitive-font-weight-medium);
+    --component-token-label-weight-strong: var(--primitive-font-weight-medium);
+    --component-token-label-weight: var(--primitive-font-weight-medium);
+    --component-token-label-weight-soft: var(--primitive-font-weight-regular);
+    // Árbol de directorios: cada capa cuelga dos pasos más adentro.
+    --component-token-layer-indent: clamp(0rem, 3vw, 3rem);
+    --component-token-layer-bg: transparent;
+    --component-token-layer-border-width: 0;
+    --component-token-layer-stripe-width: 2px;
+    --component-token-layer-padding: 0.75rem 1.25rem;
+    --component-token-layer-hover-lift: 0;
+    --component-token-layer-shadow-hover: none;
+    --component-token-badge-radius: 0;
+    --component-token-badge-border-width: 0;
+    --component-token-badge-align: start;
+    --component-token-badge-items: flex-start;
+    --component-token-badge-padding: 0.25rem 0;
+    --component-token-step-radius: 0;
+    --component-token-connector-align: flex-start;
+    --component-token-connector-line-display-wide: none;
+    --component-token-connector-padding: 0.25rem 0;
+    --component-token-rule-margin: 2rem 0 0;
+    --component-token-rule-bg: transparent;
+    --component-token-rule-border-width: 1px;
+    --component-token-rule-icon-radius: 0;
+    --component-token-code-padding: 0.375rem 0.625rem;
+    --component-token-code-gap: 0;
+
+    --component-layer-title-font-size: var(--component-section-title-font-size);
+    --component-layer-title-leading: var(--component-section-title-leading);
+    --component-layer-title-tracking: -0.04em;
+    --component-layer-columns-wide: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    --component-layer-item-bg: transparent;
+    --component-layer-utilities-bg: transparent;
+    --component-layer-item-border-width: 0;
+    --component-layer-item-border-radius: 0;
+    --component-layer-item-gap: 1px;
+    --component-layer-item-accent-width: 0.75rem;
+    --component-layer-item-shadow-hover: none;
+
+    --component-theme-card-swatch-height: 1.5rem;
+    --component-theme-card-swatch-angle: 90deg;
+    --component-theme-card-border-radius: 0;
+    --component-theme-card-border-color: var(--semantic-color-border-default);
+    --component-theme-card-shadow-hover: none;
+    --component-theme-card-hover-lift: 0;
+    --component-theme-card-dot-border-radius: 0;
+
+    @include site-cierre-oscuro($bg: oklch(0.155 0.016 150), $tinta: oklch(0.93 0.05 150), $tinta-2: oklch(0.82 0.05 150), $acento: oklch(0.80 0.19 150), $sobre: oklch(0.155 0.016 150));
+    --component-cta-border-block-width: 1px;
+    --component-cta-headline-font-size: clamp(1.7rem, 1.3rem + 2vw, 3rem);
+    --component-cta-headline-max-width: 26ch;
+    --component-cta-headline-weight: var(--primitive-font-weight-medium);
+    --component-cta-headline-tracking: -0.05em;
+    --component-cta-text-align: start;
+    --component-cta-justify: flex-start;
+    --component-cta-content-inline: 0 auto;
+    --component-footer-border-width: 0;
+    --component-footer-credit-align: start;
+    --component-footer-align-wide: flex-start;
+  }
+}

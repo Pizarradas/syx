@@ -199,13 +199,13 @@ Swap `syx-sketch` in the import for any of these. Same markup, same classes.
 
 | Theme | Character | Import |
 | ----- | --------- | ------ |
-| `syx-sketch` | Grayscale, SKETCH mode (the docs default) | `syx-design-system/themes/syx-sketch.css` |
-| `example-01` | Indigo / Amber | `syx-design-system/themes/example-01.css` |
-| `example-02` | Purple / Pink | `syx-design-system/themes/example-02.css` |
-| `example-03` | Coral / Orange | `syx-design-system/themes/example-03.css` |
-| `example-04` | Forest / Earth | `syx-design-system/themes/example-04.css` |
-| `example-05` | Midnight / Gold | `syx-design-system/themes/example-05.css` |
-| `example-06` | Cyber (OKLCH) | `syx-design-system/themes/example-06.css` |
+| `syx-sketch` | Blueprint: one brand blue, ink and cool greys (the docs default) | `syx-design-system/themes/syx-sketch.css` |
+| `example-01` | Indigo / Amber — Swiss poster | `syx-design-system/themes/example-01.css` |
+| `example-02` | Purple / Pink — rounded bento | `syx-design-system/themes/example-02.css` |
+| `example-03` | Coral / Orange — printed magazine | `syx-design-system/themes/example-03.css` |
+| `example-04` | Forest / Earth — man page | `syx-design-system/themes/example-04.css` |
+| `example-05` | Midnight / Gold — art deco | `syx-design-system/themes/example-05.css` |
+| `example-06` | Cyber — instrument panel | `syx-design-system/themes/example-06.css` |
 
 `scss/themes/_template/` is the starting point for a theme of your own, not a shipped theme.
 
@@ -611,7 +611,7 @@ syx/
 │       ├── example-04/          # Theme 04 (Forest/Earth)
 │       ├── example-05/          # Theme 05 (Midnight/Gold)
 │       ├── example-06/          # Theme 06 (Cyber/OKLCH)
-│       └── syx-sketch/          # Theme 07 (grayscale, SKETCH mode)
+│       └── syx-sketch/          # Theme 07 (Blueprint: brand blue, ink, cool greys)
 │
 ├── css/                         # Compiled output of the scss/ entry points (committed; Prepros or npm run build:css)
 │

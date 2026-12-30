@@ -1,0 +1,148 @@
+// SITE TOKENS: EXAMPLE-03 · Coral / Orange: revista impresa
+// ================================================
+// Papel crema, titular de portada en Playfair a doble columna y la entradilla
+// colgada a la derecha. Las secciones van centradas y numeradas en romano, sin
+// una sola caja: columnas de texto, filetes y aire.
+// Mismo HTML que los otros seis temas: solo cambian estos valores.
+// ================================================
+
+@use '../../abstracts/index' as *;
+@use 'marca-comun' as *;
+
+@mixin site-tokens-example-03 {
+  :root {
+    @include site-rampa-marca;
+    --component-section-title-wrap: balance;
+    // El fundido de las tablas tapa con el color de la página, no con blanco.
+    --component-table-scroll-mask: var(--semantic-color-bg-secondary);
+
+    --component-section-title-font-size: clamp(2.3rem, 1.2rem + 4.8vw, 5.5rem);
+    --component-section-title-weight: var(--primitive-font-weight-regular);
+    --component-section-title-tracking: -0.035em;
+    --component-section-title-leading: 1.02;
+    --component-section-title-max-width: 18ch;
+    --component-section-alt-bg: transparent;
+    --component-section-index-content: counter(syx-section, upper-roman);
+    --component-section-index-font: var(--semantic-font-family-heading);
+    --component-section-index-size: var(--semantic-font-size-h5);
+    --component-section-index-color: var(--semantic-color-primary-text);
+    --component-section-index-gap: 0.75rem;
+    --component-section-tick-width: 1px;
+    --component-section-tick-height: 0;
+    --component-section-tick-color: var(--semantic-color-border-strong);
+    @include site-epigrafe-texto;
+
+    // Dos columnas de texto, como una doble página.
+    --component-feature-grid-columns-wide: repeat(2, minmax(0, 1fr));
+    --component-feature-grid-gap: 0 clamp(2rem, 6vw, 6rem);
+    --component-feature-grid-lead-odd-column-wide: 1 / -1;
+
+    --component-hero-bg: transparent;
+    --component-hero-backdrop: none;
+    --component-hero-stats-display: grid;
+    --component-hero-stats-columns: repeat(2, minmax(0, 1fr));
+    --component-hero-padding-block-end: var(--semantic-space-layout-sm);
+    --component-token-badge-padding-narrow: 0;
+    --component-feature-card-padding-narrow: 1.5rem 0 2rem;
+    --component-hero-padding-block-start: clamp(2.5rem, 1.5rem + 4vw, 5rem);
+    --component-hero-text-align: start;
+    --component-hero-justify: flex-start;
+    --component-hero-content-inline: 0 auto;
+    --component-hero-scroll-hint-align: flex-start;
+    --component-hero-headline-font-size: clamp(3.1rem, 0.9rem + 9.4vw, 9.75rem);
+    --component-hero-headline-weight: var(--primitive-font-weight-regular);
+    --component-hero-headline-leading: 0.92;
+    --component-hero-headline-tracking: -0.055em;
+    --component-hero-headline-gap: var(--semantic-space-layout-lg);
+    --component-hero-headline-max-width: none;
+    --component-hero-accent-bg: none;
+    --component-hero-accent-fill: var(--semantic-color-primary-strong);
+    --component-hero-sub-font-size: clamp(1.15rem, 1rem + 0.7vw, 1.6rem);
+    --component-hero-sub-max-width: 40ch;
+    --component-hero-scroll-hint-opacity: 1;
+    --component-hero-columns-wide: minmax(0, 1fr) minmax(0, 1fr);
+    --component-hero-column-gap-wide: clamp(2rem, 6vw, 6rem);
+    --component-hero-headline-column-wide: 1 / -1;
+    --component-hero-sub-column-wide: 2;
+    --component-hero-sub-row-wide: 3 / span 2;
+    // El sumario: cinco datos entre dos filetes.
+    --component-hero-stats-display-wide: grid;
+    --component-hero-stats-columns-wide: repeat(5, 1fr);
+    --component-hero-stats-column-wide: 1 / -1;
+    --component-hero-stats-border-color: var(--semantic-color-border-strong);
+
+    --component-token-title-font-size: var(--component-section-title-font-size);
+    --component-token-title-weight: var(--component-section-title-weight);
+    --component-token-title-leading: var(--component-section-title-leading);
+    --component-token-title-tracking: -0.035em;
+    --component-token-layer-title-font-size: var(--semantic-font-size-h4);
+    --component-token-layer-title-weight: var(--primitive-font-weight-regular);
+    --component-token-layer-bg: transparent;
+    --component-token-layer-border-width: 1px 0 0;
+    --component-token-layer-border-color: var(--semantic-color-border-strong);
+    --component-token-layer-border-radius: 0;
+    --component-token-layer-padding: 1.75rem 0 1.25rem;
+    --component-token-layer-stripe-width: 0;
+    --component-token-layer-hover-lift: 0;
+    --component-token-layer-shadow-hover: none;
+    --component-token-layer-badge-width: minmax(8rem, 25%);
+    --component-token-badge-border-width: 0;
+    --component-token-badge-align: start;
+    --component-token-badge-items: flex-start;
+    --component-token-badge-padding: 0;
+    --component-token-step-radius: 0;
+    --component-token-connector-line-display-wide: none;
+    --component-token-connector-padding: 0 0 1.5rem;
+    --component-token-rule-bg: transparent;
+    --component-token-rule-border-width: 1px;
+    --component-token-rule-border-color: var(--semantic-color-border-strong);
+    --component-token-rule-icon-radius: 0;
+    --component-token-rule-margin: 3rem auto 0;
+    --component-token-code-padding: 0.375rem 0.625rem;
+    --component-token-code-gap: 0;
+
+    --component-layer-title-font-size: var(--component-section-title-font-size);
+    --component-layer-title-leading: var(--component-section-title-leading);
+    --component-layer-title-tracking: -0.035em;
+    --component-layer-columns-wide: minmax(0, 1.25fr) minmax(0, 0.75fr);
+    --component-layer-item-bg: transparent;
+    --component-layer-utilities-bg: transparent;
+    --component-layer-item-border-width: 0 0 1px;
+    --component-layer-item-border-radius: 0;
+    --component-layer-item-accent-width: 0;
+    --component-layer-item-gap: 0;
+    --component-layer-item-shadow-hover: none;
+
+    // El tema en portada, a todo lo ancho; los otros seis, debajo.
+    --component-theme-grid-columns-wide: repeat(6, minmax(0, 1fr));
+    --component-theme-grid-lead-column-wide: 1 / -1;
+    --component-theme-card-swatch-height: clamp(6rem, 13vw, 12rem);
+    --component-theme-card-border-width: 0;
+    --component-theme-card-border-radius: 0;
+    --component-theme-card-shadow-hover: none;
+    --component-theme-card-hover-lift: -0.375rem;
+
+    --component-cta-bg: linear-gradient(oklch(0.53 0.185 25) 0 0);
+    --component-cta-color: oklch(0.985 0.012 65);
+    --component-cta-overline-color: oklch(0.985 0.012 65);
+    --component-cta-sub-color: oklch(0.985 0.012 65 / 0.94);
+    --component-cta-headline-font-size: clamp(2.4rem, 1rem + 6vw, 6.75rem);
+    --component-cta-headline-max-width: 14ch;
+    --component-cta-headline-weight: var(--primitive-font-weight-regular);
+    --component-cta-headline-tracking: -0.04em;
+    --component-cta-headline-leading: 0.98;
+    --component-cta-decor-bg: transparent;
+    --component-cta-button-bg: oklch(0.985 0.012 65);
+    --component-cta-button-border: oklch(0.985 0.012 65);
+    --component-cta-button-color: oklch(0.22 0.035 40);
+    --component-cta-button-bg-hover: oklch(0.22 0.035 40);
+    --component-cta-button-border-hover: oklch(0.22 0.035 40);
+    --component-cta-button-color-hover: oklch(0.985 0.012 65);
+    --component-cta-focus-ring-color: oklch(0.985 0.012 65);
+    --component-cta-code-bg: transparent;
+    --component-cta-code-color: oklch(0.985 0.012 65);
+    --component-cta-code-border-color: oklch(0.985 0.012 65 / 0.6);
+    --component-cta-code-border-radius: 0;
+    --component-footer-border-width: 0;
+  }
+}

@@ -108,6 +108,28 @@ $syx-fonts: (
 			500: ("Inter-Medium", 108.29%, 89.46%, 22.28%)
 		)
 	),
+	// Instrument Sans y JetBrains Mono son variables: un solo fichero para todos
+	// los pesos (el navegador lo descarga una vez). El respaldo va por peso
+	// porque el ancho de la letra cambia con él.
+	"Instrument Sans": (
+		dir: "google-instrument-sans",
+		respaldo: sans,
+		pesos: (
+			400: ("InstrumentSans-Variable", 102.91%, 94.25%, 24.29%),
+			500: ("InstrumentSans-Variable", 104.44%, 92.88%, 23.94%),
+			600: ("InstrumentSans-Variable", 97.86%, 99.12%, 25.55%),
+			700: ("InstrumentSans-Variable", 99.27%, 97.71%, 25.18%)
+		)
+	),
+	"JetBrains Mono": (
+		dir: "google-jetbrains-mono",
+		respaldo: mono,
+		pesos: (
+			400: ("JetBrainsMono-Variable", 99.98%, 102.02%, 30%),
+			500: ("JetBrainsMono-Variable", 99.98%, 102.02%, 30%),
+			700: ("JetBrainsMono-Variable", 99.98%, 102.02%, 30%)
+		)
+	),
 	"Playfair Display": (
 		dir: "google-playfair-display",
 		respaldo: serif,

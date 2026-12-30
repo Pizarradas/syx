@@ -8,9 +8,9 @@
 
 | Metric | Count |
 |---|---|
-| Total custom properties in runtime CSS | 1465 |
-| Official (SYX-prefixed) | 1403 |
-| Legacy (no SYX prefix) | 62 |
+| Total custom properties in runtime CSS | 1622 |
+| Official (SYX-prefixed) | 1559 |
+| Legacy (no SYX prefix) | 63 |
 
 ## Source vs Runtime Gaps
 
@@ -22,11 +22,11 @@ _Runtime CSS has official-prefix tokens not in tokens.json_
 **--component-* (1)**
 - `--component-token-chart-fill`
 
-## Legacy Vars (R07) — 62 found
+## Legacy Vars (R07) — 63 found
 
 | Lifecycle | Count | Action |
 |---|---|---|
-| 🔒 keep    | 62   | External dependency or intentional contract. No action. |
+| 🔒 keep    | 63   | External dependency or intentional contract. No action. |
 | 🔄 migrate | 0 | Has a SYX equivalent. Replace `var(old)` → `var(new)`. |
 | 🗑️ kill    | 0   | No reader. Remove from codebase. |
 | ❓ unknown | 0 | Not in contracts/legacy-map.json yet: decide and catalogue it. |
@@ -47,6 +47,6 @@ _Runtime CSS has official-prefix tokens not in tokens.json_
 
 _Each one excuses exactly one declaration, with its reason next to the code (`// syx-allow Rxx: …`)._
 
-- R03 `scss/base/_reset.scss:340` — no es movimiento, es el truco que retrasa 600000s el fondo de autofill de Chrome; el mixin lo apagaría con reduced-motion y volvería el destello
+- R03 `scss/base/_reset.scss:342` — no es movimiento, es el truco que retrasa 600000s el fondo de autofill de Chrome; el mixin lo apagaría con reduced-motion y volvería el destello
 - R03 `scss/utilities/_accessibility.scss:78` — es el apagado de movimiento en sí, ya dentro de reduced-motion; transition() solo añadiría la misma guarda otra vez
 

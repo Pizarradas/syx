@@ -70,4 +70,10 @@
   --semantic-letter-spacing-normal: var(--primitive-letter-spacing-normal);
   --semantic-letter-spacing-wide:   var(--primitive-letter-spacing-wide);
   --semantic-letter-spacing-wider:  var(--primitive-letter-spacing-wider);
+
+  // CAJA DE LOS ROTULILLOS
+  // ================================================
+  // Píldoras, epígrafes, etiquetas de cifra y cabeceras de código. Un tema
+  // que escriba en frase normal lo pone a `none`; el texto del HTML no cambia.
+  --semantic-text-transform-overline: uppercase;
 }

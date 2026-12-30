@@ -1,0 +1,207 @@
+// SITE TOKENS: EXAMPLE-01 · Indigo / Amber: cartel suizo
+// ================================================
+// Índigo a sangre, titular enorme a la izquierda y siete piezas geométricas a
+// la derecha, una por capa de tokens. Las tarjetas cuelgan de un filete, las
+// capas se leen en fila y el cierre es un bloque de ámbar.
+// Mismo HTML que los otros seis temas: solo cambian estos valores.
+// ================================================
+
+@use '../../abstracts/index' as *;
+@use 'marca-comun' as *;
+
+// El cierre, por modo: el bloque de color a sangre que de día funciona, de
+// noche deslumbra. En oscuro el color pasa del fondo a la letra.
+@mixin site-tokens-example-01-light {
+  --component-cta-bg: linear-gradient(oklch(0.80 0.165 75) 0 0);
+  --component-cta-color: oklch(0.20 0.06 277);
+  --component-cta-overline-color: oklch(0.20 0.06 277);
+  --component-cta-sub-color: oklch(0.26 0.07 277);
+  --component-cta-button-bg: oklch(0.20 0.06 277);
+  --component-cta-button-border: oklch(0.20 0.06 277);
+  --component-cta-button-color: oklch(1 0 0);
+  --component-cta-button-bg-hover: oklch(0.44 0.245 277);
+  --component-cta-button-border-hover: oklch(0.44 0.245 277);
+  --component-cta-button-color-hover: oklch(1 0 0);
+  --component-cta-focus-ring-color: oklch(0.20 0.06 277);
+  --component-cta-code-color: oklch(0.20 0.06 277);
+  --component-cta-code-border-color: oklch(0.20 0.06 277);
+}
+
+@mixin site-tokens-example-01-dark {
+  --component-cta-bg: linear-gradient(oklch(0.30 0.17 277) 0 0);
+  --component-cta-color: oklch(0.80 0.165 75);
+  --component-cta-overline-color: oklch(0.80 0.165 75);
+  --component-cta-sub-color: oklch(0.92 0.02 277);
+  --component-cta-button-bg: oklch(0.80 0.165 75);
+  --component-cta-button-border: oklch(0.80 0.165 75);
+  --component-cta-button-color: oklch(0.20 0.06 277);
+  --component-cta-button-bg-hover: oklch(0.88 0.13 82);
+  --component-cta-button-border-hover: oklch(0.88 0.13 82);
+  --component-cta-button-color-hover: oklch(0.20 0.06 277);
+  --component-cta-focus-ring-color: oklch(0.80 0.165 75);
+  --component-cta-code-color: oklch(0.92 0.02 277);
+  --component-cta-code-border-color: color-mix(in oklab, oklch(0.92 0.02 277) 45%, transparent);
+}
+
+@mixin site-tokens-example-01 {
+  :root {
+    @include site-rampa-marca;
+    --component-section-title-wrap: balance;
+    // El fundido de las tablas tapa con el color de la página, no con blanco.
+    --component-table-scroll-mask: var(--semantic-color-bg-secondary);
+
+    --component-section-title-font-size: clamp(2.1rem, 1.3rem + 3.4vw, 4.5rem);
+    --component-section-title-weight: var(--primitive-font-weight-bold);
+    --component-section-title-tracking: -0.035em;
+    --component-section-title-leading: 1.02;
+    --component-section-title-max-width: 16ch;
+    --component-section-align: start;
+    --component-section-justify: flex-start;
+    --component-section-header-margin-inline: 0 auto;
+    // Filete grueso sobre cada cabecera, y la entradilla en su propia columna.
+    --component-section-index-content: "";
+    --component-section-index-size: 0;
+    --component-section-index-gap: 0.75rem;
+    --component-section-tick-width: 0.375rem;
+    --component-section-tick-height: 0;
+    --component-section-tick-color: var(--semantic-color-border-strong);
+    --component-section-header-display-wide: grid;
+    --component-section-header-columns-wide: minmax(0, 1.6fr) minmax(0, 1fr);
+    --component-section-sub-column-wide: 2;
+    --component-section-sub-align-wide: end;
+    @include site-epigrafe-texto(var(--semantic-color-primary-text));
+
+    --component-feature-grid-columns-wide: repeat(3, minmax(0, 1fr));
+    --component-feature-grid-gap: 0 2.5rem;
+    --component-feature-grid-lead-odd-column-wide: 1 / -1;
+
+    @include site-superficie-marca(
+      $tinta: oklch(1 0 0), $tinta-2: oklch(1 0 0 / 0.86), $filete: oklch(1 0 0 / 0.36),
+      $acento: oklch(0.80 0.165 75), $sobre: oklch(0.20 0.06 277), $acento-2: oklch(0.88 0.13 82),
+      $velo: oklch(1 0 0 / 0.14)
+    );
+    --component-hero-bg: oklch(0.44 0.245 277);
+    --component-hero-backdrop: none;
+    --component-hero-stats-display: grid;
+    --component-hero-stats-columns: repeat(2, minmax(0, 1fr));
+    --component-hero-padding-block-end: clamp(2.5rem, 1.5rem + 3vw, 4.5rem);
+    --component-token-badge-padding-narrow: 0;
+    --component-feature-card-padding-narrow: 1.5rem 0 2rem;
+    --component-hero-padding-block-start: clamp(3rem, 2rem + 3vw, 5rem);
+    --component-hero-text-align: start;
+    --component-hero-justify: flex-start;
+    --component-hero-content-inline: 0 auto;
+    --component-hero-scroll-hint-align: flex-start;
+    --component-hero-headline-font-size: clamp(2.7rem, 1.2rem + 6vw, 6.6rem);
+    --component-hero-headline-weight: var(--primitive-font-weight-bold);
+    --component-hero-headline-leading: 0.96;
+    --component-hero-headline-tracking: -0.05em;
+    --component-hero-headline-gap: var(--semantic-space-layout-md);
+    --component-hero-headline-max-width: 11ch;
+    --component-hero-accent-bg: none;
+    --component-hero-accent-fill: oklch(0.82 0.16 77);
+    --component-hero-sub-max-width: 46ch;
+    --component-hero-columns-wide: minmax(0, 1.5fr) minmax(0, 0.8fr);
+    --component-hero-column-gap-wide: var(--semantic-space-layout-lg);
+    --component-hero-figure: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 480'%3E%3Crect x='0' y='0' width='120' height='120' fill='%23FFB340'/%3E%3Cpath d='M120 120h-120a120 120 0 0 1 120-120z' fill='%2316107A'/%3E%3Cpath d='M120 120v-120a120 120 0 0 1 120 120z' fill='%236C6BFF'/%3E%3Crect x='240' y='0' width='120' height='120' fill='%23FFFFFF'/%3E%3Ccircle cx='300' cy='60' r='38' fill='%23FFB340'/%3E%3Cpath d='M120 120v120a120 120 0 0 1-120-120z' fill='%23FFFFFF'/%3E%3Crect x='120' y='120' width='120' height='120' fill='%2316107A'/%3E%3Ccircle cx='180' cy='180' r='60' fill='%236C6BFF'/%3E%3Cpath d='M240 120h120a120 120 0 0 1-120 120z' fill='%236C6BFF'/%3E%3Crect x='0' y='240' width='120' height='120' fill='%236C6BFF'/%3E%3Cpath d='M0 240h120a120 120 0 0 1-120 120z' fill='%23FFFFFF'/%3E%3Cpath d='M240 360h-120a120 120 0 0 1 120-120z' fill='%23FFB340'/%3E%3Crect x='240' y='240' width='120' height='120' fill='%23FFB340'/%3E%3Cpath d='M360 240v120a120 120 0 0 1-120-120z' fill='%2316107A'/%3E%3Cpath d='M120 360v120a120 120 0 0 1-120-120z' fill='%23FFB340'/%3E%3Crect x='120' y='360' width='120' height='120' fill='%23FFFFFF'/%3E%3Cpath d='M120 480v-120a120 120 0 0 1 120 120z' fill='%236C6BFF'/%3E%3Ccircle cx='300' cy='420' r='60' fill='%23FFFFFF'/%3E%3C/svg%3E");
+    --component-hero-figure-display-wide: block;
+    --component-hero-figure-live-display-wide: block;
+    --component-hero-stack-display-wide: none;
+    --component-hero-figure-min-height: 34rem;
+    --component-hero-figure-row-span: 5;
+    --component-hero-figure-position: right center;
+    // Las cifras, a todo el ancho: una columna por dato.
+    --component-hero-stats-border-width: 0;
+    --component-hero-stats-display-wide: grid;
+    --component-hero-stats-columns-wide: repeat(5, 1fr);
+    --component-hero-stats-column-wide: 1 / -1;
+
+    --component-token-title-font-size: var(--component-section-title-font-size);
+    --component-token-title-weight: var(--component-section-title-weight);
+    --component-token-title-leading: var(--component-section-title-leading);
+    --component-token-title-tracking: -0.035em;
+    --component-token-diagram-direction-wide: row;
+    --component-token-layer-display-wide: flex;
+    --component-token-layer-flex-wide: 1 1 0;
+    --component-token-layer-border-width: 0;
+    --component-token-layer-padding: 2rem 1.25rem 1.5rem;
+    --component-token-layer-stripe-width: 100%;
+    --component-token-layer-stripe-bottom: calc(100% - 0.625rem);
+    --component-token-layer-shadow-hover: none;
+    --component-token-layer-title-font-size: var(--semantic-font-size-h6);
+    --component-token-step-radius: 0;
+    --component-token-step-margin-wide: auto;
+    --component-token-badge-align: start;
+    --component-token-badge-items: flex-start;
+    --component-token-badge-padding: 0 0 0.75rem;
+    --component-token-badge-radius: 0;
+    --component-token-badge-border-width: 0;
+    --component-token-connector-line-display-wide: none;
+    --component-token-connector-arrow-transform-wide: rotate(-90deg);
+    --component-token-connector-padding: 0.5rem;
+    --component-token-rule-margin: 2.5rem 0 0;
+    --component-token-rule-bg: transparent;
+    --component-token-rule-border-width: 0;
+    --component-token-rule-icon-radius: 0;
+    --component-token-code-padding: 0.375rem 0.625rem;
+    --component-token-code-gap: 0;
+
+    --component-layer-title-font-size: var(--component-section-title-font-size);
+    --component-layer-title-leading: var(--component-section-title-leading);
+    --component-layer-title-tracking: -0.035em;
+    --component-layer-columns-wide: 1fr 1.1fr;
+    --component-layer-visual-order-wide: -1;
+    --component-layer-item-border-width: 0 0 1px;
+    --component-layer-item-border-radius: 0;
+    --component-layer-item-gap: 0;
+    --component-layer-item-accent-width: 1.5rem;
+    --component-layer-item-shadow-hover: none;
+    --component-layer-utilities-bg: transparent;
+
+    // Siete muestras de color en fila, como un pantonario.
+    --component-theme-grid-columns-wide: repeat(7, minmax(0, 1fr));
+    --component-theme-card-swatch-height: clamp(5rem, 14vw, 15rem);
+    --component-theme-card-swatch-angle: 180deg;
+    --component-theme-card-border-width: 0;
+    --component-theme-card-border-radius: 0;
+    --component-theme-card-shadow-hover: none;
+    --component-theme-card-hover-lift: -0.5rem;
+
+    --component-cta-headline-font-size: clamp(2.1rem, 1.2rem + 4vw, 5rem);
+    --component-cta-headline-max-width: 14ch;
+    --component-cta-headline-weight: var(--primitive-font-weight-bold);
+    --component-cta-headline-tracking: -0.04em;
+    --component-cta-headline-leading: 1;
+    --component-cta-text-align: start;
+    --component-cta-justify: flex-start;
+    --component-cta-content-inline: 0 auto;
+    --component-cta-display-wide: grid;
+    --component-cta-columns-wide: minmax(0, 1.8fr) minmax(0, 1fr);
+    --component-cta-aside-column-wide: 2;
+    --component-cta-actions-row-wide: 2;
+    --component-cta-code-row-wide: 3;
+    --component-cta-decor-bg: transparent;
+    --component-cta-code-bg: transparent;
+    --component-cta-code-border-radius: 0;
+    --component-footer-bg: oklch(0.20 0.06 277);
+    --component-footer-border-width: 0;
+    --component-footer-credit-align: start;
+    --component-footer-credit-border-width: 0;
+
+    @include site-tokens-example-01-light;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      @include site-tokens-example-01-dark;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    @include site-tokens-example-01-dark;
+  }
+
+  :root[data-theme="light"] {
+    @include site-tokens-example-01-light;
+  }
+}

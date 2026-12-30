@@ -10,6 +10,8 @@ third-party material below. Each entry keeps its own license; the full text sits
 | Bebas Neue — Copyright 2019 The Bebas Neue Project Authors | `fonts/google-bebas-neue/` | SIL Open Font License 1.1 | `fonts/google-bebas-neue/LICENSE` |
 | DM Mono — Copyright 2020 The DM Mono Project Authors | `fonts/google-dm-mono/` | SIL Open Font License 1.1 | `fonts/google-dm-mono/LICENSE` |
 | Inter — Copyright 2016 The Inter Project Authors | `fonts/google-inter/` | SIL Open Font License 1.1 | `fonts/google-inter/LICENSE` |
+| Instrument Sans — Copyright 2022 The Instrument Sans Project Authors | `fonts/google-instrument-sans/` | SIL Open Font License 1.1 | `fonts/google-instrument-sans/LICENSE` |
+| JetBrains Mono — Copyright 2020 The JetBrains Mono Project Authors | `fonts/google-jetbrains-mono/` | SIL Open Font License 1.1 | `fonts/google-jetbrains-mono/LICENSE` |
 | Playfair Display — Copyright 2017 The Playfair Display Project Authors, Reserved Font Name "Playfair Display" | `fonts/google-playfair-display/` | SIL Open Font License 1.1 | `fonts/google-playfair-display/LICENSE` |
 | Space Grotesk — Copyright 2020 The Space Grotesk Project Authors | `fonts/google-space-grotesk/` | SIL Open Font License 1.1 | `fonts/google-space-grotesk/LICENSE` |
 | Syne — Copyright 2017 The Syne Project Authors | `fonts/google-syne/` | SIL Open Font License 1.1 | `fonts/google-syne/LICENSE` |

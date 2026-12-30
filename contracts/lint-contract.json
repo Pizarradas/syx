@@ -3,13 +3,13 @@
     "generator": "scripts/syx-validate.js"
   },
   "stats": {
-    "sourceTokens": 1129,
-    "runtimeTokens": 1465,
-    "officialRuntime": 1403,
-    "legacyRuntime": 62,
+    "sourceTokens": 1153,
+    "runtimeTokens": 1622,
+    "officialRuntime": 1559,
+    "legacyRuntime": 63,
     "phantomTokens": 0,
     "undocumentedTokens": 1,
-    "unusedTokens": 85
+    "unusedTokens": 87
   },
   "phantomTokens": [],
   "unusedRegistryTokens": [
@@ -29,7 +29,6 @@
     "--component-button-primary-bg",
     "--component-button-quaternary-bg",
     "--component-button-secondary-bg",
-    "--component-button-shadow-focus",
     "--component-button-tertiary-bg",
     "--component-check-color-checked",
     "--component-check-icon-image",
@@ -84,6 +83,7 @@
     "--component-switch-status-color-off",
     "--component-switch-status-color-on",
     "--component-switch-status-icon-filter",
+    "--semantic-bg-grid",
     "--semantic-border-radius-2xl",
     "--semantic-border-radius-xl",
     "--semantic-color-quinary-text",
@@ -92,6 +92,8 @@
     "--semantic-filter-secondary",
     "--semantic-filter-white",
     "--semantic-shadow-card",
+    "--semantic-shadow-hard",
+    "--semantic-shadow-hard-lg",
     "--semantic-shadow-inner",
     "--semantic-shadow-xl",
     "--semantic-shadow-xs",
@@ -591,6 +593,23 @@
       "status": "keep",
       "recommendation": "Keep — Iconos de Lucide como data URI, generados por scripts/build-lucide-tokens.js: una biblioteca externa con su propio prefijo, que los componentes leen como asset (R11 los admite como --icon-*)."
     },
+    "--_layer-step": {
+      "value": "6",
+      "usedInSelectors": [
+        ".org-home-layers__stack-item--utilities",
+        ".org-home-layers__stack-item--organisms",
+        ".org-home-layers__stack-item--molecules",
+        ".org-home-layers__stack-item--atoms",
+        ".org-home-layers__stack-item--tokens",
+        ".org-home-layers__stack-item--base",
+        ".org-home-layers__stack-item--reset",
+        ".org-home-tokens__layer--theme",
+        ".org-home-tokens__layer--semantic",
+        ".org-home-tokens__layer--component"
+      ],
+      "status": "keep",
+      "recommendation": "Keep — Prefijo de variable LOCAL de un componente (convención CSS): no sale de su selector ni es API. Hoy, --_layer-hue en las capas de la home (scss/site/_home-tokens.scss)."
+    },
     "--_layer-hue": {
       "value": "var(--component-token-primitive-accent)",
       "usedInSelectors": [
@@ -617,7 +636,7 @@
     {
       "rule": "R03",
       "file": "scss/base/_reset.scss",
-      "line": 340,
+      "line": 342,
       "why": "no es movimiento, es el truco que retrasa 600000s el fondo de autofill de Chrome; el mixin lo apagaría con reduced-motion y volvería el destello"
     },
     {

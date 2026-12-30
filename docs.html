@@ -94,7 +94,7 @@
       font-size: .625rem;
       font-weight: 700;
       letter-spacing: .1em;
-      text-transform: uppercase;
+      text-transform: var(--semantic-text-transform-overline);
       color: var(--semantic-color-text-secondary);
       padding: 0 1rem .375rem 1rem;
       margin-bottom: .25rem;
@@ -122,7 +122,7 @@
     }
 
     .docs-sidebar__link.is-active {
-      color: var(--semantic-color-primary);
+      color: var(--semantic-color-primary-text);
       border-left-color: var(--semantic-color-primary);
       font-weight: 600;
       background: var(--semantic-color-bg-secondary);
@@ -168,8 +168,8 @@
       font-size: .6875rem;
       font-weight: 700;
       letter-spacing: .1em;
-      text-transform: uppercase;
-      color: var(--semantic-color-primary);
+      text-transform: var(--semantic-text-transform-overline);
+      color: var(--semantic-color-primary-text);
       background: var(--semantic-color-bg-secondary);
       border: 1px solid var(--semantic-color-primary);
       border-radius: 999px;
@@ -228,7 +228,7 @@
       font-size: .6875rem;
       font-weight: 700;
       letter-spacing: .08em;
-      text-transform: uppercase;
+      text-transform: var(--semantic-text-transform-overline);
       padding: .25rem .625rem;
       border-radius: .25rem;
       white-space: nowrap;
@@ -4079,7 +4079,7 @@ scss/organisms/_site-header.scss</code></pre>
                   <tr><th class="atom-table__th" scope="row">Modifiers</th><td class="atom-table__td"><code>atom-pill--danger</code> <code>atom-pill--dark</code> <code>atom-pill--neutral</code> <code>atom-pill--primary</code> <code>atom-pill--secondary</code> <code>atom-pill--subtle</code> <code>atom-pill--success</code> <code>atom-pill--warning</code></td></tr>
                   <tr><th class="atom-table__th" scope="row">Elements</th><td class="atom-table__td"><span class="syx-text-gray">—</span></td></tr>
                   <tr><th class="atom-table__th" scope="row">States</th><td class="atom-table__td"><span class="syx-text-gray">—</span></td></tr>
-                  <tr><th class="atom-table__th" scope="row">Tokens</th><td class="atom-table__td"><details class="mol-disclosure"><summary class="mol-disclosure__summary">26 component tokens</summary><div class="mol-disclosure__content"><code>--component-pill-border-radius</code> <code>--component-pill-border-style</code> <code>--component-pill-border-width</code> <code>--component-pill-danger-bg</code> <code>--component-pill-danger-color</code> <code>--component-pill-dark-bg</code> <code>--component-pill-dark-border-color</code> <code>--component-pill-dark-color</code> <code>--component-pill-gap</code> <code>--component-pill-line-height</code> <code>--component-pill-neutral-bg</code> <code>--component-pill-neutral-border-color</code> <code>--component-pill-neutral-color</code> <code>--component-pill-primary-bg</code> <code>--component-pill-primary-border-color</code> <code>--component-pill-primary-color</code> <code>--component-pill-secondary-bg</code> <code>--component-pill-secondary-border-color</code> <code>--component-pill-secondary-color</code> <code>--component-pill-subtle-bg</code> <code>--component-pill-subtle-border-color</code> <code>--component-pill-subtle-color</code> <code>--component-pill-success-bg</code> <code>--component-pill-success-color</code> <code>--component-pill-warning-bg</code> <code>--component-pill-warning-color</code></div></details></td></tr>
+                  <tr><th class="atom-table__th" scope="row">Tokens</th><td class="atom-table__td"><details class="mol-disclosure"><summary class="mol-disclosure__summary">29 component tokens</summary><div class="mol-disclosure__content"><code>--component-pill-border-radius</code> <code>--component-pill-border-style</code> <code>--component-pill-border-width</code> <code>--component-pill-danger-bg</code> <code>--component-pill-danger-color</code> <code>--component-pill-dark-bg</code> <code>--component-pill-dark-border-color</code> <code>--component-pill-dark-color</code> <code>--component-pill-font-weight</code> <code>--component-pill-gap</code> <code>--component-pill-line-height</code> <code>--component-pill-neutral-bg</code> <code>--component-pill-neutral-border-color</code> <code>--component-pill-neutral-color</code> <code>--component-pill-padding-block</code> <code>--component-pill-padding-inline</code> <code>--component-pill-primary-bg</code> <code>--component-pill-primary-border-color</code> <code>--component-pill-primary-color</code> <code>--component-pill-secondary-bg</code> <code>--component-pill-secondary-border-color</code> <code>--component-pill-secondary-color</code> <code>--component-pill-subtle-bg</code> <code>--component-pill-subtle-border-color</code> <code>--component-pill-subtle-color</code> <code>--component-pill-success-bg</code> <code>--component-pill-success-color</code> <code>--component-pill-warning-bg</code> <code>--component-pill-warning-color</code></div></details></td></tr>
                   <tr><th class="atom-table__th" scope="row">Accessibility</th><td class="atom-table__td">Static text, no role, not interactive (if it is clickable it is atom-btn). The state is in the words, never only in the colour. A count that updates needs an aria-live container. No JS.</td></tr>
                   <tr><th class="atom-table__th" scope="row">JavaScript</th><td class="atom-table__td"><span class="syx-text-gray">None — CSS only.</span></td></tr>
                 </tbody>
@@ -4208,7 +4208,7 @@ scss/organisms/_site-header.scss</code></pre>
                   <tr><th class="atom-table__th" scope="row">Modifiers</th><td class="atom-table__td"><code>atom-stat--accent</code> <code>atom-stat--light</code></td></tr>
                   <tr><th class="atom-table__th" scope="row">Elements</th><td class="atom-table__td"><code>atom-stat__label</code> <code>atom-stat__number</code></td></tr>
                   <tr><th class="atom-table__th" scope="row">States</th><td class="atom-table__td"><span class="syx-text-gray">—</span></td></tr>
-                  <tr><th class="atom-table__th" scope="row">Tokens</th><td class="atom-table__td"><span class="syx-text-gray">—</span></td></tr>
+                  <tr><th class="atom-table__th" scope="row">Tokens</th><td class="atom-table__td"><details class="mol-disclosure"><summary class="mol-disclosure__summary">7 component tokens</summary><div class="mol-disclosure__content"><code>--component-stat-align</code> <code>--component-stat-border-color</code> <code>--component-stat-border-width</code> <code>--component-stat-direction</code> <code>--component-stat-number-font-size</code> <code>--component-stat-padding</code> <code>--component-stat-text-align</code></div></details></td></tr>
                   <tr><th class="atom-table__th" scope="row">Accessibility</th><td class="atom-table__td">Static. The explaining word is visible text next to the number; if the number animates, the final value is in the DOM from the start. No JS.</td></tr>
                   <tr><th class="atom-table__th" scope="row">JavaScript</th><td class="atom-table__td"><span class="syx-text-gray">None — CSS only.</span></td></tr>
                 </tbody>
@@ -4562,7 +4562,7 @@ scss/organisms/_site-header.scss</code></pre>
                   <tr><th class="atom-table__th" scope="row">Modifiers</th><td class="atom-table__td"><span class="syx-text-gray">—</span></td></tr>
                   <tr><th class="atom-table__th" scope="row">Elements</th><td class="atom-table__td"><code>mol-feature-card__body</code> <code>mol-feature-card__cta</code> <code>mol-feature-card__title</code></td></tr>
                   <tr><th class="atom-table__th" scope="row">States</th><td class="atom-table__td"><code>:hover</code></td></tr>
-                  <tr><th class="atom-table__th" scope="row">Tokens</th><td class="atom-table__td"><details class="mol-disclosure"><summary class="mol-disclosure__summary">10 component tokens</summary><div class="mol-disclosure__content"><code>--component-feature-card-bg</code> <code>--component-feature-card-border-color</code> <code>--component-feature-card-border-color-hover</code> <code>--component-feature-card-border-radius</code> <code>--component-feature-card-border-style</code> <code>--component-feature-card-border-width</code> <code>--component-feature-card-hover-lift</code> <code>--component-feature-card-row-span</code> <code>--component-feature-card-shadow</code> <code>--component-feature-card-shadow-hover</code></div></details></td></tr>
+                  <tr><th class="atom-table__th" scope="row">Tokens</th><td class="atom-table__td"><details class="mol-disclosure"><summary class="mol-disclosure__summary">18 component tokens</summary><div class="mol-disclosure__content"><code>--component-feature-card-bg</code> <code>--component-feature-card-bg-image</code> <code>--component-feature-card-body-color</code> <code>--component-feature-card-border-color</code> <code>--component-feature-card-border-color-hover</code> <code>--component-feature-card-border-radius</code> <code>--component-feature-card-border-style</code> <code>--component-feature-card-border-width</code> <code>--component-feature-card-columns-wide</code> <code>--component-feature-card-hover-lift</code> <code>--component-feature-card-padding</code> <code>--component-feature-card-row-span</code> <code>--component-feature-card-row-span-wide</code> <code>--component-feature-card-shadow</code> <code>--component-feature-card-shadow-hover</code> <code>--component-feature-card-title-color</code> <code>--component-feature-card-title-font-size</code> <code>--component-feature-card-title-transform</code></div></details></td></tr>
                   <tr><th class="atom-table__th" scope="row">Accessibility</th><td class="atom-table__td">&lt;article&gt; with a real heading. Only the CTA link is focusable (system ring); the card mirrors it with :focus-within. Icon aria-hidden. No JS.</td></tr>
                   <tr><th class="atom-table__th" scope="row">JavaScript</th><td class="atom-table__td"><span class="syx-text-gray">None — CSS only.</span></td></tr>
                 </tbody>
@@ -4853,7 +4853,7 @@ initTooltips(container);</code></pre></td></tr>
                   <tr><th class="atom-table__th" scope="row">Elements</th><td class="atom-table__td"><code>org-site-header__actions</code> <code>org-site-header__brand</code> <code>org-site-header__burger</code> <code>org-site-header__burger-line</code> <code>org-site-header__darkmode</code> <code>org-site-header__nav</code> <code>org-site-header__theme-select</code> <code>org-site-nav-drawer__link</code> <code>org-site-nav-drawer__theme</code></td></tr>
                   <tr><th class="atom-table__th" scope="row">States</th><td class="atom-table__td"><code>.is-scrolled</code> <code>:focus-visible</code> <code>:hover</code></td></tr>
                   <tr><th class="atom-table__th" scope="row">Composes</th><td class="atom-table__td"><code>atom-btn</code> <code>atom-icon</code> <code>atom-select</code></td></tr>
-                  <tr><th class="atom-table__th" scope="row">Tokens</th><td class="atom-table__td"><details class="mol-disclosure"><summary class="mol-disclosure__summary">7 component tokens</summary><div class="mol-disclosure__content"><code>--component-header-control-border-width</code> <code>--component-header-control-height</code> <code>--component-header-control-radius</code> <code>--component-header-overlay-z-index</code> <code>--component-header-z-index</code> <code>--component-section-padding-inline</code> <code>--component-sidenav-z-index</code></div></details></td></tr>
+                  <tr><th class="atom-table__th" scope="row">Tokens</th><td class="atom-table__td"><details class="mol-disclosure"><summary class="mol-disclosure__summary">11 component tokens</summary><div class="mol-disclosure__content"><code>--component-header-control-border-width</code> <code>--component-header-control-height</code> <code>--component-header-control-radius</code> <code>--component-header-overlay-z-index</code> <code>--component-header-z-index</code> <code>--component-section-padding-inline</code> <code>--component-sidenav-z-index</code> <code>--component-site-header-border-color</code> <code>--component-site-header-border-width</code> <code>--component-site-header-nav-tracking</code> <code>--component-site-header-nav-transform</code></div></details></td></tr>
                   <tr><th class="atom-table__th" scope="row">Accessibility</th><td class="atom-table__td">&lt;header&gt; with a labelled desktop &lt;nav&gt; and a separately labelled drawer &lt;nav&gt;. Burger: &lt;button type=&quot;button&quot;&gt; with aria-controls (drawer id), aria-expanded and aria-label. js/syx-site-nav.js: closed drawer is inert (and visibility: hidden in CSS); opening moves focus to its first link and makes the rest of the page inert; Escape or the burger closes it and returns focus to the burger. The overlay is aria-hidden.</td></tr>
                   <tr><th class="atom-table__th" scope="row">JavaScript</th><td class="atom-table__td"><code>js/syx-site-nav.js</code><pre class="atom-code syx-mt-2 syx-mb-0" tabindex="0" role="group" aria-label="Import js/syx-site-nav.js"><code>import 'syx-design-system/js/syx-site-nav.js';
 // markup rendered later:

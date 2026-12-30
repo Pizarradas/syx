@@ -28,7 +28,7 @@
       align-items: center;
 
       @include breakpoint(tablet) {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: var(--component-layer-columns-wide);
       }
     }
 
@@ -43,11 +43,13 @@
 
       .org-home-layers__title {
         font-family: var(--semantic-font-family-heading);
-        font-size: clamp(1.75rem, 4vw, 2.75rem);
-        line-height: var(--semantic-line-height-heading);
+        font-size: var(--component-layer-title-font-size);
+        line-height: var(--component-layer-title-leading);
+        text-wrap: var(--component-section-title-wrap);
         font-weight: var(--semantic-font-weight-black);
         color: var(--semantic-color-text-primary);
-        letter-spacing: -0.025em;
+        letter-spacing: var(--component-layer-title-tracking);
+        text-transform: var(--component-section-title-transform);
         margin: 0 0 var(--semantic-space-component-md);
       }
 
@@ -64,6 +66,12 @@
       display: flex;
       flex-direction: column;
       gap: var(--component-layer-item-gap);
+
+      // La pila no lleva nada enfocable, así que cambiarla de lado no altera el
+      // orden de tabulación.
+      @include breakpoint(tablet) {
+        order: var(--component-layer-visual-order-wide);
+      }
     }
 
     // &__stack-item — individual layer bar
@@ -80,6 +88,8 @@
         box-shadow var(--semantic-duration-base) var(--semantic-easing-standard)
       );
       gap: var(--semantic-space-component-sm);
+      // Pirámide: cada capa entra un paso más por los dos lados que la de abajo.
+      margin-inline: calc(var(--_layer-step, 0) * var(--component-layer-item-indent));
 
       &:hover {
         box-shadow: var(--component-layer-item-shadow-hover);
@@ -102,37 +112,44 @@
 
       // Colored left accent bar per layer
       &--utilities {
+        --_layer-step: 6;
         border-inline-start: var(--component-layer-item-accent-width) solid var(--component-layer-utilities-accent);
         background-color: var(--component-layer-utilities-bg);
         .org-home-layers__stack-item-name { color: var(--component-layer-utilities-color); }
       }
 
       &--organisms {
+        --_layer-step: 5;
         border-inline-start: var(--component-layer-item-accent-width) solid var(--component-layer-organisms-accent);
         .org-home-layers__stack-item-name { color: var(--component-layer-organisms-color); }
       }
 
       &--molecules {
+        --_layer-step: 4;
         border-inline-start: var(--component-layer-item-accent-width) solid var(--component-layer-molecules-accent);
         .org-home-layers__stack-item-name { color: var(--component-layer-molecules-color); }
       }
 
       &--atoms {
+        --_layer-step: 3;
         border-inline-start: var(--component-layer-item-accent-width) solid var(--component-layer-atoms-accent);
         .org-home-layers__stack-item-name { color: var(--component-layer-atoms-color); }
       }
 
       &--tokens {
+        --_layer-step: 2;
         border-inline-start: var(--component-layer-item-accent-width) solid var(--component-layer-tokens-accent);
         .org-home-layers__stack-item-name { color: var(--component-layer-tokens-color); }
       }
 
       &--base {
+        --_layer-step: 1;
         border-inline-start: var(--component-layer-item-accent-width) solid var(--component-layer-base-accent);
         .org-home-layers__stack-item-name { color: var(--component-layer-base-color); }
       }
 
       &--reset {
+        --_layer-step: 0;
         border-inline-start: var(--component-layer-item-accent-width) solid var(--component-layer-reset-accent);
         .org-home-layers__stack-item-name { color: var(--component-layer-reset-color); }
       }
@@ -145,7 +162,7 @@
       text-align: var(--component-section-align);
       margin-block-start: var(--semantic-space-component-md);
       letter-spacing: var(--semantic-letter-spacing-wide);
-      text-transform: uppercase;
+      text-transform: var(--semantic-text-transform-overline);
     }
   }
 

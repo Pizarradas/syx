@@ -1,0 +1,154 @@
+// SITE TOKENS: EXAMPLE-06 · Cyber: panel de instrumentos
+// ================================================
+// Espacio profundo en los dos modos, suelo de rejilla en fuga y la pila de capas
+// en neón. Las características llevan corchetes de mira, las etiquetas van en
+// monoespaciada y las capas se leen en fila, como una cadena de señal.
+// Mismo HTML que los otros seis temas: solo cambian estos valores.
+// ================================================
+
+@use '../../abstracts/index' as *;
+@use 'marca-comun' as *;
+
+@mixin site-tokens-example-06 {
+  :root {
+    @include site-rampa-marca;
+    --component-section-title-wrap: balance;
+    // El fundido de las tablas tapa con el color de la página, no con blanco.
+    --component-table-scroll-mask: var(--semantic-color-bg-secondary);
+
+    --component-section-title-font-size: clamp(1.9rem, 1.3rem + 2.6vw, 3.6rem);
+    --component-section-title-weight: var(--primitive-font-weight-medium);
+    --component-section-title-tracking: -0.045em;
+    --component-section-title-leading: 1.04;
+    --component-section-title-max-width: 20ch;
+    --component-section-align: start;
+    --component-section-justify: flex-start;
+    --component-section-header-margin-inline: 0 auto;
+    --component-section-index-content: "// " counter(syx-section, decimal-leading-zero);
+    --component-section-index-color: var(--semantic-color-secondary-text);
+    --component-section-index-gap: 0.5rem;
+    --component-section-tick-width: 1px;
+    --component-section-tick-height: 0.5rem;
+    --component-section-tick-color: var(--semantic-color-primary-strong);
+    --component-section-header-display-wide: grid;
+    --component-section-header-columns-wide: minmax(0, 1.4fr) minmax(0, 1fr);
+    --component-section-sub-column-wide: 2;
+    --component-section-sub-align-wide: end;
+    @include site-epigrafe-texto(var(--semantic-color-primary-text));
+
+    --component-feature-grid-lead-odd-column-wide: 1 / -1;
+
+    @include site-superficie-marca(
+      $tinta: oklch(0.965 0.018 205), $tinta-2: oklch(0.84 0.035 215), $filete: oklch(0.84 0.145 195 / 0.4),
+      $acento: oklch(0.84 0.145 195), $sobre: oklch(0.125 0.025 265), $acento-2: oklch(0.91 0.10 195),
+      $velo: oklch(0.84 0.145 195 / 0.14)
+    );
+    --component-hero-bg: oklch(0.125 0.025 265);
+    --component-hero-backdrop:
+      linear-gradient(to bottom, oklch(0.125 0.025 265) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 60% at 82% 40%, oklch(0.50 0.24 300 / 0.45), transparent),
+      repeating-linear-gradient(to right, oklch(0.84 0.145 195 / 0.16) 0 1px, transparent 1px 4rem),
+      repeating-linear-gradient(to bottom, oklch(0.84 0.145 195 / 0.16) 0 1px, transparent 1px 4rem);
+    --component-hero-backdrop-width: 100%;
+    --component-hero-backdrop-height: 100%;
+    --component-hero-backdrop-left: 0;
+    --component-hero-backdrop-translate: none;
+    --component-hero-stats-display: grid;
+    --component-hero-stats-columns: repeat(2, minmax(0, 1fr));
+    --component-hero-padding-block-end: clamp(2.5rem, 1.5rem + 3vw, 4.5rem);
+    --component-token-badge-padding-narrow: 0;
+    --component-hero-padding-block-start: clamp(3rem, 2rem + 3vw, 5rem);
+    --component-hero-text-align: start;
+    --component-hero-justify: flex-start;
+    --component-hero-content-inline: 0 auto;
+    --component-hero-scroll-hint-align: flex-start;
+    --component-hero-headline-font-size: clamp(2.6rem, 1.4rem + 4.8vw, 5.5rem);
+    --component-hero-headline-weight: var(--primitive-font-weight-medium);
+    --component-hero-headline-leading: 0.98;
+    --component-hero-headline-tracking: -0.055em;
+    --component-hero-headline-max-width: 14ch;
+    --component-hero-accent-bg: linear-gradient(100deg, oklch(0.84 0.145 195), oklch(0.74 0.17 305));
+    --component-hero-sub-max-width: 50ch;
+    --component-hero-stats-border-width: 0;
+    --component-hero-stats-display-wide: grid;
+    --component-hero-stats-columns-wide: repeat(5, 1fr);
+    --component-hero-stats-column-wide: 1 / -1;
+    --component-hero-columns-wide: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    --component-hero-column-gap-wide: var(--semantic-space-layout-lg);
+    --component-hero-figure-display-wide: block;
+    --component-hero-figure-row-span: 5;
+    --component-hero-stack-ink: oklch(0.84 0.145 195);
+    --component-hero-stack-accent: oklch(0.78 0.17 305);
+    --component-hero-stack-guide: oklch(0.84 0.145 195 / 0.45);
+    --component-hero-stack-surface: oklch(0.165 0.034 265);
+    --component-hero-stack-hatch: oklch(0.84 0.145 195 / 0.28);
+    --component-hero-stack-label: oklch(0.84 0.035 215);
+
+    --component-token-title-font-size: var(--component-section-title-font-size);
+    --component-token-title-weight: var(--component-section-title-weight);
+    --component-token-title-leading: var(--component-section-title-leading);
+    --component-token-title-tracking: -0.045em;
+    --component-token-layer-title-weight: var(--primitive-font-weight-medium);
+    --component-token-diagram-direction-wide: row;
+    --component-token-layer-display-wide: flex;
+    --component-token-layer-flex-wide: 1 1 0;
+    --component-token-layer-border-width: 1px;
+    --component-token-layer-padding: 1.75rem 1.25rem 1.25rem;
+    --component-token-layer-stripe-width: 100%;
+    --component-token-layer-stripe-bottom: calc(100% - 2px);
+    --component-token-layer-hover-lift: 0;
+    --component-token-layer-shadow-hover: 0 0 2rem -0.5rem var(--semantic-color-primary);
+    --component-token-step-radius: 0;
+    --component-token-step-margin-wide: auto;
+    --component-token-badge-align: start;
+    --component-token-badge-items: flex-start;
+    --component-token-badge-padding: 0 0 0.75rem;
+    --component-token-badge-radius: 0;
+    --component-token-badge-border-width: 0;
+    --component-token-connector-line-display-wide: none;
+    --component-token-connector-arrow-transform-wide: rotate(-90deg);
+    --component-token-connector-padding: 0.5rem;
+    --component-token-rule-margin: 2rem 0 0;
+    --component-token-rule-border-width: 1px;
+    --component-token-rule-icon-radius: 0;
+    --component-token-code-padding: 0.375rem 0.625rem;
+    --component-token-code-gap: 0;
+
+    --component-layer-title-font-size: var(--component-section-title-font-size);
+    --component-layer-title-leading: var(--component-section-title-leading);
+    --component-layer-title-tracking: -0.045em;
+    --component-layer-columns-wide: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    --component-layer-item-gap: 0.25rem;
+    --component-layer-item-border-radius: 0;
+    --component-layer-item-accent-width: 0.375rem;
+    --component-layer-item-shadow-hover: 0 0 1.5rem -0.25rem var(--semantic-color-primary);
+
+    --component-theme-grid-columns-wide: repeat(7, minmax(0, 1fr));
+    --component-theme-card-swatch-height: clamp(5rem, 9vw, 9rem);
+    --component-theme-card-border-radius: 0;
+    --component-theme-card-border-color: var(--semantic-color-border-default);
+
+    @include site-cierre-oscuro($bg: oklch(0.125 0.025 265), $tinta: oklch(0.965 0.018 205), $tinta-2: oklch(0.84 0.035 215), $acento: oklch(0.84 0.145 195), $sobre: oklch(0.125 0.025 265));
+    --component-cta-bg:
+      radial-gradient(ellipse 45% 90% at 100% 100%, oklch(0.50 0.24 300 / 0.55), transparent),
+      radial-gradient(ellipse 45% 90% at 0% 0%, oklch(0.48 0.085 205 / 0.7), transparent),
+      linear-gradient(oklch(0.125 0.025 265) 0 0);
+    --component-cta-border-block-width: 1px;
+    --component-cta-border-color: oklch(0.84 0.145 195);
+    --component-cta-headline-font-size: clamp(1.9rem, 1.2rem + 3.2vw, 4rem);
+    --component-cta-headline-max-width: 18ch;
+    --component-cta-headline-weight: var(--primitive-font-weight-medium);
+    --component-cta-headline-tracking: -0.045em;
+    --component-cta-text-align: start;
+    --component-cta-justify: flex-start;
+    --component-cta-content-inline: 0 auto;
+    --component-cta-display-wide: grid;
+    --component-cta-columns-wide: minmax(0, 1.6fr) minmax(0, 1fr);
+    --component-cta-aside-column-wide: 2;
+    --component-cta-actions-row-wide: 2;
+    --component-cta-code-row-wide: 3;
+    --component-footer-bg: oklch(0.125 0.025 265);
+    --component-footer-border-width: 0;
+    --component-footer-credit-align: start;
+  }
+}
