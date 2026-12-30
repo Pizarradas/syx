@@ -9,6 +9,29 @@
 @use '../../abstracts/index' as *;
 @use 'marca-comun' as *;
 
+// Los bloques de color a sangre, por modo: de día funcionan y de noche
+// deslumbran. En oscuro el fondo baja a la versión honda del mismo color y el
+// tono vivo queda para los detalles.
+@mixin site-tokens-example-03-light {
+  --component-cta-bg: linear-gradient(oklch(0.53 0.185 25) 0 0);
+  --component-cta-overline-color: oklch(0.985 0.012 65);
+  --component-cta-button-bg: oklch(0.985 0.012 65);
+  --component-cta-button-border: oklch(0.985 0.012 65);
+  --component-cta-button-bg-hover: oklch(0.22 0.035 40);
+  --component-cta-button-border-hover: oklch(0.22 0.035 40);
+  --component-cta-button-color-hover: oklch(0.985 0.012 65);
+}
+
+@mixin site-tokens-example-03-dark {
+  --component-cta-bg: linear-gradient(oklch(0.27 0.085 25) 0 0);
+  --component-cta-overline-color: oklch(0.80 0.11 32);
+  --component-cta-button-bg: oklch(0.72 0.155 28);
+  --component-cta-button-border: oklch(0.72 0.155 28);
+  --component-cta-button-bg-hover: oklch(0.985 0.012 65);
+  --component-cta-button-border-hover: oklch(0.985 0.012 65);
+  --component-cta-button-color-hover: oklch(0.22 0.035 40);
+}
+
 @mixin site-tokens-example-03 {
   :root {
     @include site-rampa-marca;
@@ -122,9 +145,7 @@
     --component-theme-card-shadow-hover: none;
     --component-theme-card-hover-lift: -0.375rem;
 
-    --component-cta-bg: linear-gradient(oklch(0.53 0.185 25) 0 0);
     --component-cta-color: oklch(0.985 0.012 65);
-    --component-cta-overline-color: oklch(0.985 0.012 65);
     --component-cta-sub-color: oklch(0.985 0.012 65 / 0.94);
     --component-cta-headline-font-size: clamp(2.4rem, 1rem + 6vw, 6.75rem);
     --component-cta-headline-max-width: 14ch;
@@ -132,17 +153,28 @@
     --component-cta-headline-tracking: -0.04em;
     --component-cta-headline-leading: 0.98;
     --component-cta-decor-bg: transparent;
-    --component-cta-button-bg: oklch(0.985 0.012 65);
-    --component-cta-button-border: oklch(0.985 0.012 65);
     --component-cta-button-color: oklch(0.22 0.035 40);
-    --component-cta-button-bg-hover: oklch(0.22 0.035 40);
-    --component-cta-button-border-hover: oklch(0.22 0.035 40);
-    --component-cta-button-color-hover: oklch(0.985 0.012 65);
     --component-cta-focus-ring-color: oklch(0.985 0.012 65);
     --component-cta-code-bg: transparent;
     --component-cta-code-color: oklch(0.985 0.012 65);
     --component-cta-code-border-color: oklch(0.985 0.012 65 / 0.6);
     --component-cta-code-border-radius: 0;
     --component-footer-border-width: 0;
+
+    @include site-tokens-example-03-dark;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      @include site-tokens-example-03-dark;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    @include site-tokens-example-03-dark;
+  }
+
+  :root[data-theme="light"] {
+    @include site-tokens-example-03-light;
   }
 }

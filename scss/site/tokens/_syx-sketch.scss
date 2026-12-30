@@ -101,6 +101,21 @@
 
   --component-theme-card-bg: var(--semantic-color-bg-primary);
   --component-layer-item-bg: var(--semantic-color-bg-primary);
+
+  // SOBRE AZUL — portada, cierre y pie a sangre en el azul de marca. La acción
+  // principal, blanca con la letra en azul.
+  --component-hero-bg: var(--primitive-color-blue-500);
+  --component-brand-surface-button-primary-filled-bg: oklch(1 0 0);
+  --component-brand-surface-button-primary-filled-border: oklch(1 0 0);
+  --component-brand-surface-button-primary-filled-color: var(--primitive-color-blue-500);
+  --component-brand-surface-button-primary-filled-bg-hover: var(--primitive-color-blue-100);
+  --component-brand-surface-button-primary-filled-border-hover: var(--primitive-color-blue-100);
+  --component-brand-surface-button-primary-filled-color-hover: var(--primitive-color-blue-700);
+  --component-brand-surface-button-secondary-bg-hover: var(--primitive-color-blue-600);
+  --component-brand-surface-code-inline-bg: var(--primitive-color-blue-600);
+  --component-hero-stack-ink: var(--primitive-color-blue-100);
+  --component-hero-stack-surface: var(--primitive-color-blue-600);
+  --component-hero-stack-accent: oklch(1 0 0);
 }
 
 // MODO OSCURO
@@ -177,6 +192,22 @@
 
   --component-theme-card-bg: var(--semantic-color-bg-secondary);
   --component-layer-item-bg: var(--semantic-color-bg-secondary);
+
+  // SOBRE AZUL — un azul de marca a pantalla completa deslumbra de noche: el
+  // fondo baja a navy, un paso más claro que la página, y el azul de marca
+  // queda en la trama, la pila y la acción principal.
+  --component-hero-bg: var(--primitive-color-blue-900);
+  --component-brand-surface-button-primary-filled-bg: var(--primitive-color-blue-500);
+  --component-brand-surface-button-primary-filled-border: var(--primitive-color-blue-500);
+  --component-brand-surface-button-primary-filled-color: oklch(1 0 0);
+  --component-brand-surface-button-primary-filled-bg-hover: oklch(1 0 0);
+  --component-brand-surface-button-primary-filled-border-hover: oklch(1 0 0);
+  --component-brand-surface-button-primary-filled-color-hover: var(--primitive-color-blue-500);
+  --component-brand-surface-button-secondary-bg-hover: var(--primitive-color-blue-800);
+  --component-brand-surface-code-inline-bg: var(--primitive-color-blue-800);
+  --component-hero-stack-ink: var(--primitive-color-blue-300);
+  --component-hero-stack-surface: var(--primitive-color-blue-700);
+  --component-hero-stack-accent: oklch(1 0 0);
 }
 
 @mixin site-tokens-syx-sketch {
@@ -214,7 +245,9 @@
     // ================================================
     // SOBRE AZUL: portada, CTA y pie
     // ================================================
-    // Igual en los dos modos: el azul de la portada no cambia de noche.
+    // Lo común a los dos modos. De día, el azul de marca a sangre; de noche, su
+    // versión navy, con el azul de marca en la trama, la pila y el botón. El
+    // fondo y el botón van en los mixins de modo, arriba.
     // Contraste sobre #1E3AFF: blanco 6,76:1 · blanco al 88 % 5,5:1.
     --component-brand-surface-text-primary: oklch(1 0 0);
     --component-brand-surface-text-secondary: oklch(1 0 0 / 0.88);
@@ -223,18 +256,11 @@
     --component-brand-surface-shadow-focus: 0 0 0 0.1875rem oklch(1 0 0 / 0.45);
     --component-brand-surface-section-divider-color: oklch(1 0 0 / 0.24);
 
-    // La acción principal, blanca con la letra en azul; la secundaria, contorno.
-    --component-brand-surface-button-primary-filled-bg: oklch(1 0 0);
-    --component-brand-surface-button-primary-filled-border: oklch(1 0 0);
-    --component-brand-surface-button-primary-filled-color: var(--primitive-color-blue-500);
-    --component-brand-surface-button-primary-filled-bg-hover: var(--primitive-color-blue-100);
-    --component-brand-surface-button-primary-filled-border-hover: var(--primitive-color-blue-100);
-    --component-brand-surface-button-primary-filled-color-hover: var(--primitive-color-blue-700);
+    // La acción secundaria, contorno.
     --component-brand-surface-button-secondary-color: oklch(1 0 0);
     --component-brand-surface-button-secondary-border: oklch(1 0 0);
     --component-brand-surface-button-secondary-color-hover: oklch(1 0 0);
     --component-brand-surface-button-secondary-border-hover: oklch(1 0 0);
-    --component-brand-surface-button-secondary-bg-hover: var(--primitive-color-blue-600);
     --component-brand-surface-button-shadow-focus: 0 0 0 0.1875rem oklch(1 0 0 / 0.45);
     --component-brand-surface-pill-primary-bg: transparent;
     --component-brand-surface-pill-primary-color: oklch(1 0 0);
@@ -242,7 +268,6 @@
     --component-brand-surface-pill-neutral-bg: transparent;
     --component-brand-surface-pill-neutral-color: oklch(1 0 0);
     --component-brand-surface-pill-neutral-border-color: oklch(1 0 0 / 0.24);
-    --component-brand-surface-code-inline-bg: var(--primitive-color-blue-600);
     --component-brand-surface-code-inline-color: oklch(1 0 0);
     --component-brand-surface-code-inline-border-color: transparent;
 
@@ -250,11 +275,11 @@
     // PORTADA
     // ================================================
     // Texto a la izquierda y la pila de capas a la derecha, desde portátil.
-    --component-hero-bg: var(--primitive-color-blue-500);
     // Trama de semitono. Puntos en una red a 45°, de 19 px en la esquina a 1 px
-    // en el borde; negro al 24 % sobre el azul. Se dibuja anclada a la esquina
+    // en el borde, en un azul opaco que se ve en los dos modos: más hondo que el
+    // de marca de día, más vivo que el navy de noche. Se dibuja anclada a la esquina
     // superior derecha y no se estira.
-    --component-hero-backdrop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Csvg x='100%25' overflow='visible'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' opacity='.24'%3E%3Cpath stroke-width='1' d='M-8 104h0M-24 104h0M-32 96h0M-48 96h0M-56 88h0M-64 80h0M-72 72h0M-80 64h0M-88 56h0M-96 32h0M-96 48h0M-104 8h0M-104 24h0'/%3E%3Cpath stroke-width='2' d='M0 96h0M-16 96h0M-40 88h0M-48 80h0M-80 48h0M-88 40h0M-96 0h0M-96 16h0'/%3E%3Cpath stroke-width='3' d='M-8 88h0M-24 88h0M-32 80h0M-40 72h0M-56 72h0M-64 64h0M-72 40h0M-72 56h0M-80 32h0M-88 8h0M-88 24h0'/%3E%3Cpath stroke-width='4' d='M0 80h0M-8 72h0M-16 80h0M-24 72h0M-48 64h0M-56 56h0M-64 48h0M-72 8h0M-72 24h0M-80 0h0M-80 16h0'/%3E%3Cpath stroke-width='5' d='M0 64h0M-16 64h0M-32 64h0M-40 56h0M-48 48h0M-56 40h0M-64 0h0M-64 16h0M-64 32h0'/%3E%3Cpath stroke-width='6' d='M-8 56h0M-16 48h0M-24 56h0M-32 48h0M-40 40h0M-48 16h0M-48 32h0M-56 8h0M-56 24h0'/%3E%3Cpath stroke-width='7' d='M0 48h0M-8 40h0M-24 40h0M-32 32h0M-40 8h0M-40 24h0M-48 0h0'/%3E%3Cpath stroke-width='8' d='M0 32h0M-16 32h0M-24 24h0M-32 0h0M-32 16h0'/%3E%3Cpath stroke-width='9' d='M0 16h0M-8 24h0M-16 0h0M-16 16h0M-24 8h0'/%3E%3Cpath stroke-width='10' d='M-8 8h0'/%3E%3Cpath stroke-width='11' d='M0 0h0'/%3E%3C/g%3E%3C/svg%3E%3C/svg%3E");
+    --component-hero-backdrop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Csvg x='100%25' overflow='visible'%3E%3Cg fill='none' stroke='%23172CC2' stroke-linecap='round'%3E%3Cpath stroke-width='1' d='M-8 104h0M-24 104h0M-32 96h0M-48 96h0M-56 88h0M-64 80h0M-72 72h0M-80 64h0M-88 56h0M-96 32h0M-96 48h0M-104 8h0M-104 24h0'/%3E%3Cpath stroke-width='2' d='M0 96h0M-16 96h0M-40 88h0M-48 80h0M-80 48h0M-88 40h0M-96 0h0M-96 16h0'/%3E%3Cpath stroke-width='3' d='M-8 88h0M-24 88h0M-32 80h0M-40 72h0M-56 72h0M-64 64h0M-72 40h0M-72 56h0M-80 32h0M-88 8h0M-88 24h0'/%3E%3Cpath stroke-width='4' d='M0 80h0M-8 72h0M-16 80h0M-24 72h0M-48 64h0M-56 56h0M-64 48h0M-72 8h0M-72 24h0M-80 0h0M-80 16h0'/%3E%3Cpath stroke-width='5' d='M0 64h0M-16 64h0M-32 64h0M-40 56h0M-48 48h0M-56 40h0M-64 0h0M-64 16h0M-64 32h0'/%3E%3Cpath stroke-width='6' d='M-8 56h0M-16 48h0M-24 56h0M-32 48h0M-40 40h0M-48 16h0M-48 32h0M-56 8h0M-56 24h0'/%3E%3Cpath stroke-width='7' d='M0 48h0M-8 40h0M-24 40h0M-32 32h0M-40 8h0M-40 24h0M-48 0h0'/%3E%3Cpath stroke-width='8' d='M0 32h0M-16 32h0M-24 24h0M-32 0h0M-32 16h0'/%3E%3Cpath stroke-width='9' d='M0 16h0M-8 24h0M-16 0h0M-16 16h0M-24 8h0'/%3E%3Cpath stroke-width='10' d='M-8 8h0'/%3E%3Cpath stroke-width='11' d='M0 0h0'/%3E%3C/g%3E%3C/svg%3E%3C/svg%3E");
     --component-hero-backdrop-width: 100%;
     --component-hero-backdrop-height: 100%;
     --component-hero-backdrop-left: 0;
@@ -288,17 +313,14 @@
     --component-hero-columns-wide: minmax(0, 1fr) minmax(0, 0.62fr);
     --component-hero-column-gap-wide: var(--semantic-space-layout-lg);
     --component-hero-figure-display-wide: block;
-    --component-hero-stack-ink: var(--primitive-color-blue-100);
-    --component-hero-stack-accent: oklch(1 0 0);
     --component-hero-stack-guide: oklch(1 0 0 / 0.45);
-    --component-hero-stack-surface: var(--primitive-color-blue-600);
     --component-hero-stack-hatch: oklch(1 0 0 / 0.3);
     --component-hero-stack-label: var(--primitive-color-blue-100);
 
     // ================================================
     // CIERRE: CTA y pie, una sola superficie azul
     // ================================================
-    --component-cta-bg: var(--component-hero-backdrop), linear-gradient(var(--primitive-color-blue-500), var(--primitive-color-blue-500));
+    --component-cta-bg: var(--component-hero-backdrop), linear-gradient(var(--component-hero-bg), var(--component-hero-bg));
     --component-cta-color: oklch(1 0 0);
     --component-cta-overline-color: oklch(1 0 0 / 0.88);
     --component-cta-sub-color: oklch(1 0 0 / 0.88);
@@ -311,7 +333,7 @@
     --component-cta-code-border-radius: var(--semantic-border-radius-default);
     --component-cta-border-block-width: 0;
     --component-cta-border-color: transparent;
-    --component-footer-bg: var(--primitive-color-blue-500);
+    --component-footer-bg: var(--component-hero-bg);
     --component-footer-border-width: 0;
     --component-footer-border-color: transparent;
     --component-footer-credit-border-width: 0;
@@ -378,7 +400,7 @@
   // hasta donde empieza el texto.
   @include breakpoint(xl) {
     :root {
-      --component-hero-backdrop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Csvg x='100%25' overflow='visible'%3E%3Cg fill='none' stroke='%23000' stroke-linecap='round' opacity='.24'%3E%3Cpath stroke-width='1' d='M0 286h0M-26 286h0M-52 286h0M-91 273h0M-130 260h0M-143 247h0M-195 221h0M-208 208h0M-221 195h0M-247 143h0M-260 130h0M-273 91h0M-286 0h0M-286 26h0M-286 52h0'/%3E%3Cpath stroke-width='2' d='M-13 273h0M-39 273h0M-65 273h0M-104 260h0M-117 247h0M-156 234h0M-169 221h0M-182 208h0M-195 195h0M-208 182h0M-221 169h0M-234 156h0M-247 117h0M-260 104h0M-273 13h0M-273 39h0M-273 65h0'/%3E%3Cpath stroke-width='3' d='M0 260h0M-26 260h0M-52 260h0M-78 260h0M-91 247h0M-130 234h0M-143 221h0M-156 208h0M-208 156h0M-221 143h0M-234 130h0M-247 91h0M-260 0h0M-260 26h0M-260 52h0M-260 78h0'/%3E%3Cpath stroke-width='4' d='M-13 247h0M-39 247h0M-65 247h0M-78 234h0M-104 234h0M-117 221h0M-130 208h0M-169 195h0M-182 182h0M-195 169h0M-208 130h0M-221 117h0M-234 78h0M-234 104h0M-247 13h0M-247 39h0M-247 65h0'/%3E%3Cpath stroke-width='5' d='M0 234h0M-26 234h0M-52 234h0M-65 221h0M-91 221h0M-104 208h0M-143 195h0M-156 182h0M-169 169h0M-182 156h0M-195 143h0M-208 104h0M-221 65h0M-221 91h0M-234 0h0M-234 26h0M-234 52h0'/%3E%3Cpath stroke-width='6' d='M-13 221h0M-39 221h0M-78 208h0M-91 195h0M-117 195h0M-130 182h0M-143 169h0M-156 156h0M-169 143h0M-182 130h0M-195 91h0M-195 117h0M-208 78h0M-221 13h0M-221 39h0'/%3E%3Cpath stroke-width='7' d='M0 208h0M-26 208h0M-52 208h0M-65 195h0M-104 182h0M-117 169h0M-130 156h0M-143 143h0M-156 130h0M-169 117h0M-182 104h0M-195 65h0M-208 0h0M-208 26h0M-208 52h0'/%3E%3Cpath stroke-width='8' d='M-13 195h0M-26 182h0M-39 195h0M-52 182h0M-78 182h0M-91 169h0M-104 156h0M-117 143h0M-130 130h0M-143 117h0M-156 104h0M-169 91h0M-182 26h0M-182 52h0M-182 78h0M-195 13h0M-195 39h0'/%3E%3Cpath stroke-width='9' d='M0 182h0M-13 169h0M-39 169h0M-65 169h0M-78 156h0M-91 143h0M-143 91h0M-156 78h0M-169 13h0M-169 39h0M-169 65h0M-182 0h0'/%3E%3Cpath stroke-width='10' d='M0 156h0M-26 156h0M-52 156h0M-65 143h0M-78 130h0M-104 130h0M-117 117h0M-130 78h0M-130 104h0M-143 65h0M-156 0h0M-156 26h0M-156 52h0'/%3E%3Cpath stroke-width='11' d='M-13 143h0M-39 143h0M-52 130h0M-65 117h0M-91 117h0M-104 104h0M-117 65h0M-117 91h0M-130 52h0M-143 13h0M-143 39h0'/%3E%3Cpath stroke-width='12' d='M0 130h0M-13 117h0M-26 130h0M-39 117h0M-78 104h0M-91 91h0M-104 78h0M-117 13h0M-117 39h0M-130 0h0M-130 26h0'/%3E%3Cpath stroke-width='13' d='M0 104h0M-26 104h0M-52 104h0M-65 91h0M-78 78h0M-91 65h0M-104 0h0M-104 26h0M-104 52h0'/%3E%3Cpath stroke-width='14' d='M-13 91h0M-26 78h0M-39 91h0M-52 78h0M-65 65h0M-78 26h0M-78 52h0M-91 13h0M-91 39h0'/%3E%3Cpath stroke-width='15' d='M0 78h0M-13 65h0M-39 65h0M-52 52h0M-65 13h0M-65 39h0M-78 0h0'/%3E%3Cpath stroke-width='16' d='M0 52h0M-26 52h0M-39 39h0M-52 0h0M-52 26h0'/%3E%3Cpath stroke-width='17' d='M-13 39h0M-26 26h0M-39 13h0'/%3E%3Cpath stroke-width='18' d='M0 26h0M-13 13h0M-26 0h0'/%3E%3Cpath stroke-width='19' d='M0 0h0'/%3E%3C/g%3E%3C/svg%3E%3C/svg%3E");
+      --component-hero-backdrop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Csvg x='100%25' overflow='visible'%3E%3Cg fill='none' stroke='%23172CC2' stroke-linecap='round'%3E%3Cpath stroke-width='1' d='M0 286h0M-26 286h0M-52 286h0M-91 273h0M-130 260h0M-143 247h0M-195 221h0M-208 208h0M-221 195h0M-247 143h0M-260 130h0M-273 91h0M-286 0h0M-286 26h0M-286 52h0'/%3E%3Cpath stroke-width='2' d='M-13 273h0M-39 273h0M-65 273h0M-104 260h0M-117 247h0M-156 234h0M-169 221h0M-182 208h0M-195 195h0M-208 182h0M-221 169h0M-234 156h0M-247 117h0M-260 104h0M-273 13h0M-273 39h0M-273 65h0'/%3E%3Cpath stroke-width='3' d='M0 260h0M-26 260h0M-52 260h0M-78 260h0M-91 247h0M-130 234h0M-143 221h0M-156 208h0M-208 156h0M-221 143h0M-234 130h0M-247 91h0M-260 0h0M-260 26h0M-260 52h0M-260 78h0'/%3E%3Cpath stroke-width='4' d='M-13 247h0M-39 247h0M-65 247h0M-78 234h0M-104 234h0M-117 221h0M-130 208h0M-169 195h0M-182 182h0M-195 169h0M-208 130h0M-221 117h0M-234 78h0M-234 104h0M-247 13h0M-247 39h0M-247 65h0'/%3E%3Cpath stroke-width='5' d='M0 234h0M-26 234h0M-52 234h0M-65 221h0M-91 221h0M-104 208h0M-143 195h0M-156 182h0M-169 169h0M-182 156h0M-195 143h0M-208 104h0M-221 65h0M-221 91h0M-234 0h0M-234 26h0M-234 52h0'/%3E%3Cpath stroke-width='6' d='M-13 221h0M-39 221h0M-78 208h0M-91 195h0M-117 195h0M-130 182h0M-143 169h0M-156 156h0M-169 143h0M-182 130h0M-195 91h0M-195 117h0M-208 78h0M-221 13h0M-221 39h0'/%3E%3Cpath stroke-width='7' d='M0 208h0M-26 208h0M-52 208h0M-65 195h0M-104 182h0M-117 169h0M-130 156h0M-143 143h0M-156 130h0M-169 117h0M-182 104h0M-195 65h0M-208 0h0M-208 26h0M-208 52h0'/%3E%3Cpath stroke-width='8' d='M-13 195h0M-26 182h0M-39 195h0M-52 182h0M-78 182h0M-91 169h0M-104 156h0M-117 143h0M-130 130h0M-143 117h0M-156 104h0M-169 91h0M-182 26h0M-182 52h0M-182 78h0M-195 13h0M-195 39h0'/%3E%3Cpath stroke-width='9' d='M0 182h0M-13 169h0M-39 169h0M-65 169h0M-78 156h0M-91 143h0M-143 91h0M-156 78h0M-169 13h0M-169 39h0M-169 65h0M-182 0h0'/%3E%3Cpath stroke-width='10' d='M0 156h0M-26 156h0M-52 156h0M-65 143h0M-78 130h0M-104 130h0M-117 117h0M-130 78h0M-130 104h0M-143 65h0M-156 0h0M-156 26h0M-156 52h0'/%3E%3Cpath stroke-width='11' d='M-13 143h0M-39 143h0M-52 130h0M-65 117h0M-91 117h0M-104 104h0M-117 65h0M-117 91h0M-130 52h0M-143 13h0M-143 39h0'/%3E%3Cpath stroke-width='12' d='M0 130h0M-13 117h0M-26 130h0M-39 117h0M-78 104h0M-91 91h0M-104 78h0M-117 13h0M-117 39h0M-130 0h0M-130 26h0'/%3E%3Cpath stroke-width='13' d='M0 104h0M-26 104h0M-52 104h0M-65 91h0M-78 78h0M-91 65h0M-104 0h0M-104 26h0M-104 52h0'/%3E%3Cpath stroke-width='14' d='M-13 91h0M-26 78h0M-39 91h0M-52 78h0M-65 65h0M-78 26h0M-78 52h0M-91 13h0M-91 39h0'/%3E%3Cpath stroke-width='15' d='M0 78h0M-13 65h0M-39 65h0M-52 52h0M-65 13h0M-65 39h0M-78 0h0'/%3E%3Cpath stroke-width='16' d='M0 52h0M-26 52h0M-39 39h0M-52 0h0M-52 26h0'/%3E%3Cpath stroke-width='17' d='M-13 39h0M-26 26h0M-39 13h0'/%3E%3Cpath stroke-width='18' d='M0 26h0M-13 13h0M-26 0h0'/%3E%3Cpath stroke-width='19' d='M0 0h0'/%3E%3C/g%3E%3C/svg%3E%3C/svg%3E");
     }
   }
 

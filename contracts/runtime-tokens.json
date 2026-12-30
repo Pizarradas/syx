@@ -9534,7 +9534,10 @@
     "--component-hero-bg": {
       "value": "transparent",
       "usedInSelectors": [
-        ":root"
+        ":root",
+        ":root:not([data-theme=light])",
+        ":root[data-theme=dark]",
+        ":root[data-theme=light]"
       ],
       "category": "component"
     },

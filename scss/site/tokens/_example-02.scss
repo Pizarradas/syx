@@ -9,6 +9,25 @@
 @use '../../abstracts/index' as *;
 @use 'marca-comun' as *;
 
+// Los bloques de color a sangre, por modo: de día funcionan y de noche
+// deslumbran. En oscuro el fondo baja a la versión honda del mismo color y el
+// tono vivo queda para los detalles.
+@mixin site-tokens-example-02-light {
+  --component-brand-surface-code-inline-bg: oklch(0.30 0.14 296 / 0.28);
+  --component-brand-surface-button-secondary-bg-hover: oklch(0.30 0.14 296 / 0.28);
+  --component-hero-bg: oklch(0.55 0.235 4);
+  --component-cta-bg: radial-gradient(circle at 100% 100%, oklch(0.55 0.235 4) 0 26%, transparent 26.2%), linear-gradient(oklch(0.46 0.24 293) 0 0);
+  --component-cta-code-bg: oklch(0.24 0.12 296);
+}
+
+@mixin site-tokens-example-02-dark {
+  --component-hero-bg: oklch(0.30 0.115 2);
+  --component-brand-surface-code-inline-bg: oklch(1 0 0 / 0.14);
+  --component-brand-surface-button-secondary-bg-hover: oklch(1 0 0 / 0.14);
+  --component-cta-bg: radial-gradient(circle at 100% 100%, oklch(0.55 0.235 4) 0 26%, transparent 26.2%), linear-gradient(oklch(0.29 0.155 293) 0 0);
+  --component-cta-code-bg: oklch(0.19 0.09 296);
+}
+
 @mixin site-tokens-example-02 {
   :root {
     @include site-rampa-marca;
@@ -39,7 +58,6 @@
       $acento: oklch(1 0 0), $sobre: oklch(0.30 0.14 296), $acento-2: oklch(0.92 0.05 330),
       $velo: oklch(0.30 0.14 296 / 0.28)
     );
-    --component-hero-bg: oklch(0.55 0.235 4);
     --component-hero-margin: 0.75rem;
     --component-hero-radius: clamp(1.75rem, 1rem + 2.5vw, 3rem);
     --component-hero-backdrop: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1300 720' preserveAspectRatio='xMidYMid slice'%3E%3Cg fill='%236D28F5'%3E%3Ccircle cx='30' cy='690' r='250'/%3E%3Ccircle cx='1190' cy='40' r='130'/%3E%3C/g%3E%3Cg fill='%23FFC24D'%3E%3Ccircle cx='1290' cy='610' r='150'/%3E%3C/g%3E%3Cg fill='%23FF8FB8'%3E%3Ccircle cx='90' cy='70' r='70'/%3E%3Crect x='1010' y='640' width='190' height='66' rx='33' transform='rotate(-24 1100 670)'/%3E%3C/g%3E%3C/svg%3E") center / cover no-repeat;
@@ -101,7 +119,6 @@
     --component-theme-card-border-radius: 1.5rem;
     --component-theme-card-shadow-hover: 0 1rem 2rem -0.75rem color-mix(in srgb, var(--semantic-color-secondary) 40%, transparent);
 
-    --component-cta-bg: radial-gradient(circle at 100% 100%, oklch(0.55 0.235 4) 0 26%, transparent 26.2%), linear-gradient(oklch(0.46 0.24 293) 0 0);
     --component-cta-margin: 0 0.75rem;
     --component-cta-radius: clamp(1.75rem, 1rem + 2.5vw, 3rem);
     --component-cta-color: oklch(1 0 0);
@@ -112,12 +129,27 @@
     --component-cta-headline-weight: var(--primitive-font-weight-bold);
     --component-cta-headline-tracking: -0.045em;
     --component-cta-decor-bg: transparent;
-    --component-cta-code-bg: oklch(0.24 0.12 296);
     --component-cta-code-color: oklch(1 0 0);
     --component-cta-code-border-width: 0;
     --component-cta-code-border-radius: 999px;
     --component-footer-border-width: 0;
     --component-footer-direction-wide: column;
     --component-footer-credit-border-width: 0;
+
+    @include site-tokens-example-02-light;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      @include site-tokens-example-02-dark;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    @include site-tokens-example-02-dark;
+  }
+
+  :root[data-theme="light"] {
+    @include site-tokens-example-02-light;
   }
 }

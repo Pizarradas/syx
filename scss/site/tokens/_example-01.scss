@@ -9,9 +9,11 @@
 @use '../../abstracts/index' as *;
 @use 'marca-comun' as *;
 
-// El cierre, por modo: el bloque de color a sangre que de día funciona, de
-// noche deslumbra. En oscuro el color pasa del fondo a la letra.
+// Los bloques de color a sangre, por modo: de día funcionan y de noche
+// deslumbran. En oscuro el fondo baja a la versión honda del mismo color y el
+// tono vivo queda para los detalles.
 @mixin site-tokens-example-01-light {
+  --component-hero-bg: oklch(0.44 0.245 277);
   --component-cta-bg: linear-gradient(oklch(0.80 0.165 75) 0 0);
   --component-cta-color: oklch(0.20 0.06 277);
   --component-cta-overline-color: oklch(0.20 0.06 277);
@@ -28,6 +30,7 @@
 }
 
 @mixin site-tokens-example-01-dark {
+  --component-hero-bg: oklch(0.30 0.17 277);
   --component-cta-bg: linear-gradient(oklch(0.30 0.17 277) 0 0);
   --component-cta-color: oklch(0.80 0.165 75);
   --component-cta-overline-color: oklch(0.80 0.165 75);
@@ -80,7 +83,6 @@
       $acento: oklch(0.80 0.165 75), $sobre: oklch(0.20 0.06 277), $acento-2: oklch(0.88 0.13 82),
       $velo: oklch(1 0 0 / 0.14)
     );
-    --component-hero-bg: oklch(0.44 0.245 277);
     --component-hero-backdrop: none;
     --component-hero-stats-display: grid;
     --component-hero-stats-columns: repeat(2, minmax(0, 1fr));

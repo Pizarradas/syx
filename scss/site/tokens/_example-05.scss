@@ -9,8 +9,9 @@
 @use '../../abstracts/index' as *;
 @use 'marca-comun' as *;
 
-// El cierre, por modo: el bloque de color a sangre que de día funciona, de
-// noche deslumbra. En oscuro el color pasa del fondo a la letra.
+// Los bloques de color a sangre, por modo: de día funcionan y de noche
+// deslumbran. En oscuro el fondo baja a la versión honda del mismo color y el
+// tono vivo queda para los detalles.
 @mixin site-tokens-example-05-light {
   --component-cta-bg: linear-gradient(oklch(0.80 0.13 88) 0 0);
   --component-cta-color: oklch(0.165 0.032 262);
